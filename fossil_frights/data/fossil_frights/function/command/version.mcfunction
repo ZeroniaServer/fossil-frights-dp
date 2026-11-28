@@ -1,0 +1,1 @@
+tellraw @s {"translate":"ff.messages.info",color:"yellow","with":[{"translate":"ff.messages.info.version","with":[{"translate":"ff.gamemode.fossil_frights","color":"gold",},{"storage":"fossil_frights:version","nbt":"longversion"}]}]}

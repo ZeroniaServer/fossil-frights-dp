@@ -1,0 +1,1 @@
+$execute as @e[tag=fh_biplane] run data merge entity @s {text:"$(version)"}

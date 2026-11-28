@@ -131,6 +131,7 @@ scoreboard players enable @s heists
 scoreboard players enable @s join_guard
 scoreboard players enable @s join_thief
 scoreboard players enable @s spawn
+scoreboard players enable @s version
 scoreboard players set @s invite 0
 scoreboard players enable @s invite
 scoreboard players set @s ff_invite_sel 0
