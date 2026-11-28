@@ -5,6 +5,6 @@ execute if score #dinonog_bar ff_dinonog matches 0 run function fossil_frights:h
 execute if score #dinonog_bar ff_dinonog matches 0 run scoreboard players set #h_was_zero ff_hallucination 1
 execute if score #dinonog_bar ff_dinonog matches 0 run scoreboard players set #h_timer ff_hallucination 0
 execute if score #dinonog_bar ff_dinonog matches 1.. run scoreboard players set #dinonog_bar ff_evilnog 30
-execute if score #dinonog_bar ff_dinonog matches ..50 run scoreboard players set #dinonog_bar ff_dinonog 0
-execute if score #dinonog_bar ff_dinonog matches 51.. run scoreboard players remove #dinonog_bar ff_dinonog 50
+execute if score #dinonog_bar ff_dinonog matches ..100 run scoreboard players set #dinonog_bar ff_dinonog 0
+execute if score #dinonog_bar ff_dinonog matches 1801.. run scoreboard players remove #dinonog_bar ff_dinonog 1800
 function fossil_frights:frights/dinonog/update
