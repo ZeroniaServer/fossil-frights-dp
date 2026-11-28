@@ -3,7 +3,7 @@ execute unless entity @s[type=minecraft:item_display] run return 0
 tag @s add ff_anvil.process
 rotate @s 0 0
 item replace entity @s contents from block 0 0 0 container.1
-data merge entity @s {view_range:0}
+data modify entity @s view_range set value 0
 
 data modify storage fossil_frights:anvil step set value 0
 
