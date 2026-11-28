@@ -4,7 +4,6 @@ function fossil_frights:display/crab/show
 function fossil_frights:display/raptor_skull/show
 function fossil_frights:display/biplane/show
 function fossil_frights:display/vault/show
-function fossil_frights:display/velociraptor/show
 function fossil_frights:display/mammoth_tusk/show
 function fossil_frights:display/gold_shark/show
 function fossil_frights:display/giant_acorn/show
