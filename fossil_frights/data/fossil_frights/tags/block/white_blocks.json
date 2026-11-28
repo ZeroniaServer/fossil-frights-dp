@@ -8,6 +8,8 @@
     "minecraft:smooth_red_sandstone_stairs",
     "minecraft:white_concrete_powder",
     "minecraft:stripped_pale_oak_wood",
-    "minecraft:stripped_poplar_wood"
+    "minecraft:stripped_poplar_wood",
+    "minecraft:crimson_pressure_plate",
+    "minecraft:warped_pressure_plate"
   ]
 }
