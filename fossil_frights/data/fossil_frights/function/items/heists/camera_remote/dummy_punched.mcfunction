@@ -1,4 +1,5 @@
 advancement revoke @s only fossil_frights:camera_remote_dummy/punch
+execute if predicate fossil_frights:player/team/guard run return 0
 tag @s add ff_heist_camera_punch
 function fossil_frights:game/heists/punch/guard
 tag @s remove ff_heist_camera_punch
