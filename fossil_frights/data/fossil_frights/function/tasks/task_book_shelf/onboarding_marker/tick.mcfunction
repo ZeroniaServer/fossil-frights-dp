@@ -26,6 +26,6 @@ execute if score $bookshelf_onboarding_marker_flash ff_day matches 40.. run scor
 execute if score $bookshelf_onboarding_marker_flash ff_day matches ..19 run data merge entity @e[type=minecraft:text_display,tag=ff_day_1_book_marker,limit=1] {text:[{"text":"!","color":"white","bold":true,"italic":false}],background:0,brightness:{sky:15,block:15}}
 execute if score $bookshelf_onboarding_marker_flash ff_day matches ..19 run data merge entity @e[type=minecraft:item_display,tag=ff_day_1_book_marker,limit=1] {view_range:100,brightness:{sky:15,block:15}}
 execute if score $bookshelf_onboarding_marker_flash ff_day matches 20..39 run data merge entity @e[type=minecraft:text_display,tag=ff_day_1_book_marker,limit=1] {text:""}
-execute if score $bookshelf_onboarding_marker_flash ff_day matches 20..39 run data merge entity @e[type=minecraft:item_display,tag=ff_day_1_book_marker,limit=1] {view_range:0}
+execute if score $bookshelf_onboarding_marker_flash ff_day matches 20..39 run data modify entity @e[type=minecraft:item_display,tag=ff_day_1_book_marker,limit=1] view_range set value 0
 
 function fossil_frights:tasks/task_book_shelf/onboarding_marker/actionbar
