@@ -1,6 +1,6 @@
 execute unless predicate fossil_frights:game_state/heist_mode_active if score $day_active ff_day matches 1 if score $timer_started ff_day matches 1 if score $timer_frozen ff_day matches 0 if score #dinonog_bar ff_dinonog matches 1.. run scoreboard players remove #dinonog_bar ff_dinonog 1
 
-execute if predicate fossil_frights:game_state/heist_mode_active run scoreboard players operation #heist_drain_rate ff_dinonog = $trap_guard_count ff_trap_balance
+execute if predicate fossil_frights:game_state/heist_mode_active run scoreboard players operation #dinonog_drain ff_dinonog = $trap_guard_count ff_trap_balance
 execute if predicate fossil_frights:game_state/heist_mode_active if score #dinonog_bar ff_dinonog matches 1.. run scoreboard players operation #dinonog_bar ff_dinonog -= #heist_drain_rate ff_dinonog
 execute if predicate fossil_frights:game_state/heist_mode_active if score #dinonog_bar ff_evilnog matches 1.. run scoreboard players remove #dinonog_bar ff_evilnog 1
 
