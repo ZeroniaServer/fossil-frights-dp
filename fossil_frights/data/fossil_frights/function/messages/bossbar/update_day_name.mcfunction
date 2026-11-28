@@ -2,6 +2,11 @@ scoreboard players operation $time_minutes ff_dummy = $day_seconds_left ff_day
 scoreboard players operation $time_seconds ff_dummy = $day_seconds_left ff_day
 scoreboard players operation $time_minutes ff_dummy /= #60 ff_constant
 scoreboard players operation $time_seconds ff_dummy %= #60 ff_constant
+
+# fix negative times
+execute if score $time_minutes ff_dummy matches ..-1 run scoreboard players set $time_seconds ff_dummy 0
+execute if score $time_minutes ff_dummy matches ..-1 run scoreboard players set $time_minutes ff_dummy 0
+
 data modify storage fossil_frights:bossbar seconds_padding set value ""
 data modify storage fossil_frights:bossbar minutes_padding set value ""
 execute if score $time_seconds ff_dummy matches 0..9 run data modify storage fossil_frights:bossbar seconds_padding set value "0"
