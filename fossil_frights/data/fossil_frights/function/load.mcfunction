@@ -107,6 +107,7 @@ scoreboard objectives add join_thief trigger
 scoreboard objectives add spawn trigger
 scoreboard objectives add speedruntask trigger
 scoreboard objectives add ff_lootbook trigger
+scoreboard objectives add version trigger
 scoreboard objectives add ff_confetti_uses dummy
 scoreboard objectives add ff_confetti_age dummy
 scoreboard objectives add ff_hoverboard_uuid_0 dummy
@@ -560,6 +561,8 @@ function fossil_frights:leaderboards/display/rebuild
 function fossil_frights:animations/deep_dark_elevator/load
 function fossil_frights:game/reset/reload
 function fossil_frights:frightmas/santasaurus/reset
+function fossil_frights:version
+function fossil_frights:animations/biplane/set_version with storage fossil_frights:version
 schedule function fossil_frights:util/player/extinguish/cleanup 1t
 schedule function fossil_frights:player/damage/tick 1t
 schedule function fossil_frights:player/name_tag/load 1t

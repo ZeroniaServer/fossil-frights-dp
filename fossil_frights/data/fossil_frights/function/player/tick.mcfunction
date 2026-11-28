@@ -36,6 +36,7 @@ scoreboard players enable @s spawn
 scoreboard players enable @s speedruntask
 scoreboard players enable @s ff_invite_accept
 scoreboard players enable @s ff_tutorial_prompt
+scoreboard players enable @s version
 execute if score @s ff_settings_confirm matches 1 run function fossil_frights:game/start_room/settings/gamemode/frights/apply
 execute if score @s ff_settings_confirm matches 2 run function fossil_frights:game/start_room/settings/gamemode/party/request
 execute if score @s ff_settings_confirm matches 3 run function fossil_frights:game/start_room/settings/gamemode/heists/request
@@ -146,6 +147,9 @@ execute if score @s speedruntask matches ..-1 run scoreboard players enable @s s
 execute if score @s speedruntask matches 1.. run scoreboard players enable @s speedruntask
 execute if score @s speedruntask matches ..-1 run scoreboard players set @s speedruntask 0
 execute if score @s speedruntask matches 1.. run scoreboard players set @s speedruntask 0
+execute if score @s version matches 1.. run function fossil_frights:command/version
+execute if score @s version matches 1.. run scoreboard players enable @s version
+execute if score @s version matches 1.. run scoreboard players set @s version 0
 execute if entity @s[tag=ff_tutorial] run function fossil_frights:tutorial/tick
 execute if entity @s[tag=ff_tutorial_return_to_game,tag=ff_tutorial_return_started,tag=!ff_tutorial,tag=!ff_fade_tp_active] run function fossil_frights:tutorial/return_to_game
 execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if score $victory_complete ff_game_state matches 1 if predicate fossil_frights:player/is_playing run return run function fossil_frights:command/leave

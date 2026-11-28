@@ -1,1 +1,1 @@
-$execute as @e[tag=ff_biplane_text] run data merge entity @s {text:"$(input_text)"}
+$execute as @e[tag=fh_biplane] run data merge entity @s {text:"$(input_text)"}
