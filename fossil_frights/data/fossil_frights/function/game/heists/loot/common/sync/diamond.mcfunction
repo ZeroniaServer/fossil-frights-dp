@@ -1,4 +1,4 @@
 execute unless score $loot_diamond ff_heist_loot_state matches 1 run kill @e[type=minecraft:interaction,tag=ff_heist_loot_diamond_click]
 execute if score $loot_diamond ff_heist_loot_state matches 1 unless entity @e[type=minecraft:interaction,tag=ff_heist_loot_diamond_click,limit=1] run function fossil_frights:game/heists/loot/common/spawn/diamond
-execute if score $loot_diamond ff_heist_loot_state matches 0..1 as @e[tag=fh_diamond] run data modify entity @s view_range set value 1
-execute if score $loot_diamond ff_heist_loot_state matches 2..3 as @e[tag=fh_diamond] run data modify entity @s view_range set value 0
+execute if score $loot_diamond ff_heist_loot_state matches 0..1 run function fossil_frights:display/diamond/show
+execute if score $loot_diamond ff_heist_loot_state matches 2..3 run function fossil_frights:display/diamond/hide
