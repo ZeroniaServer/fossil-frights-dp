@@ -12,3 +12,4 @@ scoreboard players set @a[tag=ff_heist_key_return_thief,limit=1] ff_heist_key_st
 scoreboard players set @s ff_actionbar_manager.slot.keys 65
 scoreboard players display numberformat @s ff_actionbar_manager.slot.keys fixed {translate:"ff.heists.key.stolen",color:"gray",with:[{selector:"@a[tag=ff_heist_key_return_thief,limit=1]",color:"red"},{translate:"ff.heists.key.name",color:"gold"}]}
 schedule function fossil_frights:player/actionbar/manager 1t append
+execute at @s run playsound minecraft:block.amethyst_cluster.break player @s ~ ~ ~ 1 1.5
