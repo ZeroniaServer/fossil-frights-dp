@@ -15,6 +15,4 @@ execute if score $defrost_paleogene ff_task_state matches 0 if predicate fossil_
 execute if score $defrost_neogene ff_task_state matches 0 if predicate fossil_frights:location/room/floor_3/timeline/exhibit/neogene run function fossil_frights:tasks/hard/defrost_timeline/visit_neogene
 execute if score $defrost_quaternary ff_task_state matches 0 if predicate fossil_frights:location/room/floor_3/timeline/exhibit/quaternary run function fossil_frights:tasks/hard/defrost_timeline/visit_quaternary
 execute if score $defrost_count ff_task_state matches 15 run return run function fossil_frights:tasks/hard/defrost_timeline/complete
-execute unless score @s ff_actionbar_manager.slot.defrost_timeline matches 1.. run tag @s remove ff_defrost_timeline_display
-execute unless entity @s[tag=ff_defrost_timeline_display] run function fossil_frights:tasks/hard/defrost_timeline/show_actionbar
-scoreboard players set @s ff_actionbar_manager.slot.defrost_timeline 2
+function fossil_frights:tasks/hard/defrost_timeline/display_tick
