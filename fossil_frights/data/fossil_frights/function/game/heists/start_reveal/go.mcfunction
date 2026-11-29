@@ -3,6 +3,7 @@ function fossil_frights:game/heists/waiting_text/hide
 function fossil_frights:game/heists/release_thieves
 function fossil_frights:game/heists/detonator/explode
 function fossil_frights:items/heists/trap/balance/compute
+function fossil_frights:frights/dinonog/compute_drain
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/heists/trap/round_start_release
 bossbar set fossil_frights:bossbar name [{translate:"ff.heists.bossbar",font:"fossil_frights:small_caps",color:"gold",with:[{text:"10:00",font:"minecraft:default"}]}]
 bossbar set fossil_frights:bossbar visible true
