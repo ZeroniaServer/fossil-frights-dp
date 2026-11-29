@@ -27,10 +27,7 @@
                       "loot_table": "fossil_frights:items/storage/fire_tablet"
                     }
                   }
-                },
-                "minecraft:max_stack_size": 1,
-                "minecraft:max_damage": 15,
-                "minecraft:damage": 0
+                }
               }
             },
             "fossil_frights:item_definition/heist_loot/fire_tablet",

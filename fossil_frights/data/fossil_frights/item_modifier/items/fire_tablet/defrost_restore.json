@@ -11,7 +11,9 @@
       "on_pass": {
         "type": "minecraft:set_components",
         "components": {
-          "minecraft:damage": 0
+          "!minecraft:max_stack_size": {},
+          "!minecraft:max_damage": {},
+          "!minecraft:damage": {}
         }
       }
     },
