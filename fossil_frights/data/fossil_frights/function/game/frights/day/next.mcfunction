@@ -26,6 +26,7 @@ scoreboard players set $idle_ticks ff_game_state 0
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:key/refresh
 clear @a[predicate=fossil_frights:player/team/guard] minecraft:written_book
 kill @e[type=minecraft:item,predicate=fossil_frights:entity/contents/vanilla/written_book]
+function fossil_frights:frights/dinonog/compute_drain
 function fossil_frights:tasks/task_book_shelf/clear
 function fossil_frights:tasks/encoder/start_day
 function fossil_frights:run_breakdown/task/reset_day
