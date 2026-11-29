@@ -17,6 +17,12 @@ tag @a[tag=ff_hoverboard_setup_passenger] remove ff_hoverboard_setup_passenger
 execute if entity @s[tag=ff_hoverboard_setup_vehicle] on vehicle run tag @s remove ff_hoverboard_setup_vehicle
 tag @s remove ff_hoverboard_setup_owner
 
+# Pick up an unmounted ice sculpture near the rider.
+execute at @s as @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver,distance=..1.5] unless predicate fossil_frights:entity/has_vehicle run tag @s add ff_hoverboard_sculpture_candidate
+execute at @s as @e[type=minecraft:sulfur_cube,tag=ff_heist_ice_sculpture_driver,distance=..1.5] unless predicate fossil_frights:entity/has_vehicle run tag @s add ff_hoverboard_sculpture_candidate
+execute at @s on vehicle on passengers if entity @s[tag=ff_hoverboard_display_model] run ride @e[type=minecraft:sulfur_cube,tag=ff_hoverboard_sculpture_candidate,distance=..1.5,sort=nearest,limit=1] mount @s
+tag @e[type=minecraft:sulfur_cube,tag=ff_hoverboard_sculpture_candidate] remove ff_hoverboard_sculpture_candidate
+
 scoreboard players operation #this ff_active_uuid_0 = @s ff_active_uuid_0
 scoreboard players operation #this ff_active_uuid_1 = @s ff_active_uuid_1
 scoreboard players operation #this ff_active_uuid_2 = @s ff_active_uuid_2

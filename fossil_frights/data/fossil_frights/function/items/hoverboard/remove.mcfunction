@@ -1,3 +1,5 @@
+execute at @s align xz positioned ~0.5 ~ ~0.5 on passengers on passengers if entity @s[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver] run function fossil_frights:items/hoverboard/dismount_sculpture
+execute at @s align xz positioned ~0.5 ~ ~0.5 on passengers on passengers if entity @s[type=minecraft:sulfur_cube,tag=ff_heist_ice_sculpture_driver] run function fossil_frights:items/hoverboard/dismount_sculpture
 attribute @s minecraft:flying_speed modifier remove fossil_frights:hoverboard_sprint
 attribute @s minecraft:flying_speed base reset
 execute on passengers on passengers if entity @s[type=minecraft:player] run tp @s @e[type=minecraft:happy_ghast,tag=ff_hoverboard,distance=..3,sort=nearest,limit=1]
