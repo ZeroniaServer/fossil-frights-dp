@@ -9,6 +9,6 @@ item fill entity @s fossil_frights:player/filtered/heist_guard_key with air
 item replace entity @s container.8 with minecraft:paper[minecraft:item_model="fossil_frights:items/frights/key/cooldown/key_cooldown",minecraft:item_name={translate:'ff.item.missing_key',color:'gray'},minecraft:custom_data={ff_heist_missing_key:true,ff_prevent_drop:true}] 1
 scoreboard players set @a[tag=ff_heist_key_return_thief,limit=1] ff_heist_key_stolen_this_punch 1
 scoreboard players set @s ff_actionbar_manager.slot.keys 65
-$scoreboard players display numberformat @s ff_actionbar_manager.slot.keys fixed {translate:"ff.heists.key.stolen",color:"gray",with:[{player:$(name),color:"white"},{text:$(name),color:"red"},{translate:"ff.heists.key.name",color:"gold"}]}
+$scoreboard players display numberformat @s ff_actionbar_manager.slot.keys fixed {translate:"ff.heists.key.stolen",color:"gray",with:[{player:"$(name)",color:"white"},{text:"$(name)",color:"red"},{translate:"ff.heists.key.name",color:"gold"}]}
 schedule function fossil_frights:player/actionbar/manager 1t append
 execute at @s run playsound minecraft:block.amethyst_cluster.break player @s ~ ~ ~ 1 1.5
