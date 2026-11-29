@@ -14,6 +14,9 @@ setblock 0 0 0 pink_shulker_box{lock:{count:-1}} strict
 scoreboard objectives add ff_global dummy
 scoreboard objectives add ff_dummy dummy
 scoreboard objectives add ff_constant dummy
+scoreboard objectives add ff_balance dummy
+scoreboard objectives add ff_balance_reset dummy
+function fossil_frights:game/heists/balance/reset
 scoreboard objectives add ff_tablist_text dummy
 scoreboard objectives modify ff_tablist_text numberformat blank
 scoreboard objectives setdisplay list ff_tablist_text
@@ -598,6 +601,8 @@ bossbar set fossil_frights:resource_pack_disclaimer color blue
 
 # These scoreboard objectives get saved when a player logs out, and restored when they log back in. All other scores will be reset when the player leaves the game.
 data modify storage fossil_frights:session saved_scoreboard_objectives set value [\
+    "balance",\
+    "balance_reset",\
     "player_team",\
     "key_cooldown",\
     "crab_timer",\

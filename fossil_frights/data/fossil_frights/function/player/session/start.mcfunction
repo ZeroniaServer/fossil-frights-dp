@@ -4,6 +4,9 @@ data modify storage fossil_frights:session player_data.uuid set from storage fos
 function fossil_frights:player/util/write_username {to:"storage fossil_frights:session player_data.name"}
 
 execute unless function fossil_frights:player/session/start/new_player_data_entry run function fossil_frights:player/session/start/restore_scores
+execute unless score @s ff_balance_reset = #reset_count ff_balance_reset run scoreboard players set @s ff_balance 0
+scoreboard players operation @s ff_balance_reset = #reset_count ff_balance_reset
+execute if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:game/heists/balance/show
 
 execute store result score @s ff_active_uuid_0 run data get storage fossil_frights:session player_data.uuid[0]
 execute store result score @s ff_active_uuid_1 run data get storage fossil_frights:session player_data.uuid[1]
