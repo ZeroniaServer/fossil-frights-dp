@@ -8,6 +8,7 @@ tag @s remove chorus_cola.player
 
 # Teleport
 execute if predicate fossil_frights:game_state/heist_mode_active at @s run tag @e[type=minecraft:sulfur_cube,tag=ff_heist_ice_sculpture_driver,distance=..3] add ff_chorus_cola.sculpture
+execute unless predicate fossil_frights:game_state/heist_mode_active at @s run tag @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver,distance=..3] add ff_chorus_cola.sculpture
 scoreboard players set #position_at_nearest_thief ff_dummy 0
 execute if predicate fossil_frights:game_state/heist_mode_active if entity @s[predicate=fossil_frights:player/team/guard] run scoreboard players set #position_at_nearest_thief ff_dummy 1
 execute if score #position_at_nearest_thief ff_dummy matches 0 run function fossil_frights:items/chorus_cola/teleport/main
