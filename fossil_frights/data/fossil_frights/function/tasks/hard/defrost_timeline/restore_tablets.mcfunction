@@ -1,0 +1,2 @@
+item modify entity @a fossil_frights:player/filtered/defrost_tablets fossil_frights:items/fire_tablet/defrost_restore
+item modify entity @e[type=minecraft:item,predicate=fossil_frights:entity/contents/fire_tablet] contents {type:"minecraft:filtered",item_filter:{predicates:{"minecraft:custom_data":{itemID:"fire_tablet",ff_defrost_used:true}}},on_pass:"fossil_frights:items/fire_tablet/defrost_restore"}

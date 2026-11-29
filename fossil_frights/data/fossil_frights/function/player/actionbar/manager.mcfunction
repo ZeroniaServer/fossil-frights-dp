@@ -30,6 +30,12 @@ execute as @a[scores={ff_actionbar_manager.slot.ladybug_timer=1..}] if score @s 
 scoreboard players add @a[scores={ff_actionbar_manager.slot.ladybug_timer=1..}] ff_actionbar_manager.result 1
 scoreboard players remove @a[scores={ff_actionbar_manager.slot.ladybug_timer=1..}] ff_actionbar_manager.slot.ladybug_timer 1
 
+scoreboard players reset @a[scores={ff_actionbar_manager.slot.defrost_timeline=..0}] ff_actionbar_manager.slot.defrost_timeline
+execute as @a[scores={ff_actionbar_manager.slot.defrost_timeline=1..}] if score @s ff_actionbar_manager.result matches 1.. run scoreboard players display numberformat @s ff_actionbar_manager.result fixed [{score:{name:"@s",objective:"ff_actionbar_manager.result"}},"   ",{score:{name:"@s",objective:"ff_actionbar_manager.slot.defrost_timeline"}}]
+execute as @a[scores={ff_actionbar_manager.slot.defrost_timeline=1..}] if score @s ff_actionbar_manager.result matches 0 run scoreboard players display numberformat @s ff_actionbar_manager.result fixed ["",{score:{name:"@s",objective:"ff_actionbar_manager.slot.defrost_timeline"}}]
+scoreboard players add @a[scores={ff_actionbar_manager.slot.defrost_timeline=1..}] ff_actionbar_manager.result 1
+scoreboard players remove @a[scores={ff_actionbar_manager.slot.defrost_timeline=1..}] ff_actionbar_manager.slot.defrost_timeline 1
+
 scoreboard players reset @a[scores={ff_actionbar_manager.slot.evolution_task_info=..0}] ff_actionbar_manager.slot.evolution_task_info
 execute as @a[scores={ff_actionbar_manager.slot.evolution_task_info=1..}] if score @s ff_actionbar_manager.result matches 1.. run scoreboard players display numberformat @s ff_actionbar_manager.result fixed [{score:{name:"@s",objective:"ff_actionbar_manager.result"}},"   ",{score:{name:"@s",objective:"ff_actionbar_manager.slot.evolution_task_info"}}]
 execute as @a[scores={ff_actionbar_manager.slot.evolution_task_info=1..}] if score @s ff_actionbar_manager.result matches 0 run scoreboard players display numberformat @s ff_actionbar_manager.result fixed ["",{score:{name:"@s",objective:"ff_actionbar_manager.slot.evolution_task_info"}}]
@@ -106,6 +112,7 @@ execute as @a[scores={ff_actionbar_manager.result=1..}] store result score @s ff
   {type:"minecraft:score",target:"target_entity",score:"ff_actionbar_manager.slot.invisipunch_cooldown"}, \
   {type:"minecraft:score",target:"target_entity",score:"ff_actionbar_manager.slot.ladybug_timer"}, \
   {type:"minecraft:score",target:"target_entity",score:"ff_actionbar_manager.slot.a_c_vents_task_info"}, \
+  {type:"minecraft:score",target:"target_entity",score:"ff_actionbar_manager.slot.defrost_timeline"}, \
   {type:"minecraft:score",target:"target_entity",score:"ff_actionbar_manager.slot.evolution_task_info"}, \
   {type:"minecraft:score",target:"target_entity",score:"ff_actionbar_manager.slot.snowball_fight"}, \
   {type:"minecraft:score",target:"target_entity",score:"ff_actionbar_manager.slot.lobby_game"}, \

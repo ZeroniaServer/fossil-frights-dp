@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:location_check",
+  "predicate": {
+    "position": {
+      "y": {
+        "min": 103,
+        "max": 109
+      }
+    }
+  }
+}

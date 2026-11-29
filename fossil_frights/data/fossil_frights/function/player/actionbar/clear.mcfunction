@@ -17,3 +17,5 @@ scoreboard players reset @s ff_actionbar_manager.slot.scissors_run_warning
 scoreboard players reset @s ff_actionbar_manager.slot.loot_securing
 scoreboard players reset @s ff_actionbar_manager.slot.fallback_instruction
 scoreboard players reset @s ff_actionbar_manager.slot.snowball_fight
+scoreboard players reset @s ff_actionbar_manager.slot.defrost_timeline
+tag @s remove ff_defrost_timeline_display

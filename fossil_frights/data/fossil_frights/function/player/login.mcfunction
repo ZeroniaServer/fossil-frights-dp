@@ -9,6 +9,8 @@ tag @s remove ff_muted_chat
 function fossil_frights:player/reset_attributes
 function fossil_frights:player/reset_effects
 function fossil_frights:game/rejoin/login_restore
+execute unless score $defrost_timeline_sel ff_task_state matches 1 run item modify entity @s fossil_frights:player/filtered/defrost_tablets fossil_frights:items/fire_tablet/defrost_restore
+execute if score $defrost_timeline_done ff_task_state matches 1 run item modify entity @s fossil_frights:player/filtered/defrost_tablets fossil_frights:items/fire_tablet/defrost_restore
 execute if entity @s[tag=ff_rejoin_restored] run return 0
 tag @s remove ff_has_dinonog
 tag @s add ff_rejoin_login_reset_source

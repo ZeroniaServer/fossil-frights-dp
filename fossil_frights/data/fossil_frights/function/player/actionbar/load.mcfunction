@@ -53,3 +53,6 @@ scoreboard objectives modify ff_actionbar_manager.slot.fallback_instruction numb
 
 scoreboard objectives add ff_actionbar_manager.slot.snowball_fight dummy
 scoreboard objectives modify ff_actionbar_manager.slot.snowball_fight numberformat blank
+
+scoreboard objectives add ff_actionbar_manager.slot.defrost_timeline dummy
+scoreboard objectives modify ff_actionbar_manager.slot.defrost_timeline numberformat blank

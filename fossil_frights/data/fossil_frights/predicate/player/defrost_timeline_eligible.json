@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    "fossil_frights:player/team/guard",
+    "fossil_frights:location/room/floor_3/timeline",
+    {
+      "type": "minecraft:any_of",
+      "terms": [
+        {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "slots": {
+              "weapon.mainhand": {
+                "predicates": {
+                  "minecraft:custom_data": {
+                    "itemID": "fire_tablet"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "slots": {
+              "weapon.offhand": {
+                "predicates": {
+                  "minecraft:custom_data": {
+                    "itemID": "fire_tablet"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

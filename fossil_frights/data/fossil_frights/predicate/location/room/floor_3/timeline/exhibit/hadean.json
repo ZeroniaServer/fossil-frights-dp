@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "position": {
+          "x": {
+            "min": -27,
+            "max": -14
+          },
+          "y": {
+            "min": 100,
+            "max": 110
+          },
+          "z": {
+            "min": 9,
+            "max": 13
+          }
+        }
+      }
+    },
+    "fossil_frights:location/room/floor_3/timeline"
+  ]
+}
