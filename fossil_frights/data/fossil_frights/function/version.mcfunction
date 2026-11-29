@@ -43,5 +43,5 @@ data modify storage fossil_frights:version longversion set value "1.0.8+FossilFr
 # 1.0.7+FossilFrights-26.3-Realms
 # 1.0.6+FossilFrights-26.2-CubeKrowd
 # 1.0.6a+FossilFrights-26.2-CubeKrowd
-# 1.0.8+Frightsmas-26.3-CubeKrowd
-# 1.0.8+Frightsmas-26.3
+# 1.0.8+Frightmas-26.3-CubeKrowd
+# 1.0.8+Frightmas-26.3
