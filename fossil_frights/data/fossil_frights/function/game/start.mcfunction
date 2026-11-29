@@ -28,7 +28,6 @@ scoreboard players set #dinonog_max ff_dinonog 3600
 scoreboard players set #dinonog_last_frame ff_dinonog -1
 scoreboard players set #dinonog_bar ff_evilnog 0
 scoreboard players set #dinonog_evil_state ff_evilnog 0
-function fossil_frights:frights/dinonog/compute_drain
 function fossil_frights:frights/dinonog/update
 function fossil_frights:animations/defeat/stop
 function fossil_frights:join/join_pads/setup
@@ -95,6 +94,7 @@ scoreboard players set $defeat_lock ff_game_state 0
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:key/refresh
 scoreboard players set $idle_ticks ff_game_state 0
 scoreboard players set $idle_queue_present ff_game_state 0
+function fossil_frights:frights/dinonog/compute_drain
 function fossil_frights:game/start_room/settings/apply_preferences
 function fossil_frights:game/start_room/settings/sync_message_state
 function fossil_frights:run_breakdown/start
