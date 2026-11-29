@@ -26,7 +26,6 @@
                 },
                 "minecraft:custom_data": {
                   "itemID": "dinonog",
-                  "ff_prevent_drop": true,
                   "ff_completes_drink_with_trike_task": true,
                   "ff_heist_rules": {
                     "prevent_drop_from_guards": true,

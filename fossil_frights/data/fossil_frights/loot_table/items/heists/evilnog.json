@@ -33,6 +33,7 @@
                 },
                 "minecraft:custom_data": {
                   "itemID": "evilnog",
+                  "ff_prevent_drop": true,
                   "ff_heist_rules": {
                     "prevent_ground_despawn": true,
                     "delete_on_guard_pickup": true,
