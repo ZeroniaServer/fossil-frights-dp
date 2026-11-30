@@ -1,0 +1,1 @@
+$tellraw @a[tag=ff_balance_chat_viewer,limit=1] {"translate":"ff.messages.info","color":"white","with":[{"text":"","extra":[{"text":"$(glyph)","font":"fossil_frights:balance_meter/meter","color":"white","shadow_color":0},{"text":" "},{"selector":"@s","color":"$(color)"}]}]}

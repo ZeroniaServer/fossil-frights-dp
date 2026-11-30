@@ -90,6 +90,7 @@ scoreboard objectives add ff_tutorial_prompt trigger
 scoreboard objectives add ff_queue_order dummy
 scoreboard objectives add ff_queue_order_display dummy
 scoreboard objectives add ff_queue_start trigger
+scoreboard objectives add ff_balance_chat trigger
 scoreboard objectives add start trigger
 scoreboard objectives add ff_join_balance dummy
 scoreboard objectives add leave trigger

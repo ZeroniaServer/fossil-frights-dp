@@ -16,6 +16,7 @@ execute if entity @s[tag=ff_uuid_cache_repair] store result score @s ff_active_u
 execute if entity @s[tag=ff_uuid_cache_repair] run data remove storage fossil_frights:nbt uuid
 tag @s remove ff_uuid_cache_repair
 scoreboard players enable @s ff_queue_start
+scoreboard players enable @s ff_balance_chat
 scoreboard players enable @s start
 scoreboard players enable @s leave
 scoreboard players enable @s spectate
@@ -91,6 +92,7 @@ execute if score @s ff_invite_accept matches 1.. run function fossil_frights:joi
 execute if score @s ff_invite_accept matches 1.. run scoreboard players enable @s ff_invite_accept
 execute if score @s ff_invite_accept matches 1.. run scoreboard players set @s ff_invite_accept 0
 execute if score @s ff_queue_start matches 1.. run function fossil_frights:join/queue/handle_start_click
+execute if score @s ff_balance_chat matches 1.. run function fossil_frights:game/heists/balance/chat
 execute if score @s start matches 1.. run function fossil_frights:command/start
 execute if score @s start matches 1.. run scoreboard players enable @s start
 execute if score @s start matches 1.. run scoreboard players set @s start 0

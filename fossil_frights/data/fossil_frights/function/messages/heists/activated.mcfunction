@@ -1,1 +1,1 @@
-tellraw @a [{"translate":"ff.messages.info","color":"yellow","with":[{"translate":"ff.messages.gamemode_switched","with":[{"selector":"@s","color":"yellow"},{"translate":"ff.gamemode.fossil_heists"}]}]}]
+tellraw @a [{"translate":"ff.messages.info","color":"yellow","click_event":{"action":"run_command","command":"trigger ff_balance_chat set 1"},"hover_event":{"action":"show_text","value":{"translate":"ff.balance.chat.hover"}},"with":[{"translate":"ff.messages.gamemode_switched","with":[{"selector":"@s","color":"yellow"},{"translate":"ff.gamemode.fossil_heists"}]}]}]
