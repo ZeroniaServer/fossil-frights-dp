@@ -1,6 +1,6 @@
 advancement revoke @s only fossil_frights:interactions/good_karma_crow
 execute unless predicate fossil_frights:game_state/game_running run return 0
-execute unless score $settings_mode ff_game_state matches 0 run return 0
+execute unless score $settings_mode ff_game_state matches 0..1 run return 0
 execute unless predicate fossil_frights:player/is_playing run return 0
 execute if score $good_karma_pending ff_game_state matches 1 run return 0
 scoreboard players set #good_karma_coins ff_game_state 0
