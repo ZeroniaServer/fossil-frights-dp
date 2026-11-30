@@ -14,6 +14,7 @@ function fossil_frights:tasks/task_book_shelf/clear
 function fossil_frights:tasks/reset
 function fossil_frights:tasks/tracker/show
 function fossil_frights:tasks/tracker/refresh
+function fossil_frights:game/start_room/locked_door/clear
 execute as @a[predicate=fossil_frights:player/team/guard] at @s run playsound minecraft:block.note_block.pling master @s ~ ~ ~ 1 1.5
 function fossil_frights:game/bossbar/set_day
 function fossil_frights:game/time/start_night
