@@ -1,7 +1,7 @@
 tag @s add ff_heist_loot_secured
 execute if entity @s[tag=ff_heist_loot_chondrite_click] run tag @e[type=minecraft:interaction,tag=ff_heist_loot_chondrite_click] add ff_heist_loot_secured
 execute if entity @s[tag=ff_heist_loot_spyglass_click] run tag @e[type=minecraft:interaction,tag=ff_heist_loot_spyglass_click] add ff_heist_loot_secured
-execute if entity @s[tag=ff_heist_loot_mammoth_tusk_click] run tag @e[type=minecraft:interaction,tag=ff_heist_loot_spyglass_click] add ff_heist_loot_secured
+execute if entity @s[tag=ff_heist_loot_mammoth_tusk_click] run tag @e[type=minecraft:interaction,tag=ff_heist_loot_mammoth_tusk_click] add ff_heist_loot_secured
 execute if entity @s[tag=ff_heist_loot_chondrite_click] run scoreboard players set $loot_chondrite ff_heist_loot_security_locked 1
 execute if entity @s[tag=ff_heist_loot_spyglass_click] run scoreboard players set $loot_spyglass ff_heist_loot_security_locked 1
 execute if entity @s[tag=ff_heist_loot_mammoth_tusk_click] run scoreboard players set $loot_mammoth_tusk ff_heist_loot_security_locked 1
