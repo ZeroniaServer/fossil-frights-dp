@@ -16,6 +16,6 @@ scoreboard players operation $loot_ice_sculpture ff_heist_sidebar = $heist_sideb
 scoreboard players remove $heist_sidebar_slot ff_heist 1
 scoreboard players add $heist_rare_selected ff_heist 1
 execute as @e[type=minecraft:item_display,tag=ff_ice_sculpture,limit=1] run data modify entity @s view_range set value 1
-tp @e[type=minecraft:item_display,tag=ff_ice_sculpture,limit=1] 68.5 83.0 46.5 0 0
+tp @e[type=minecraft:item_display,tag=ff_ice_sculpture,limit=1] 68.5 82.825 46.5 0 0
 function fossil_frights:game/heists/loot/rare/ice_sculpture/sync
 execute at @e[type=minecraft:sulfur_cube,tag=ff_heist_ice_sculpture_driver,limit=1] run particle minecraft:snowflake ~ ~0.8 ~ 0.45 0.45 0.45 0.03 24 force

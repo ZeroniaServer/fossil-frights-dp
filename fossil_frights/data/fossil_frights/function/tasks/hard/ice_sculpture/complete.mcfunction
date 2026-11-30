@@ -1,7 +1,7 @@
 execute unless score $ice_sculpture_sel ff_task_state matches 1 run return 0
 execute unless score $ice_sculpture_done ff_task_state matches 0 run return 0
 execute as @e[type=minecraft:item_display,tag=ff_ice_sculpture] if predicate fossil_frights:entity/has_vehicle run ride @s dismount
-tp @e[type=minecraft:item_display,tag=ff_ice_sculpture] 10.5 71.0 58.5 90 0
+tp @e[type=minecraft:item_display,tag=ff_ice_sculpture] 10.5 70.825 58.5 90 0
 function fossil_frights:tasks/hard/ice_sculpture/cleanup
 setblock 10 70 58 minecraft:chorus_plant[down=true,east=false,north=false,south=false,up=true,west=false] strict
 setblock 10 71 58 minecraft:chorus_plant[down=true,east=false,north=false,south=false,up=false,west=false] strict
