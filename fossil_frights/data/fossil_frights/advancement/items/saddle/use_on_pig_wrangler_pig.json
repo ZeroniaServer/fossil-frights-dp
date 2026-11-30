@@ -1,0 +1,32 @@
+{
+  "parent": "fossil_frights:detection_root",
+  "criteria": {
+    "equip_saddle_onto_pig": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "itemID": "saddle"
+            }
+          }
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:pig",
+            "minecraft:entity_tags": {
+              "all_of": [
+                "ff_pig_wrangler_pig"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "fossil_frights:items/saddle/use_on_pig_wrangler_pig"
+  }
+}
