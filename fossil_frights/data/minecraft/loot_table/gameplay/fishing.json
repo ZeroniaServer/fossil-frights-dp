@@ -15,13 +15,13 @@
           "weight": 15
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:saddle",
+          "type": "minecraft:loot_table",
+          "value": "fossil_frights:items/fishing/saddle",
           "weight": 15
         },
         {
           "type": "minecraft:loot_table",
-          "value": "fossil_frights:items/fishing/fish",
+          "value": "fossil_frights:game/fishing/random_fish",
           "weight": 60
         }
       ]

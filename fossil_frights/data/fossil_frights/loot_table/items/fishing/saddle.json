@@ -1,0 +1,35 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:saddle",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "item.minecraft.saddle"
+                },
+                "minecraft:item_model": "fossil_frights:items/fishing/saddle",
+                "minecraft:equippable": {
+                  "slot": "saddle",
+                  "allowed_entities": "#fossil_frights:can_equip_saddle",
+                  "asset_id": "minecraft:saddle",
+                  "equip_on_interact": true,
+                  "equip_sound": "minecraft:entity.horse.saddle"
+                },
+                "minecraft:custom_data": {
+                  "itemID": "saddle"
+                }
+              }
+            },
+            "fossil_frights:item_definition/base_item_data"
+          ]
+        }
+      ]
+    }
+  ]
+}
