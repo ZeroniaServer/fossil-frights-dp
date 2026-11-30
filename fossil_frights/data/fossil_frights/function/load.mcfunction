@@ -537,7 +537,7 @@ function fossil_frights:leaderboards/display/rebuild
 function fossil_frights:animations/deep_dark_elevator/load
 function fossil_frights:game/reset/reload
 function fossil_frights:version
-function fossil_frights:animations/biplane/set_version with storage fossil_frights:version
+schedule function fossil_frights:display/biplane/set_text 1t
 schedule function fossil_frights:util/player/extinguish/cleanup 1t
 schedule function fossil_frights:player/damage/tick 1t
 schedule function fossil_frights:player/name_tag/load 1t
