@@ -10,18 +10,14 @@
             {
               "type": "minecraft:set_components",
               "components": {
-                "minecraft:item_name": {
-                  "text": "Sturgevtema3"
-                },
+                "minecraft:item_name": "Sturgevtema3",
                 "minecraft:item_model": "fossil_frights:items/fishing/sturgevtema3",
                 "minecraft:custom_data": {
                   "itemID": "sturgevtema3"
                 },
-                "minecraft:food": {
-                  "nutrition": 2,
-                  "saturation": 0.1
-                },
-                "minecraft:consumable": {}
+                "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat"
+                }
               }
             },
             "fossil_frights:item_definition/base_item_data"

@@ -10,18 +10,14 @@
             {
               "type": "minecraft:set_components",
               "components": {
-                "minecraft:item_name": {
-                  "text": "Dorkfish"
-                },
+                "minecraft:item_name": "Dorkfish",
                 "minecraft:item_model": "fossil_frights:items/fishing/dorkfish",
                 "minecraft:custom_data": {
                   "itemID": "dorkfish"
                 },
-                "minecraft:food": {
-                  "nutrition": 2,
-                  "saturation": 0.1
-                },
-                "minecraft:consumable": {}
+                "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat"
+                }
               }
             },
             "fossil_frights:item_definition/base_item_data"

@@ -10,18 +10,14 @@
             {
               "type": "minecraft:set_components",
               "components": {
-                "minecraft:item_name": {
-                  "text": "Blaze Mouth Bass"
-                },
+                "minecraft:item_name": "Blaze Mouth Bass",
                 "minecraft:item_model": "fossil_frights:items/fishing/blaze_mouth_bass",
                 "minecraft:custom_data": {
                   "itemID": "blaze_mouth_bass"
                 },
-                "minecraft:food": {
-                  "nutrition": 2,
-                  "saturation": 0.1
-                },
-                "minecraft:consumable": {}
+                "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat"
+                }
               }
             },
             "fossil_frights:item_definition/base_item_data"
