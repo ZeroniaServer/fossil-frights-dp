@@ -1,12 +1,23 @@
 {
-  "type": "minecraft:int_value_check",
-  "value": {
-    "type": "minecraft:score",
-    "target": {
-      "type": "minecraft:fixed",
-      "name": "$h_avalanche"
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:int_value_check",
+      "value": {
+        "type": "minecraft:score",
+        "target": {"type": "minecraft:fixed", "name": "$h_avalanche"},
+        "score": "ff_hallucination"
+      },
+      "test": 1
     },
-    "score": "ff_hallucination"
-  },
-  "test": 1
+    {
+      "type": "minecraft:int_value_check",
+      "value": {
+        "type": "minecraft:score",
+        "target": {"type": "minecraft:fixed", "name": "$heist_avalanche_lock"},
+        "score": "ff_heist"
+      },
+      "test": 1
+    }
+  ]
 }
