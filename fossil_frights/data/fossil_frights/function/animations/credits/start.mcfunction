@@ -35,7 +35,6 @@ data modify storage fossil_frights:credits credits set value [\
             "RiverTiger76",\
             "dork_orc",\
             "marten213",\
-            "Snakemaster",\
             "Sir_Sucho",\
             "",\
             "",\
