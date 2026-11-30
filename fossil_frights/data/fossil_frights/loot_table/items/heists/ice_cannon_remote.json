@@ -58,16 +58,6 @@
                         "italic": false
                       }  
                     ]
-                  },
-                  {
-                    "translate": "ff.tooltip.indented",
-                    "with": [
-                      {
-                        "translate": "ff.item.ice_cannon_remote.description.on_impact.lava_hazard_warning",
-                        "color": "red",
-                        "italic": false
-                      }  
-                    ]
                   }
                 ],
                 "minecraft:tooltip_display": {

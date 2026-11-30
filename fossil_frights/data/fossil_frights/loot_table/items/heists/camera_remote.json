@@ -28,11 +28,6 @@
                       }
                     ]
                   },
-                  {
-                    "translate": "ff.item.camera_remote.description.lights_warning",
-                    "color": "red",
-                    "italic": false
-                  },
                   "",
                   {
                     "translate": "ff.item.camera_remote.description.when_in_use",
