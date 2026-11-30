@@ -1,3 +1,3 @@
-kill @e[type=minecraft:pig,tag=ff_pig_wrangler_pig]
-summon minecraft:pig 70 80 57 {Invulnerable:true,PersistenceRequired:true,Tags:["ff_pig_wrangler_pig"],Team:"ff_pink_pig"}
-attribute @e[type=minecraft:pig,tag=ff_pig_wrangler_pig,sort=nearest,limit=1] minecraft:movement_speed base set 0
+execute as @e[type=minecraft:pig,tag=ff_pig_wrangler_pig] run function fossil_frights:util/entity/kill_discretely
+summon minecraft:pig 70 80 57 {Tags:["ff_pig_wrangler_pig","ff_pig_wrangler_pig.idle"],Team:"ff_pink_pig",Invulnerable:true,PersistenceRequired:true}
+attribute @e[limit=1,type=minecraft:pig,tag=ff_pig_wrangler_pig] minecraft:movement_speed base set 0
