@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:paper",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "Polyfin Tuna"
+                },
+                "minecraft:item_model": "fossil_frights:items/fishing/polyfin_tuna",
+                "minecraft:custom_data": {
+                  "itemID": "polyfin_tuna"
+                },
+                "minecraft:food": {
+                  "nutrition": 2,
+                  "saturation": 0.1
+                },
+                "minecraft:consumable": {}
+              }
+            },
+            "fossil_frights:item_definition/base_item_data"
+          ]
+        }
+      ]
+    }
+  ]
+}
