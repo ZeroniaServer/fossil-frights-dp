@@ -1,4 +1,6 @@
 tag @s add ff_heist_loot_secured
+execute if entity @s[tag=ff_heist_loot_mammoth_tusk_click] run tag @e[type=minecraft:interaction,tag=ff_heist_loot_mammoth_tusk_click] add ff_heist_loot_secured
+execute if entity @s[tag=ff_heist_loot_mammoth_tusk_click] run scoreboard players set $loot_mammoth_tusk ff_heist_loot_security_locked 1
 tag @s remove ff_heist_loot_security_active
 execute as @p[tag=ff_heist_loot_security_active,distance=..6,limit=1] at @s run playsound fossil_frights:heists.loot_secured player @s ~ ~ ~ 0.9 1
 execute as @p[tag=ff_heist_loot_security_active,distance=..6,limit=1] run title @s times 0 10 0
