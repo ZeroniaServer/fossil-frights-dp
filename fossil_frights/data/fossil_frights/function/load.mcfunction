@@ -8,6 +8,8 @@ function fossil_frights:ui/command_syntax/refresh
 scoreboard objectives add ff_session_state minecraft.custom:minecraft.leave_game
 function fossil_frights:player/session/force_end_all_sessions
 
+function fossil_frights:version
+
 execute in minecraft:overworld run setworldspawn 0 80 0 0 0
 setblock 0 0 0 pink_shulker_box{lock:{count:-1}} strict
 scoreboard objectives add ff_global dummy
@@ -536,7 +538,6 @@ function fossil_frights:leaderboards/load
 function fossil_frights:leaderboards/display/rebuild
 function fossil_frights:animations/deep_dark_elevator/load
 function fossil_frights:game/reset/reload
-function fossil_frights:version
 schedule function fossil_frights:display/biplane/set_text 1t
 schedule function fossil_frights:util/player/extinguish/cleanup 1t
 schedule function fossil_frights:player/damage/tick 1t
