@@ -16,7 +16,61 @@
         },
         {
           "type": "minecraft:loot_table",
-          "value": "fossil_frights:items/fishing/saddle",
+          "value": {
+            "pools": [
+              {
+                "rolls": 1,
+                "entries": [
+                  {
+                    "type": "minecraft:alternatives",
+                    "children": [
+                      {
+                        "type": "minecraft:loot_table",
+                        "condition": {
+                          "type": "minecraft:int_value_check",
+                          "value": {
+                            "type": "minecraft:score",
+                            "target": {
+                              "type": "minecraft:fixed",
+                              "name": "#pig_wrangler_pig_is_saddled"
+                            },
+                            "score": "ff_global"
+                          },
+                          "test": 1
+                        },
+                        "value": "fossil_frights:game/fishing/random_fish"
+                      },
+                      {
+                        "type": "minecraft:loot_table",
+                        "condition": {
+                          "type": "minecraft:entity_properties",
+                          "entity": "this",
+                          "predicate": {
+                            "minecraft:entity_type": "minecraft:fishing_bobber",
+                            "minecraft:entity_tags": {
+                              "all_of": [
+                                "ff_fishing_bobber.caster_has_saddle"
+                              ]
+                            }
+                          }
+                        },
+                        "value": "fossil_frights:game/fishing/random_fish"
+                      },
+                      {
+                        "type": "minecraft:loot_table",
+                        "condition": "fossil_frights:player/inventory/saddle",
+                        "value": "fossil_frights:game/fishing/random_fish"
+                      },
+                      {
+                        "type": "minecraft:loot_table",
+                        "value": "fossil_frights:items/fishing/saddle"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           "weight": 15
         },
         {

@@ -5,7 +5,10 @@ scoreboard players set $pig_wrangler_done ff_task_state 0
 scoreboard players set $pig_wrangler_in_pen ff_task_state 0
 scoreboard players set $pig_wrangler_fed ff_task_state 0
 scoreboard players set $pig_wrangler_tower_seen ff_task_state 0
+
 execute as @e[type=minecraft:pig,tag=ff_pig_wrangler_pig] run function fossil_frights:util/entity/kill_discretely
+scoreboard players reset #pig_wrangler_pig_is_saddled ff_global
+
 execute store result score #location ff_dummy run random value 1..3
 execute if score #location ff_dummy matches 1 run summon minecraft:pig 60 82 74 {Tags:["ff_pig_wrangler_pig","ff_pig_wrangler_homebound","ff_pig_wrangler_pig.active"],Team:"ff_pink_pig",Invulnerable:true,PersistenceRequired:true,home_pos:[60,82,74],home_radius:5}
 execute if score #location ff_dummy matches 2 run summon minecraft:pig 37 80 55 {Tags:["ff_pig_wrangler_pig","ff_pig_wrangler_homebound","ff_pig_wrangler_pig.active"],Team:"ff_pink_pig",Invulnerable:true,PersistenceRequired:true,home_pos:[37,80,55],home_radius:5}
