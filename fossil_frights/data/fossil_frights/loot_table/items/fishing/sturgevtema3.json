@@ -12,11 +12,11 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": {
-                  "text": "Sturgevetma3"
+                  "text": "Sturgevtema3"
                 },
-                "minecraft:item_model": "fossil_frights:items/fishing/sturgevetma3",
+                "minecraft:item_model": "fossil_frights:items/fishing/sturgevtema3",
                 "minecraft:custom_data": {
-                  "itemID": "sturgevetma3"
+                  "itemID": "sturgevtema3"
                 },
                 "minecraft:food": {
                   "nutrition": 2,
