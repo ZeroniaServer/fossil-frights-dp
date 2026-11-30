@@ -1,0 +1,49 @@
+{
+  "parent": "fossil_frights:detection_root",
+  "criteria": {
+    "obtain_carrot_cake_while_riding_pig": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:pig"
+            }
+          }
+        },
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "itemID": "carrot_cake"
+            }
+          }
+        }
+      }
+    },
+    "started_riding_pig": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:vehicle": {
+              "minecraft:entity_type": "minecraft:pig"
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtain_carrot_cake_while_riding_pig",
+      "started_riding_pig"
+    ]
+  ],
+  "rewards": {
+    "function": "fossil_frights:items/carrot_cake/trigger_model_change_check"
+  }
+}

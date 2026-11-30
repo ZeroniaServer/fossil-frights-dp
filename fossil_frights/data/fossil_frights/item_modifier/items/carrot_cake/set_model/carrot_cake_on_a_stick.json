@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "predicates": {
+      "minecraft:custom_data": {
+        "itemID": "carrot_cake"
+      }
+    }
+  },
+  "on_pass": {
+    "type": "minecraft:set_components",
+    "components": {
+      "minecraft:item_model": "fossil_frights:items/heists/loot/carrot_cake_on_a_stick"
+    }
+  }
+}
