@@ -16,7 +16,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:saddle",
+          "name": "fossil_frights:items/fishing/saddle",
           "weight": 15
         },
         {
