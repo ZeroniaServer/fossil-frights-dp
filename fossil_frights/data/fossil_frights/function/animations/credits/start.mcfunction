@@ -35,7 +35,7 @@ data modify storage fossil_frights:credits credits set value [\
             "RiverTiger76",\
             "dork_orc",\
             "marten213",\
-            "Snakemaster",\
+            "Sir_Sucho",\
             "Hydrintegral",\
             "",\
             "",\
@@ -86,11 +86,13 @@ data modify storage fossil_frights:credits credits set value [\
             "Michael2_3B",\
             "PistonLord",\
             "Power_Blackflame",\
+            "builder993",\
+            "DragonRider542",\
             "TheOnlyMann",\
-            "Tomiebeer2",\
             "Trashpanda__",\
             "vorticepen",\
             "Yatloaf",\
+            "lifeofchrome",\
             "Z_Dart",\
         ],\
         right: [\
@@ -101,6 +103,7 @@ data modify storage fossil_frights:credits credits set value [\
             "Cag2",\
             "Cyrinthial",\
             "Gewoon_Stefan_",\
+            "Tomiebeer2",\
             "Ialo01",\
             "iRobo",\
             "LionZeb",\
