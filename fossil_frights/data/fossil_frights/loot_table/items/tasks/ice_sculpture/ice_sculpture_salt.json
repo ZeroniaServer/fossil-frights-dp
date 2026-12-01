@@ -26,6 +26,10 @@
                       {
                         "translate": "ff.item.ice_sculpture_salt.description.melt_ice_sculpture.throw",
                         "color": "yellow"
+                      },
+                      {
+                        "keybind": "key.use",
+                        "color": "yellow"
                       }
                     ]
                   }
@@ -35,6 +39,12 @@
                 },
                 "minecraft:custom_data": {
                   "itemID": "ice_sculpture_salt"
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 2147483647,
+                  "animation": "none",
+                  "sound": "minecraft:intentionally_empty",
+                  "has_consume_particles": false
                 }
               }
             },
