@@ -757,3 +757,7 @@ data modify storage fossil_frights:session saved_scoreboard_objectives set value
     "temple_run_time",\
     "temple_run_best",\
 ]
+
+# Migrate player data
+execute if data storage fossil_frights:player_data {} run data modify storage fossil_frights.data:player_data {} set from storage fossil_frights:player_data {}
+data remove storage fossil_frights:player_data {}
