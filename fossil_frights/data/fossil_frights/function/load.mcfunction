@@ -759,5 +759,5 @@ data modify storage fossil_frights:session saved_scoreboard_objectives set value
 ]
 
 # Migrate player data
-execute if data storage fossil_frights:player_data {} run data modify storage fossil_frights.data:player_data {} set from storage fossil_frights:player_data {}
-data remove storage fossil_frights:player_data {}
+execute if data storage fossil_frights:player_data players run data modify storage fossil_frights.data:player_data players set from storage fossil_frights:player_data players
+data remove storage fossil_frights:player_data players
