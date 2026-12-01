@@ -12,5 +12,7 @@ function fossil_frights:tasks/messages/show_complete_macro with storage fossil_f
 scoreboard players add $task_completed_total ff_task_state 1
 clear @a[predicate=fossil_frights:player/team/guard] minecraft:written_book[minecraft:custom_data~{ff_task_book:{id:"naughty_or_nice"}}] 1
 scoreboard players set $naughty_or_nice_done ff_task_state 1
+tag @a[predicate=fossil_frights:player/team/guard] add obtained_santasaurus_plushie
+function fossil_frights:items/plushies/reward_item/santasaurus
 function fossil_frights:tasks/tracker/refresh
 function fossil_frights:tasks/check_day_complete

@@ -1,0 +1,1 @@
+function fossil_frights:items/plushies/grant_owned {id:"santasaurus",tag:"obtained_santasaurus_plushie"}
