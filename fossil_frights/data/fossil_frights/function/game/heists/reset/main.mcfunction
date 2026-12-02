@@ -1,3 +1,4 @@
+function fossil_frights:game/meganog/reset
 tag @a remove ff_has_dinonog
 function fossil_frights:game/heists/loot/reset_avalanche_lock
 function fossil_frights:game/heists/detonator/cleanup
