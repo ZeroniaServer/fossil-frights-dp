@@ -15,6 +15,7 @@ tag @e[type=minecraft:item_display,tag=ff_security_gate] add ff_security_gate.si
 place template fossil_frights:lava/phase_0 -26 69 17
 scoreboard players set #lava_mode ff_hazard_rng 0
 scoreboard players set #lava_phase ff_hazard_rng 0
+schedule function fossil_frights:hazard/lava/extinguish_all_guards 2t
 scoreboard players set #lava_anim_phase ff_hazard_rng 0
 scoreboard players set #lava_anim_timer ff_hazard_rng 0
 
