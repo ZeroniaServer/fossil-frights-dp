@@ -11,7 +11,7 @@
 
 scoreboard players set #dinonog_drain ff_dinonog 2
 
-execute if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:game_state/heist_mode_active if score $heist_guard_count ff_heist matches 2.. run scoreboard players operation #dinonog_drain ff_dinonog += $party_member_count ff_game_state
+execute if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:game_state/heist_mode_active if score $party_member_count ff_game_state matches 2.. run scoreboard players operation #dinonog_drain ff_dinonog += $party_member_count ff_game_state
 execute if predicate fossil_frights:game_state/heist_mode_active if score $heist_guard_count ff_heist matches 2.. run scoreboard players operation #dinonog_drain ff_dinonog += $heist_guard_count ff_heist
 
 # Remove the first guard's contribution to the base drain rate
