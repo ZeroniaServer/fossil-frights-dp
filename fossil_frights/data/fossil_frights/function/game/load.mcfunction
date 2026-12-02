@@ -19,3 +19,5 @@ execute as @a[predicate=fossil_frights:player/team/thief] run function fossil_fr
 execute as @a[predicate=fossil_frights:player/team/spectator] run function fossil_frights:player/set_team/lobby
 function fossil_frights:tasks/task_book_shelf/reset
 function fossil_frights:animations/security_gate/load
+function fossil_frights:frightmas/barytender/reset
+function fossil_frights:frightmas/barytender/spawn
