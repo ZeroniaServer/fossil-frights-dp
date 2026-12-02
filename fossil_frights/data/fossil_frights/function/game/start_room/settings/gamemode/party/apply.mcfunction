@@ -15,6 +15,7 @@ scoreboard players set $heist_button_lock ff_game_state 40
 scoreboard players set $party_button_lock ff_game_state 40
 execute positioned 20.0 71.0 28.0 as @e[limit=1,dx=0,dy=0,dz=0,type=minecraft:interaction,tag=ff_button] run function fossil_frights:interactions/button/enable
 scoreboard players operation $game_running ff_game_state = $settings_saved_game_running ff_game_state
+execute if predicate fossil_frights:game_state/game_running in minecraft:overworld unless entity @e[type=minecraft:interaction,tag=ff_meganog,limit=1] run function fossil_frights:game/meganog/setup
 scoreboard players operation $day_active ff_day = $settings_saved_day_active ff_day
 scoreboard players operation $day_current ff_day = $settings_saved_day_current ff_day
 function fossil_frights:game/start_room/settings/board/refresh

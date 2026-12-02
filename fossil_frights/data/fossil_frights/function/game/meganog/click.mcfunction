@@ -2,9 +2,14 @@ advancement revoke @s only fossil_frights:interactions/meganog
 execute unless predicate fossil_frights:game_state/game_running run return 0
 execute unless predicate fossil_frights:player/is_playing run return 0
 execute if score $meganog_cooldown ff_heist matches 1.. run return run function fossil_frights:game/meganog/unavailable
-execute store result score $meganog_given ff_heist run loot give @s loot fossil_frights:items/storage/dinonog
+execute if predicate fossil_frights:game_state/heist_mode_active in minecraft:overworld positioned 9.5 70.0 49.5 run function fossil_frights:game/meganog/evil_state
+execute if predicate fossil_frights:player/team/thief unless score $meganog_evil ff_heist matches 1 run return run function fossil_frights:game/meganog/guard_nearby
+execute if predicate fossil_frights:player/team/thief store result score $meganog_given ff_heist run loot give @s loot fossil_frights:items/heists/evilnog
+execute unless predicate fossil_frights:player/team/thief store result score $meganog_given ff_heist run loot give @s loot fossil_frights:items/storage/dinonog
 execute unless score $meganog_given ff_heist matches 1.. run return run function fossil_frights:player/actionbar/show/generic/barytender_inventory_full
 scoreboard players set $meganog_cooldown ff_heist 30
+scoreboard players set $meganog_evil ff_heist 0
+schedule clear fossil_frights:game/meganog/evil_tick
 scoreboard players set $meganog_drain ff_heist 0
 schedule function fossil_frights:game/meganog/drain 1t replace
 execute in minecraft:overworld as @e[type=minecraft:interaction,tag=ff_meganog,limit=1] at @s run playsound minecraft:item.honey_bottle.drink block @a[distance=..8] ~ ~ ~ 1 1

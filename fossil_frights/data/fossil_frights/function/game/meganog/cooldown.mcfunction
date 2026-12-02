@@ -40,4 +40,5 @@ execute if score $meganog_cooldown ff_heist matches 7 run item modify entity @e[
 execute if score $meganog_cooldown ff_heist matches 3 run item modify entity @e[type=minecraft:item_display,tag=ff_meganog,limit=1] contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:items/frightmas/meganog/7"}}
 execute if score $meganog_cooldown ff_heist matches 0 in minecraft:overworld as @e[type=minecraft:interaction,tag=ff_meganog,limit=1] at @s run playsound minecraft:entity.witch.drink block @a[distance=..8] ~ ~ ~ 1 1
 execute if score $meganog_cooldown ff_heist matches 0 run item modify entity @e[type=minecraft:item_display,tag=ff_meganog,limit=1] contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:items/frightmas/meganog/8"}}
+execute if score $meganog_cooldown ff_heist matches 0 if predicate fossil_frights:game_state/heist_mode_active run schedule function fossil_frights:game/meganog/evil_tick 1t replace
 execute if score $meganog_cooldown ff_heist matches 1.. run schedule function fossil_frights:game/meganog/cooldown 1s replace
