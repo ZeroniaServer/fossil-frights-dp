@@ -1,5 +1,6 @@
 # Logic:
 # By default, dinonog drains at a rate of 2 per tick and the maximum value is 7200
+# The maximum 
 # In heists and party mode, dinonog drains at a rate of 1 per tick per player on ff_guard
 # In heists, if there are more thieves than guards, the difference between the guards and thieves is subtracted from the drain rate, with the minimum being 2 per tick
 
