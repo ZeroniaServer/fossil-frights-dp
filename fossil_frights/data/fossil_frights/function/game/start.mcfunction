@@ -26,6 +26,7 @@ scoreboard players set #dinonog_drain ff_dinonog 0
 scoreboard players set #dinonog_display ff_dinonog 7200
 scoreboard players set #dinonog_max ff_dinonog 7200
 scoreboard players set #dinonog_last_frame ff_dinonog -1
+scoreboard players set #meganog_cooldown_seconds ff_meganog 60
 function fossil_frights:frights/dinonog/update
 function fossil_frights:animations/defeat/stop
 function fossil_frights:join/join_pads/setup

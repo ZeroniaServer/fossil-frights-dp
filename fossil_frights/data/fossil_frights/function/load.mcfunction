@@ -318,7 +318,6 @@ scoreboard players set #5 ff_constant 5
 scoreboard players set #6 ff_constant 6
 scoreboard players set #7 ff_constant 7
 scoreboard players set #8 ff_constant 8
-scoreboard players set #meganog_cooldown_seconds ff_heist 60
 scoreboard players set #9 ff_constant 9
 scoreboard players set #10 ff_constant 10
 scoreboard players set #16 ff_constant 16
