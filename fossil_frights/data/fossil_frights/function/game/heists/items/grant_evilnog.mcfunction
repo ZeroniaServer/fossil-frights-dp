@@ -1,4 +1,5 @@
 execute if predicate fossil_frights:player/inventory/evilnog run return 0
+execute if score #dinonog_bar ff_dinonog matches ..0 run return 0
 execute if score $timer_frozen ff_day matches 1 run return 0
 execute unless score $heist_round_active ff_game_state matches 1 run return 0
 execute unless score $heist_stopwatch_active ff_heist matches 1 run return 0
