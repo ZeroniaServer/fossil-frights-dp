@@ -1,4 +1,5 @@
 execute unless predicate fossil_frights:game_state/heist_mode_active if score $day_active ff_day matches 1 if score $timer_started ff_day matches 1 if score $timer_frozen ff_day matches 0 if score #dinonog_bar ff_dinonog matches 1.. run scoreboard players operation #dinonog_bar ff_dinonog -= #dinonog_drain ff_dinonog
+execute unless predicate fossil_frights:game_state/heist_mode_active if score #dinonog_bar ff_dinonog matches ..-1 run scoreboard players set #dinonog_bar ff_dinonog 0
 
 # execute if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:frights/dinonog/guard_pity
 execute if predicate fossil_frights:game_state/heist_mode_active if score $timer_frozen ff_day matches 0 if score #dinonog_bar ff_dinonog matches 1.. run scoreboard players operation #dinonog_bar ff_dinonog -= #dinonog_drain ff_dinonog
