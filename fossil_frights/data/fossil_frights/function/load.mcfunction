@@ -544,6 +544,7 @@ schedule function fossil_frights:player/damage/tick 1t
 schedule function fossil_frights:player/name_tag/load 1t
 schedule function fossil_frights:player/health_regeneration/tick 1t
 schedule function fossil_frights:player/sprint_ability/tick 1t
+schedule function fossil_frights:game/heists/invisibility_fx/tick 1t
 
 gamerule minecraft:fire_spread_radius_around_player 0
 gamerule minecraft:mob_griefing false
