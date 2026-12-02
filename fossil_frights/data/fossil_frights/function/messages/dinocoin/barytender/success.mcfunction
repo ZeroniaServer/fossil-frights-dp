@@ -1,3 +1,4 @@
+function fossil_frights:animations/dinocoin/barytender/message/cooldown
 execute if score @s ff_barytender_streak matches 0 run return run tellraw @s {"translate":"ff.barytender.success_0","color":"white","with":[{"translate":"ff.barytender.name","color":"#944D1E"}]}
 execute if score @s ff_barytender_streak matches 1 run return run tellraw @s {"translate":"ff.barytender.success_1","color":"white","with":[{"translate":"ff.barytender.name","color":"#944D1E"}]}
 execute if score @s ff_barytender_streak matches 2 run return run tellraw @s {"translate":"ff.barytender.success_2","color":"white","with":[{"translate":"ff.barytender.name","color":"#944D1E"}]}

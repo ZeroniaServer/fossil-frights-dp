@@ -51,6 +51,7 @@ scoreboard objectives add ff_lock_click_ttl dummy
 scoreboard objectives add ff_hazard_active dummy
 scoreboard objectives add ff_coin_used_run dummy
 scoreboard objectives add ff_barytender_streak dummy
+scoreboard objectives add ff_bary_chat_until dummy
 scoreboard objectives add ff_barytender_last_clicked dummy
 scoreboard objectives add ff_hazard_rng dummy
 scoreboard objectives add ff_door_angle dummy
