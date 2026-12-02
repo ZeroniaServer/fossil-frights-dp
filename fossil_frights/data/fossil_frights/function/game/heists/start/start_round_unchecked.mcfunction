@@ -7,8 +7,6 @@ scoreboard players set #dinonog_bar ff_dinonog 7200
 scoreboard players set #dinonog_drain ff_dinonog 0
 scoreboard players set #dinonog_display ff_dinonog 7200
 scoreboard players set #dinonog_last_frame ff_dinonog -1
-scoreboard players set #dinonog_bar ff_evilnog 0
-scoreboard players set #dinonog_evil_state ff_evilnog 0
 function fossil_frights:messages/bossbar/game_starting
 bossbar add fossil_frights:hazards [{"text":""}]
 bossbar set fossil_frights:hazards players @a
