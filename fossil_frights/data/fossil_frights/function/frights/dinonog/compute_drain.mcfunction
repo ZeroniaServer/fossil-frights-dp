@@ -6,7 +6,7 @@
 
 # Meganog Cooldown Logic:
 # Meganog's cooldown is the time it takes for a quarter of the full meter to drain
-# Outside of heists, this is doubled
+# Outside of heists, it is 60 seconds
 
 
 scoreboard players set #dinonog_drain ff_dinonog 2
@@ -29,4 +29,4 @@ scoreboard players operation #meganog_cooldown_seconds ff_meganog /= #4 ff_const
 
 scoreboard players operation #meganog_cooldown_seconds ff_meganog /= #ticks_per_second ff_constant
 
-execute if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:game_state/heist_mode_active run scoreboard players operation #meganog_cooldown_seconds ff_meganog *= #2 ff_constant
+execute unless predicate fossil_frights:game_state/heist_mode_active if score $party_member_count ff_game_state matches 1 run scoreboard players set #meganog_cooldown_seconds ff_meganog 60
