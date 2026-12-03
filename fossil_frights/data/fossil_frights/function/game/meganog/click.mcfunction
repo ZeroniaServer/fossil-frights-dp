@@ -1,6 +1,7 @@
 advancement revoke @s only fossil_frights:interactions/meganog
 execute unless predicate fossil_frights:game_state/game_running run return 0
 execute unless predicate fossil_frights:player/is_playing run return 0
+execute if predicate fossil_frights:game_state/heist_mode_active if predicate fossil_frights:player/team/guard if items entity @s fossil_frights:player/all *[minecraft:custom_data~{itemID:"dinonog"}] run return run function fossil_frights:key/lock/dinonog_denied
 execute if score $meganog_cooldown ff_meganog matches 1.. run return run function fossil_frights:game/meganog/unavailable
 execute if predicate fossil_frights:game_state/heist_mode_active in minecraft:overworld positioned 9.5 70.0 49.5 run function fossil_frights:game/meganog/evil_state
 execute if predicate fossil_frights:player/team/thief unless score $meganog_evil ff_meganog matches 1 run return run function fossil_frights:game/meganog/guard_nearby
