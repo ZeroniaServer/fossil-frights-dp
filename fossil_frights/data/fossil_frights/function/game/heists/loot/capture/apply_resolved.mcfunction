@@ -20,7 +20,7 @@ data modify storage fossil_frights:heists_loot_capture text_component set value 
 data modify storage fossil_frights:heists_loot_capture text_component.insertion set from entity @s Item.components.minecraft:custom_data.itemID
 scoreboard players display numberformat #item_name ff_dummy fixed {storage:"fossil_frights:heists_loot_capture",nbt:"text_component",interpret:true}
 data remove storage fossil_frights:heists_loot_capture text_component
-execute on origin run tellraw @a {translate:"ff.heists.loot_captured",color:"yellow",with:[{selector:"@s"},{score:{name:"#item_name",objective:"ff_dummy"},color:"gold"},{translate:"ff.heists.loot_captured.amount",color:"gold",with:[{score:{name:"#capture_value",objective:"ff_heist_loot_value"}}]}]}
+execute on origin run tellraw @a {translate:"ff.messages.capture",color:"yellow",with:[{translate:"ff.heists.loot_captured",with:[{selector:"@s"},{score:{name:"#item_name",objective:"ff_dummy"},color:"gold"},{translate:"ff.heists.loot_captured.amount",color:"gold",with:[{score:{name:"#capture_value",objective:"ff_heist_loot_value"}}]}]}]}
 
 item modify entity @s contents fossil_frights:deduct_1
 execute if items entity @s contents *[count~{min:1}] run function fossil_frights:items/dropped_items/util/set_guard_pickup_delay
