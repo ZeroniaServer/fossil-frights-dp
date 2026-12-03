@@ -1,3 +1,5 @@
+execute if items entity @s contents *[custom_data~{ff_heist_rules:{is_heavy:true}}] on origin if predicate fossil_frights:player/team/thief run advancement grant @s[gamemode=!spectator] only fossil_frights:02_achievements/heists_wow_thats_heavy
+
 execute if items entity @s contents *[custom_data~{itemID:"poster_tube"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_poster_tube"}
 execute if items entity @s contents *[custom_data~{itemID:"ghast_plushie"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_ghast_plushie"}
 execute if items entity @s contents *[custom_data~{itemID:"piglin_head"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_piglin_head"}
@@ -37,17 +39,11 @@ execute if items entity @s contents *[custom_data~{itemID:"hot_chocolate"}] run 
 execute if items entity @s contents *[custom_data~{itemID:"misplaced_scissors"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_misplaced_scissors"}
 execute if items entity @s contents *[custom_data~{itemID:"hoverboard"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_hoverboard"}
 execute if items entity @s contents *[custom_data~{itemID:"spyglass"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_spyglass"}
-execute if items entity @s contents *[custom_data~{itemID:"treasure_chest"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"treasure_chest"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_treasure_chest"}
-execute if items entity @s contents *[custom_data~{itemID:"warden"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"warden"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_warden"}
-execute if items entity @s contents *[custom_data~{itemID:"crab"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"crab"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_crab"}
-execute if items entity @s contents *[custom_data~{itemID:"raptor_skull"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"raptor_skull"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_raptor_skull"}
-execute if items entity @s contents *[custom_data~{itemID:"biplane"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"biplane"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_biplane"}
-execute if items entity @s contents *[custom_data~{itemID:"vault"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"vault"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_vault"}
 execute if items entity @s contents *[custom_data~{itemID:"diamond"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_diamond"}
 execute if items entity @s contents *[custom_data~{itemID:"gingerbread_man"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_gingerbread_man"}
@@ -57,9 +53,6 @@ execute if items entity @s contents *[custom_data~{itemID:"lost_egg"}] run funct
 execute if items entity @s contents *[custom_data~{itemID:"armor_trim"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_armor_trim"}
 execute if items entity @s contents *[custom_data~{itemID:"penguin_eggs"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_penguin_eggs"}
 execute if items entity @s contents *[custom_data~{itemID:"claw"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_claw"}
-execute if items entity @s contents *[custom_data~{itemID:"mammoth_tusk"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"mammoth_tusk"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_mammoth_tusk"}
-execute if items entity @s contents *[custom_data~{itemID:"gold_shark"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"gold_shark"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_gold_shark"}
-execute if items entity @s contents *[custom_data~{itemID:"giant_acorn"}] run advancement grant @p[predicate=fossil_frights:player/team/thief,gamemode=!spectator,distance=..10] only fossil_frights:02_achievements/heists_wow_thats_heavy
 execute if items entity @s contents *[custom_data~{itemID:"giant_acorn"}] run function fossil_frights:game/heists/loot/capture/apply {key:"$loot_giant_acorn"}
