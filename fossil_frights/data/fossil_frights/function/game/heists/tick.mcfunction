@@ -1,6 +1,7 @@
 execute if score $heist_button_lock ff_game_state matches 1.. run scoreboard players remove $heist_button_lock ff_game_state 1
 execute if score $heist_button_lock ff_game_state matches ..0 run scoreboard players set $heist_button_lock ff_game_state 0
 execute unless predicate fossil_frights:game_state/heist_mode_active run return 0
+execute as @a[predicate=fossil_frights:player/team/guard,gamemode=!spectator] at @s if predicate fossil_frights:location/room/other/thief_vents run function fossil_frights:game/heists/guard_vent_effects
 function fossil_frights:items/heists/camera_remote/damage_tick
 function fossil_frights:game/heists/capture_point/tick
 function fossil_frights:game/heists/loot/capture/tick
