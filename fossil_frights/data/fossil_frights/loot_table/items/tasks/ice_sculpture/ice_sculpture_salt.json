@@ -45,6 +45,11 @@
                   "animation": "none",
                   "sound": "minecraft:intentionally_empty",
                   "has_consume_particles": false
+                },
+                "minecraft:use_effects": {
+                  "can_sprint": true,
+                  "speed_multiplier": 1,
+                  "interact_vibrations": false
                 }
               }
             },
