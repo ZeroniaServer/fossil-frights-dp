@@ -11,7 +11,6 @@ scoreboard players operation $meganog_total ff_meganog = #meganog_cooldown_secon
 execute unless score $meganog_total ff_meganog matches 9.. run scoreboard players set $meganog_total ff_meganog 9
 scoreboard players operation $meganog_cooldown ff_meganog = $meganog_total ff_meganog
 scoreboard players set $meganog_frame_last ff_meganog 0
-scoreboard players set $meganog_evil ff_meganog 0
 schedule clear fossil_frights:game/meganog/evil_tick
 scoreboard players set $meganog_drain ff_meganog 0
 schedule function fossil_frights:game/meganog/drain 1t replace
