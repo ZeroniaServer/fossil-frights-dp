@@ -10,8 +10,8 @@ execute unless score $meganog_given ff_meganog matches 1.. run return run functi
 scoreboard players operation $meganog_total ff_meganog = #meganog_cooldown_seconds ff_meganog
 execute unless score $meganog_total ff_meganog matches 9.. run scoreboard players set $meganog_total ff_meganog 9
 scoreboard players operation $meganog_cooldown ff_meganog = $meganog_total ff_meganog
+scoreboard players set $meganog_frame ff_meganog 0
 scoreboard players set $meganog_frame_last ff_meganog 0
-schedule clear fossil_frights:game/meganog/evil_tick
 scoreboard players set $meganog_drain ff_meganog 0
 schedule function fossil_frights:game/meganog/drain 1t replace
 execute in minecraft:overworld as @e[type=minecraft:interaction,tag=ff_meganog,limit=1] at @s run playsound minecraft:item.honey_bottle.drink block @a[distance=..8] ~ ~ ~ 1 1

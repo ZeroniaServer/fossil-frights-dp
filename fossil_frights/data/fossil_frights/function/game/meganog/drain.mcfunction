@@ -15,6 +15,7 @@ execute if score $meganog_evil ff_meganog matches 1 if score $meganog_drain ff_m
 execute if score $meganog_evil ff_meganog matches 1 if score $meganog_drain ff_meganog matches 15 run item modify entity @e[type=minecraft:item_display,tag=ff_meganog,limit=1] contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:items/frightmas/meganog/evil2"}}
 execute if score $meganog_evil ff_meganog matches 1 if score $meganog_drain ff_meganog matches 18 run item modify entity @e[type=minecraft:item_display,tag=ff_meganog,limit=1] contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:items/frightmas/meganog/evil1"}}
 
-execute if score $meganog_drain ff_meganog matches 20 run item modify entity @e[type=minecraft:item_display,tag=ff_meganog,limit=1] contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:items/frightmas/meganog/0"}}
+execute if score $meganog_drain ff_meganog matches 20 if score $meganog_evil ff_meganog matches 0 run item modify entity @e[type=minecraft:item_display,tag=ff_meganog,limit=1] contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:items/frightmas/meganog/0"}}
+execute if score $meganog_drain ff_meganog matches 20 if score $meganog_evil ff_meganog matches 1 run item modify entity @e[type=minecraft:item_display,tag=ff_meganog,limit=1] contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:items/frightmas/meganog/evil0"}}
 
 execute if score $meganog_drain ff_meganog matches ..19 run schedule function fossil_frights:game/meganog/drain 1t replace
