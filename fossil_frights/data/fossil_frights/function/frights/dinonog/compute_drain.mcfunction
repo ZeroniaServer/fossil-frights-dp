@@ -21,7 +21,7 @@ execute if score #dinonog_drain ff_dinonog matches ..1 run scoreboard players se
 execute if predicate fossil_frights:game_state/heist_mode_active if score $heist_guard_count ff_heist < $heist_thief_count ff_heist if score #heist_team_size_diff ff_heist >= $heist_guard_count ff_heist run scoreboard players set #dinonog_drain ff_dinonog 0
 
 scoreboard players operation #meganog_cooldown_seconds ff_meganog = #dinonog_max ff_dinonog
-scoreboard players operation #meganog_cooldown_seconds ff_meganog /= #dinonog_drain ff_dinonog
+execute if score #dinonog_drain ff_dinonog matches 1.. run scoreboard players operation #meganog_cooldown_seconds ff_meganog /= #dinonog_drain ff_dinonog
 scoreboard players operation #meganog_cooldown_seconds ff_meganog /= #4 ff_constant
 
 scoreboard players operation #meganog_cooldown_seconds ff_meganog /= #ticks_per_second ff_constant

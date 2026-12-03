@@ -1,3 +1,4 @@
+execute if score #dinonog_bar ff_evilnog matches 1.. run return run function fossil_frights:frights/dinonog/update_glyph_evil
 # Dinonog meter (positive)
 execute if score #dinonog_frame ff_dinonog matches 0 run bossbar set fossil_frights:dinonog name {text:"\ue700",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
 execute if score #dinonog_frame ff_dinonog matches 1 run bossbar set fossil_frights:dinonog name {text:"\ue701",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
@@ -41,44 +42,3 @@ execute if score #dinonog_frame ff_dinonog matches 38 run bossbar set fossil_fri
 
 # Empty meter
 execute if score #dinonog_frame ff_dinonog matches 39 run bossbar set fossil_frights:dinonog name {text:"\ue727",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-
-# Evilnog meter (negative)
-execute if score #dinonog_frame ff_dinonog matches 40 run bossbar set fossil_frights:dinonog name {text:"\ue728",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 41 run bossbar set fossil_frights:dinonog name {text:"\ue729",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 42 run bossbar set fossil_frights:dinonog name {text:"\ue72a",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 43 run bossbar set fossil_frights:dinonog name {text:"\ue72b",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 44 run bossbar set fossil_frights:dinonog name {text:"\ue72c",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 45 run bossbar set fossil_frights:dinonog name {text:"\ue72d",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 46 run bossbar set fossil_frights:dinonog name {text:"\ue72e",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 47 run bossbar set fossil_frights:dinonog name {text:"\ue72f",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 48 run bossbar set fossil_frights:dinonog name {text:"\ue730",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 49 run bossbar set fossil_frights:dinonog name {text:"\ue731",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 50 run bossbar set fossil_frights:dinonog name {text:"\ue732",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 51 run bossbar set fossil_frights:dinonog name {text:"\ue733",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 52 run bossbar set fossil_frights:dinonog name {text:"\ue734",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 53 run bossbar set fossil_frights:dinonog name {text:"\ue735",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 54 run bossbar set fossil_frights:dinonog name {text:"\ue736",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 55 run bossbar set fossil_frights:dinonog name {text:"\ue737",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 56 run bossbar set fossil_frights:dinonog name {text:"\ue738",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 57 run bossbar set fossil_frights:dinonog name {text:"\ue739",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 58 run bossbar set fossil_frights:dinonog name {text:"\ue73a",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 59 run bossbar set fossil_frights:dinonog name {text:"\ue73b",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 60 run bossbar set fossil_frights:dinonog name {text:"\ue73c",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 61 run bossbar set fossil_frights:dinonog name {text:"\ue73d",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 62 run bossbar set fossil_frights:dinonog name {text:"\ue73e",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 63 run bossbar set fossil_frights:dinonog name {text:"\ue73f",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 64 run bossbar set fossil_frights:dinonog name {text:"\ue740",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 65 run bossbar set fossil_frights:dinonog name {text:"\ue741",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 66 run bossbar set fossil_frights:dinonog name {text:"\ue742",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 67 run bossbar set fossil_frights:dinonog name {text:"\ue743",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 68 run bossbar set fossil_frights:dinonog name {text:"\ue744",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 69 run bossbar set fossil_frights:dinonog name {text:"\ue745",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 70 run bossbar set fossil_frights:dinonog name {text:"\ue746",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 71 run bossbar set fossil_frights:dinonog name {text:"\ue747",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 72 run bossbar set fossil_frights:dinonog name {text:"\ue748",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 73 run bossbar set fossil_frights:dinonog name {text:"\ue749",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 74 run bossbar set fossil_frights:dinonog name {text:"\ue74a",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 75 run bossbar set fossil_frights:dinonog name {text:"\ue74b",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 76 run bossbar set fossil_frights:dinonog name {text:"\ue74c",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 77 run bossbar set fossil_frights:dinonog name {text:"\ue74d",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
-execute if score #dinonog_frame ff_dinonog matches 78 run bossbar set fossil_frights:dinonog name {text:"\ue74e",font:"fossil_frights:dinonog_meter/meter",color:"#7c7c08",shadow_color:[0,0,0,0]}
