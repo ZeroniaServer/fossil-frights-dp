@@ -46,6 +46,7 @@ scoreboard players reset @a ff_heist_loot_captured_round
 scoreboard players reset @a ff_heist_keyed_loot_captured_round
 scoreboard players reset @a ff_heist_keys_stolen_round
 scoreboard players reset @a ff_heist_deaths_round
+scoreboard players reset @a ff_heist_dinonog_drank_round
 scoreboard players set @a ff_heist_deaths_baseline 0
 scoreboard players reset @a ff_heist_thieves_killed_round
 scoreboard players reset @a ff_heist_thaw_fx

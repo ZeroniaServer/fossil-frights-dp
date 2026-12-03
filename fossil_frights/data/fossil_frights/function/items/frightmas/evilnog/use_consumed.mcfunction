@@ -5,4 +5,5 @@ execute if score #dinonog_bar ff_dinonog matches 0 run scoreboard players set #h
 execute if score #dinonog_bar ff_dinonog matches 0 run scoreboard players set #h_timer ff_hallucination 0
 execute if score #dinonog_bar ff_dinonog matches -7200.. run scoreboard players remove #dinonog_bar ff_dinonog 3600
 execute if score #dinonog_bar ff_dinonog matches ..-7200 run scoreboard players set #dinonog_bar ff_dinonog -7200
+scoreboard players add @s ff_heist_dinonog_drank_round 1
 function fossil_frights:frights/dinonog/update

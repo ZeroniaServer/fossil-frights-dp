@@ -259,6 +259,7 @@ scoreboard objectives add ff_heist_keyed_loot_captured_round dummy
 scoreboard objectives add ff_heist_keys_stolen_round dummy
 scoreboard objectives add ff_heist_deaths_round dummy
 scoreboard objectives add ff_heist_thieves_killed_round dummy
+scoreboard objectives add ff_heist_dinonog_drank_round dummy
 scoreboard objectives add ff_button_unpress_timestamp dummy
 scoreboard objectives add ff_heist_thaw_fx dummy
 scoreboard objectives add ff_heist_paint_fx dummy
@@ -728,6 +729,7 @@ data modify storage fossil_frights:session saved_scoreboard_objectives set value
     "heist_keys_stolen_round",\
     "heist_deaths_round",\
     "heist_thieves_killed_round",\
+    "heist_dinonog_drank_round",\
     "heist_killer_pending",\
     "heist_killer_uuid_0",\
     "heist_killer_uuid_1",\

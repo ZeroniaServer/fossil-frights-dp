@@ -62,6 +62,7 @@ scoreboard players reset @a ff_heist_loot_captured_round
 scoreboard players reset @a ff_heist_keyed_loot_captured_round
 scoreboard players reset @a ff_heist_keys_stolen_round
 scoreboard players reset @a ff_heist_deaths_round
+scoreboard players reset @a ff_heist_dinonog_drank_round
 tag @a remove ff_heist_stat_participant
 tag @a remove ff_heist_stat_thief
 tag @a remove ff_heist_stat_guard
