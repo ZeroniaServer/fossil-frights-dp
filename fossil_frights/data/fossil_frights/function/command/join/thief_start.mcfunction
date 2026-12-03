@@ -1,0 +1,2 @@
+function fossil_frights:join/heists/start_thief
+function fossil_frights:command/join/enable_start_randomizer
