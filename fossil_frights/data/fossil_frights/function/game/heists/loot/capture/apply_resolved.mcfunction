@@ -15,6 +15,13 @@ execute as @a[predicate=fossil_frights:player/team/thief,gamemode=!spectator] at
 execute as @a[gamemode=spectator,tag=!ff_tutorial] at @s run playsound fossil_frights:heists.loot_capture master @s ~ ~ ~ 0.95 1
 particle minecraft:poof ~ ~0.1 ~ 0.08 0.08 0.08 0.03 8 force
 tag @a remove ff_heist_capture_credit_recipient
+
+data modify storage fossil_frights:heists_loot_capture text_component set value {selector:"@s",insertion:"",hover_event:{action:"show_text",value:""}}
+data modify storage fossil_frights:heists_loot_capture text_component.insertion set from entity @s Item.components.minecraft:custom_data.itemID
+scoreboard players display numberformat #item_name ff_dummy fixed {storage:"fossil_frights:heists_loot_capture",nbt:"text_component",interpret:true}
+data remove storage fossil_frights:heists_loot_capture text_component
+execute on origin run tellraw @a {translate:"ff.heists.loot_captured",color:"yellow",with:[{selector:"@s"},{score:{name:"#item_name",objective:"ff_dummy"},color:"gold"},{translate:"ff.heists.loot_captured.amount",color:"gold",with:[{score:{name:"#capture_value",objective:"ff_heist_loot_value"}}]}]}
+
 item modify entity @s contents fossil_frights:deduct_1
 execute if items entity @s contents *[count~{min:1}] run function fossil_frights:items/dropped_items/util/set_guard_pickup_delay
 execute if score $heist_loot ff_heist >= #heist_goal ff_heist unless score $victory_complete ff_game_state matches 1 run function fossil_frights:game/heists/end/thieves_win
