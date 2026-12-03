@@ -16,5 +16,5 @@ scoreboard players set $meganog_drain ff_meganog 0
 schedule function fossil_frights:game/meganog/drain 1t replace
 execute in minecraft:overworld as @e[type=minecraft:interaction,tag=ff_meganog,limit=1] at @s run playsound minecraft:item.honey_bottle.drink block @a[distance=..8] ~ ~ ~ 1 1
 execute if score $meganog_evil ff_meganog matches 0 run data modify entity @e[type=minecraft:text_display,tag=ff_meganog,limit=1] text set value {score:{name:"$meganog_cooldown",objective:"ff_meganog"},color:"#f6e1b1"}
-execute if score $meganog_evil ff_meganog matches 0 run data modify entity @e[type=minecraft:text_display,tag=ff_meganog,limit=1] text set value {score:{name:"$meganog_cooldown",objective:"ff_meganog"},color:"#ff8081"}
+execute if score $meganog_evil ff_meganog matches 1 run data modify entity @e[type=minecraft:text_display,tag=ff_meganog,limit=1] text set value {score:{name:"$meganog_cooldown",objective:"ff_meganog"},color:"#ff8081"}
 schedule function fossil_frights:game/meganog/cooldown 1s replace
