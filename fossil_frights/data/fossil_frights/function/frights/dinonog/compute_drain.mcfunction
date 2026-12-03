@@ -13,7 +13,7 @@ execute if predicate fossil_frights:game_state/heist_mode_active run scoreboard 
 scoreboard players add #dinonog_drain ff_dinonog 1
 
 execute if predicate fossil_frights:game_state/heist_mode_active if score $heist_guard_count ff_heist < $heist_thief_count ff_heist run scoreboard players operation #heist_team_size_diff ff_heist = $heist_thief_count ff_heist
-execute if predicate fossil_frights:game_state/heist_mode_active if score $heist_guard_count ff_heist < $heist_thief_count ff_heist run scoreboard players operation #heist_team_size_diff ff_heist -= $heist_guard_count ff_heis
+execute if predicate fossil_frights:game_state/heist_mode_active if score $heist_guard_count ff_heist < $heist_thief_count ff_heist run scoreboard players operation #heist_team_size_diff ff_heist -= $heist_guard_count ff_heist
 execute if predicate fossil_frights:game_state/heist_mode_active if score $heist_guard_count ff_heist < $heist_thief_count ff_heist run scoreboard players operation #dinonog_drain ff_dinonog -= #heist_team_size_diff ff_heist
 
 execute if score #dinonog_drain ff_dinonog matches ..1 run scoreboard players set #dinonog_drain ff_dinonog 2
