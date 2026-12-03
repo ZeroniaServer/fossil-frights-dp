@@ -21,7 +21,9 @@
                 },
                 "minecraft:equippable": {
                   "slot": "head",
-                  "equip_sound": {"sound_id": "fossil_frights:task.hohoho"}
+                  "equip_sound": {
+                    "sound_id": "fossil_frights:item.santasaurus_plushie.equip"
+                  }
                 },
                 "minecraft:custom_data": {
                   "itemID": "santasaurus_plushie",
