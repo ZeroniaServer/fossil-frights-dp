@@ -2,6 +2,9 @@ execute unless predicate fossil_frights:game_state/game_running run return 0
 execute unless score $meganog_cooldown ff_meganog matches 1.. run return 0
 scoreboard players remove $meganog_cooldown ff_meganog 1
 
+execute if score $meganog_evil ff_meganog matches 0 if score $meganog_cooldown ff_meganog matches 1.. run data modify entity @e[type=minecraft:text_display,tag=ff_meganog,limit=1] text set value {score:{name:"$meganog_cooldown",objective:"ff_meganog"},color:"#f6e1b1"}
+execute if score $meganog_evil ff_meganog matches 1 if score $meganog_cooldown ff_meganog matches 1.. run data modify entity @e[type=minecraft:text_display,tag=ff_meganog,limit=1] text set value {score:{name:"$meganog_cooldown",objective:"ff_meganog"},color:"#ff8081"}
+
 execute if score $meganog_cooldown ff_meganog matches 0 run data modify entity @e[type=minecraft:text_display,tag=ff_meganog,limit=1] text set value {text:""}
 
 scoreboard players operation $meganog_frame ff_meganog = $meganog_total ff_meganog
