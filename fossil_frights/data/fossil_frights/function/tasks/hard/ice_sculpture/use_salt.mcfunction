@@ -5,7 +5,7 @@ execute at @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver,limit=1] ru
 kill @s[type=minecraft:item]
 execute as @e[type=minecraft:item_display,tag=ff_ice_sculpture,limit=1] if predicate fossil_frights:entity/has_vehicle run ride @s dismount
 execute as @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver] if predicate fossil_frights:entity/has_vehicle run ride @s dismount
-execute as @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver] run data modify entity @s Motion set value [0.0d,0.0d,0.0d]
+execute as @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver] run data modify entity @s Motion set value [0,0,0]
 tp @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver] 68.5 82.0 46.5
 execute as @e[type=minecraft:item_display,tag=ff_ice_sculpture,limit=1] unless predicate fossil_frights:entity/has_vehicle if entity @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver,limit=1] run ride @s mount @e[type=minecraft:sulfur_cube,tag=ff_ice_sculpture_driver,limit=1]
 scoreboard players set $ice_sculpture_moved ff_task_state 0
