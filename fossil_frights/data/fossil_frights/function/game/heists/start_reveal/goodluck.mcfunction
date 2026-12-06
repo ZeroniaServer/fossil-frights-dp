@@ -20,7 +20,7 @@ execute unless score $settings_music_off ff_game_state matches 1 as @a[predicate
 execute unless score $settings_music_off ff_game_state matches 1 as @a[predicate=fossil_frights:player/team/guard] at @s run playsound fossil_frights:heists.music record @s ~ ~ ~ 1.0 1.0
 execute unless score $settings_music_off ff_game_state matches 1 as @a[predicate=fossil_frights:player/team/thief] run stopsound @s music
 execute unless score $settings_music_off ff_game_state matches 1 as @a[predicate=fossil_frights:player/team/thief] at @s run playsound fossil_frights:heists.music record @s ~ ~ ~ 1.0 1.0
-execute unless score $settings_music_off ff_game_state matches 1 as @a[gamemode=spectator] run stopsound @s music
-execute unless score $settings_music_off ff_game_state matches 1 as @a[gamemode=spectator] at @s run playsound fossil_frights:heists.music record @s ~ ~ ~ 1.0 1.0
+execute unless score $settings_music_off ff_game_state matches 1 as @a[predicate=fossil_frights:player/team/spectator] run stopsound @s music
+execute unless score $settings_music_off ff_game_state matches 1 as @a[predicate=fossil_frights:player/team/spectator] at @s run playsound fossil_frights:heists.music record @s ~ ~ ~ 1.0 1.0
 
 function fossil_frights:game/heists/start_reveal/go
