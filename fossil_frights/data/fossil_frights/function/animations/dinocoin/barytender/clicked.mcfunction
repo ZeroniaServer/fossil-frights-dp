@@ -12,7 +12,7 @@ execute unless score #barytender_given ff_game_state matches 1.. run return run 
 clear @s *[minecraft:custom_data~{itemID:"dinocoin"}] 1
 function fossil_frights:player/coins/add_used_this_run
 function fossil_frights:run_breakdown/event/add {code:"C",id:"06"}
-execute unless score @s ff_bary_chat_until > #gametime ff_global run function fossil_frights:messages/dinocoin/barytender/success
+function fossil_frights:messages/dinocoin/barytender/success
 execute unless score @s ff_barytender_streak matches 7.. run scoreboard players add @s ff_barytender_streak 1
 execute if score @s ff_barytender_streak matches 7.. run advancement grant @s only fossil_frights:02_achievements/ineggscusable
 scoreboard players set @s ff_barytender_last_clicked 0
