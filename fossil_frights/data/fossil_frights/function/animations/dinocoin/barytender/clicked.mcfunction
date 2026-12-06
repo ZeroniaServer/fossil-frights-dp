@@ -3,6 +3,8 @@ execute unless predicate fossil_frights:game_state/game_running run return 0
 execute unless predicate fossil_frights:player/is_playing run return 0
 execute unless predicate fossil_frights:game_state/heist_mode_active unless predicate fossil_frights:player/team/guard run return 0
 execute if predicate fossil_frights:game_state/heist_mode_active if predicate fossil_frights:player/team/guard if items entity @s fossil_frights:player/all *[minecraft:custom_data~{itemID:"dinonog"}] run return run function fossil_frights:key/lock/dinonog_denied
+execute if score $meganog_cooldown ff_meganog matches ..0 unless predicate fossil_frights:player/team/thief run return run function fossil_frights:game/meganog/click
+execute if score $meganog_cooldown ff_meganog matches ..0 if predicate fossil_frights:player/team/thief if score $meganog_evil ff_meganog matches 1.. run return run function fossil_frights:game/meganog/click
 execute unless items entity @s fossil_frights:player/all *[minecraft:custom_data~{itemID:"dinocoin"}] run return run function fossil_frights:animations/dinocoin/barytender/no_coin
 execute if predicate fossil_frights:game_state/heist_mode_active if predicate fossil_frights:player/team/thief store result score #barytender_given ff_game_state run loot give @s loot fossil_frights:items/heists/evilnog
 execute unless predicate fossil_frights:player/team/thief store result score #barytender_given ff_game_state run loot give @s loot fossil_frights:items/storage/dinonog
