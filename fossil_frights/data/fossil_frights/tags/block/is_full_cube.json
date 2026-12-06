@@ -1,5 +1,37 @@
 {
   "values": [
+    {
+      "id": "minecraft:brittle_ice",
+      "required": false
+    },
+    {
+      "id": "minecraft:calcite_pillar",
+      "required": false
+    },
+    {
+      "id": "minecraft:chiseled_packed_ice",
+      "required": false
+    },
+    {
+      "id": "minecraft:chiseled_soulshale",
+      "required": false
+    },
+    {
+      "id": "minecraft:packed_ice_bricks",
+      "required": false
+    },
+    {
+      "id": "minecraft:polished_calcite",
+      "required": false
+    },
+    {
+      "id": "minecraft:polished_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "minecraft:snow_bricks",
+      "required": false
+    },
     "#minecraft:leaves",
     "#minecraft:logs",
     "#minecraft:planks",
