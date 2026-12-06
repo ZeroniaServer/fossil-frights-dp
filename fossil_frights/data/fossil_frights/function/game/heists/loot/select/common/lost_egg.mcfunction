@@ -4,5 +4,4 @@ scoreboard players set $loot_lost_egg ff_heist_loot_value 100
 scoreboard players operation $loot_lost_egg ff_heist_sidebar = $heist_sidebar_slot ff_heist
 scoreboard players remove $heist_sidebar_slot ff_heist 1
 scoreboard players add $heist_common_selected ff_heist 1
-scoreboard players set #lost_egg ff_display_visible 0
 function fossil_frights:display/lost_egg/show
