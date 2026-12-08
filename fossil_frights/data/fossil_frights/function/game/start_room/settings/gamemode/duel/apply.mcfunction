@@ -8,6 +8,7 @@ execute if predicate fossil_frights:game_state/heist_mode_active run function fo
 function fossil_frights:game/party/reset
 scoreboard players set $party_mode_active ff_game_state 0
 scoreboard players set $heist_mode_active ff_game_state 0
+scoreboard players set $duel_mode_active ff_game_state 1
 function fossil_frights:game/heists/activate
 scoreboard players set $heist_button_lock ff_game_state 40
 scoreboard players set $party_button_lock ff_game_state 40
