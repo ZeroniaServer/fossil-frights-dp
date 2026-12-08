@@ -12,6 +12,7 @@ function fossil_frights:game/rejoin/login_restore
 execute unless score $defrost_timeline_sel ff_task_state matches 1 run item modify entity @s fossil_frights:player/filtered/defrost_tablets fossil_frights:items/fire_tablet/defrost_restore
 execute if score $defrost_timeline_done ff_task_state matches 1 run item modify entity @s fossil_frights:player/filtered/defrost_tablets fossil_frights:items/fire_tablet/defrost_restore
 execute if entity @s[tag=ff_rejoin_restored] run return 0
+scoreboard players reset @s ff_heist_guard_key_id
 tag @s remove ff_has_dinonog
 tag @s add ff_rejoin_login_reset_source
 execute if predicate fossil_frights:game_state/game_running unless entity @a[predicate=fossil_frights:player/team/guard,tag=!ff_rejoin_login_reset_source] unless entity @a[predicate=fossil_frights:player/team/thief,tag=!ff_rejoin_login_reset_source] unless entity @e[type=minecraft:marker,tag=ff_rejoin_marker] run function fossil_frights:game/reset/active_disconnect

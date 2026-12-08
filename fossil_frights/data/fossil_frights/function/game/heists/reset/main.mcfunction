@@ -3,6 +3,7 @@ tag @a remove ff_has_dinonog
 function fossil_frights:game/heists/loot/reset_avalanche_lock
 function fossil_frights:game/heists/detonator/cleanup
 function fossil_frights:game/rejoin/cleanup/all
+scoreboard players reset * ff_heist_guard_key_id
 scoreboard players set $heist_stopwatch_active ff_heist 0
 stopwatch remove fossil_frights:heist_round
 function fossil_frights:join/join_pads/clear

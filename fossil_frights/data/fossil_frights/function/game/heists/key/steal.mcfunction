@@ -3,6 +3,7 @@ execute store result storage fossil_frights:heist_key id int 1 run scoreboard pl
 scoreboard players set @a[tag=ff_heist_key_return_thief,limit=1] ff_heist_key_stolen_this_punch 0
 execute as @a[tag=ff_heist_key_return_thief,limit=1] run function fossil_frights:game/heists/key/insert_key with storage fossil_frights:heist_key
 execute unless entity @a[tag=ff_heist_key_return_thief,scores={ff_heist_key_stolen_this_punch=1},limit=1] run return 0
+function fossil_frights:game/heists/key/name_stolen_key with storage fossil_frights:heist_key
 scoreboard players set @s ff_heist_guard_has_key 0
 scoreboard players reset @s ff_key_cooldown
 item fill entity @s fossil_frights:player/filtered/heist_guard_key with air
