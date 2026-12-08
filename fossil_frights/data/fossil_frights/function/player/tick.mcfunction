@@ -51,6 +51,7 @@ execute if score @s ff_settings_confirm matches 9 run function fossil_frights:ga
 execute if score @s ff_settings_confirm matches 10 run function fossil_frights:game/start_room/settings/chat/click
 execute if score @s ff_settings_confirm matches 11 run function fossil_frights:game/start_room/settings/speedrun/click
 execute if score @s ff_settings_confirm matches 12 run function fossil_frights:game/start_room/settings/randomizer/click
+execute if score @s ff_settings_confirm matches 13 run function fossil_frights:game/start_room/settings/gamemode/duel/apply
 execute if score @s ff_settings_confirm matches 1.. run scoreboard players set @s ff_settings_confirm 0
 execute if score @s ff_tutorial_prompt matches 1 run function fossil_frights:game/frights/day/tutorial_prompt/yes
 execute if score @s ff_tutorial_prompt matches 2 run function fossil_frights:game/frights/day/tutorial_prompt/no
