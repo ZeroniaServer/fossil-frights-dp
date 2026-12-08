@@ -4,6 +4,7 @@ tp @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,tag=!ff_heist_
 tag @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,tag=!ff_heist_ready_position_v4] add ff_heist_ready_position_v4
 scoreboard players operation $heist_flash ff_heist = $heist_wait_ticks ff_heist
 scoreboard players operation $heist_flash ff_heist %= #20 ff_constant
+execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute if score $heist_round_active ff_game_state matches 1 run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.game_starting","color":"green","italic":false}
 execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:text_display,tag=ff_heist_ready_button]
 execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
