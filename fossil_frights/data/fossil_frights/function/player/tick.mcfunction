@@ -114,6 +114,9 @@ execute if score @s party matches 1.. run scoreboard players set @s party 0
 execute if score @s heists matches 1.. run function fossil_frights:command/heists
 execute if score @s heists matches 1.. run scoreboard players enable @s heists
 execute if score @s heists matches 1.. run scoreboard players set @s heists 0
+execute if score @s duel matches 1.. run function fossil_frights:command/heists
+execute if score @s duel matches 1.. run scoreboard players enable @s duel
+execute if score @s duel matches 1.. run scoreboard players set @s heists 0
 execute if score @s challenge matches ..-1 run function fossil_frights:command/challenge
 execute if score @s challenge matches ..-1 run scoreboard players enable @s challenge
 execute if score @s challenge matches ..-1 run scoreboard players set @s challenge 0

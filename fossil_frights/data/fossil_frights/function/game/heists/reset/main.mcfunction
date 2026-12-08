@@ -94,6 +94,7 @@ tag @a remove ff_heist_stat_thief
 tag @a remove ff_heist_stat_guard
 execute as @a[predicate=fossil_frights:player/team/thief] run function fossil_frights:player/set_team/lobby
 scoreboard players set $heist_mode_active ff_game_state 0
+scoreboard players set $duel_mode_active ff_game_state 0
 scoreboard players set $heist_round_active ff_game_state 0
 scoreboard players set $heist_admin_bypass_team_check ff_game_state 0
 scoreboard players set $heist_capture_disabled ff_game_state 0
