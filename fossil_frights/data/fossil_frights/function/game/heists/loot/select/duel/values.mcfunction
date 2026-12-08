@@ -1,0 +1,9 @@
+execute if score $loot_biplane ff_heist_loot_state matches 1 run scoreboard players set $loot_biplane ff_heist_loot_value 350
+execute if score $loot_raptor_skull ff_heist_loot_state matches 1 run scoreboard players set $loot_raptor_skull ff_heist_loot_value 350
+execute if score $loot_gold_shark ff_heist_loot_state matches 1 run scoreboard players set $loot_gold_shark ff_heist_loot_value 500
+execute if score $loot_giant_acorn ff_heist_loot_state matches 1 run scoreboard players set $loot_giant_acorn ff_heist_loot_value 400
+execute if score $loot_mammoth_tusk ff_heist_loot_state matches 1 run scoreboard players set $loot_mammoth_tusk ff_heist_loot_value 450
+execute if score $loot_crab ff_heist_loot_state matches 1 run scoreboard players set $loot_crab ff_heist_loot_value 600
+execute if score $loot_vault ff_heist_loot_state matches 1 run scoreboard players set $loot_vault ff_heist_loot_value 550
+execute if score $loot_misplaced_scissors ff_heist_loot_state matches 1 run scoreboard players set $loot_misplaced_scissors ff_heist_loot_value 300
+execute if score $loot_hoverboard ff_heist_loot_state matches 1 run scoreboard players set $loot_hoverboard ff_heist_loot_value 500
