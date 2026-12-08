@@ -6,6 +6,7 @@ scoreboard players operation $heist_flash ff_heist = $heist_wait_ticks ff_heist
 scoreboard players operation $heist_flash ff_heist %= #20 ff_constant
 execute if score $heist_round_active ff_game_state matches 1 run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.game_starting","color":"green","italic":false}
 execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:text_display,tag=ff_heist_ready_button]
+execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:text_display,tag=ff_heist_bounty_disabled_duel]
 execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
 execute if score $heist_round_active ff_game_state matches 1 run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute if score $heist_round_active ff_game_state matches 1 run return 0
@@ -32,4 +33,5 @@ tp @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click,tag=!ff_heist_r
 execute as @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click,tag=!ff_heist_ready_position_v4] run data merge entity @s {height:0.5f,width:2.0f}
 tag @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click,tag=!ff_heist_ready_position_v4] add ff_heist_ready_position_v4
 execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/waiting_text/bounty/hide
+execute if predicate fossil_frights:game_state/duel_mode_active run summon text_display -1.0 110.05 52.55 {Tags:["ff_heist_bounty_disabled_duel"],text:{translate:"ff.heist.bounty_disabled_duel","color":"red","italic":false},billboard:"fixed",Rotation:[0,0],background:1073741824,default_background:true,shadow:true,brightness:{sky:15,block:15},transformation:{right_rotation:[0,0,0,1],left_rotation:[0,0,0,1],translation:[0,0,0],scale:[0.8,0.8,0.8]},width:5,height:0.5}
 execute unless predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/waiting_text/bounty/refresh
