@@ -4,7 +4,6 @@ tp @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,tag=!ff_heist_
 tag @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,tag=!ff_heist_ready_position_v4] add ff_heist_ready_position_v4
 scoreboard players operation $heist_flash ff_heist = $heist_wait_ticks ff_heist
 scoreboard players operation $heist_flash ff_heist %= #20 ff_constant
-execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute if score $heist_round_active ff_game_state matches 1 run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.game_starting","color":"green","italic":false}
 execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:text_display,tag=ff_heist_ready_button]
 execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
@@ -20,6 +19,8 @@ execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run return 0
+execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/waiting_text/bounty/hide
+execute if predicate fossil_frights:game_state/duel_mode_active run return 0
 execute if score $heist_thieves_ready ff_game_state matches 1 run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.waiting_for_guards_hologram","color":"gray","italic":false}
 execute unless score $heist_thieves_ready ff_game_state matches 1 if score $heist_flash ff_heist matches ..9 run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.click_to_ready","color":"yellow","italic":false}
 execute unless score $heist_thieves_ready ff_game_state matches 1 if score $heist_flash ff_heist matches 10.. run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.click_to_ready","color":"white","italic":false}
