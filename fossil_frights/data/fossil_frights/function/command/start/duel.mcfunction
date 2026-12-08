@@ -10,6 +10,6 @@ execute if predicate fossil_frights:player/is_playing run return run function fo
 
 execute unless function fossil_frights:game/start_room/settings/gamemode/can_change run return 0
 execute if predicate fossil_frights:game_state/duel_mode_active run return 0
-function fossil_frights:game/start_room/settings/gamemode/heists/request
+function fossil_frights:game/start_room/settings/gamemode/duel/request
 
 execute unless predicate fossil_frights:player/is_playing if predicate fossil_frights:game_state/game_running run function fossil_frights:join/queue/enter
