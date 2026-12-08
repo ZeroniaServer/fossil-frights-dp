@@ -1,0 +1,1 @@
+$item modify entity @a[tag=ff_heist_key_return_thief,limit=1] {type:"minecraft:filtered",slot_source:{type:"minecraft:slot_range",slots:"container.*"},item_filter:{predicates:{"minecraft:custom_data":{guard_key_id:$(id)}}}} fossil_frights:game/heists/key/set_owner_name
