@@ -10,6 +10,8 @@ execute unless predicate fossil_frights:game_state/party_mode_active if score $d
 execute as @e[type=minecraft:item_display,tag=ff_anvil_outline] run data modify entity @s view_range set value 0
 function fossil_frights:game/reset/hazards
 function fossil_frights:game/reset/cleanup_dropped_items
+kill @e[type=minecraft:text_display,tag=ff_death_skull]
+kill @e[type=minecraft:text_display,tag=ff_thief_death_skull]
 function fossil_frights:player/bouncy_lily_pad/reset
 function fossil_frights:items/hoverboard/cleanup
 execute as @e[type=minecraft:item_display,tag=ff_pizza_box] run function fossil_frights:interactions/pizza_box/reset
