@@ -24,5 +24,6 @@ scoreboard players set $day_active ff_day 0
 scoreboard players set $idle_ticks ff_game_state 0
 scoreboard players set $victory_complete ff_game_state 1
 function fossil_frights:key/lock/setup
-execute if predicate fossil_frights:game_state/duel_mode_active unless score $heist_duel_round ff_game_state matches 2 run return 0
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 1 run return 0
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 2 run scoreboard players set $heist_duel_round ff_game_state 0
 function fossil_frights:game/bossbar/set_victory
