@@ -8,6 +8,7 @@ scoreboard players set $heist_button_lock ff_game_state 20
 function fossil_frights:game/rejoin/cleanup/all
 scoreboard players set $run_multiplayer ff_game_state 1
 scoreboard players set $heist_mode_active ff_game_state 1
+function fossil_frights:game/bossbar/setup
 function fossil_frights:game/meganog/setup
 execute as @a run function fossil_frights:game/heists/balance/show
 scoreboard players set $heist_round_active ff_game_state 0
