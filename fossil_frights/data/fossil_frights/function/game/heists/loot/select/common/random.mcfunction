@@ -1,5 +1,3 @@
-execute if score $heist_common_selected ff_heist matches 5.. run return 0
-
 execute if score $heist_roll ff_heist matches 1 run function fossil_frights:game/heists/loot/select/common/poster_tube
 execute if score $heist_roll ff_heist matches 2 run function fossil_frights:game/heists/loot/select/common/ghast_plushie
 execute if score $heist_roll ff_heist matches 3 run function fossil_frights:game/heists/loot/select/common/piglin_head
