@@ -10,7 +10,7 @@ function fossil_frights:join/join_pads/clear
 scoreboard players set $join_pad_mode ff_game_state 0
 function fossil_frights:game/start_room/locked_door/clear
 function fossil_frights:game/heists/capture_point/clear
-execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:game/heists/loot/reset
+function fossil_frights:game/heists/loot/reset
 function fossil_frights:game/heists/loot/secure_loot/reset
 clear @a *[custom_data~{itemID:"lady_bug"}]
 kill @e[type=minecraft:item,predicate=fossil_frights:entity/contents/lady_bug]
