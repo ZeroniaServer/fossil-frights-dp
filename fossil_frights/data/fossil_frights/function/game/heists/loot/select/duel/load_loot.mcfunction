@@ -2,6 +2,7 @@ execute if score $heist_loot_index ff_heist_loot_memory matches ..0 run return 0
 execute if score $heist_loot_index ff_heist_loot_memory matches 12.. run return 0
 
 $scoreboard players operation $heist_roll ff_heist = $heist_loot_$(index) ff_heist_loot_memory
+tellraw @a {score:{name:"$heist_roll",objective:"ff_heist"}}
 
 execute if score $heist_loot_index ff_heist_loot_memory matches 1..5 run function fossil_frights:game/heists/loot/select/common/random
 execute if score $heist_loot_index ff_heist_loot_memory matches 6..7 run function fossil_frights:game/heists/loot/select/duel/basement_pick
