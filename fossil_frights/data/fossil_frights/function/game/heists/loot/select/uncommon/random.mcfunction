@@ -18,3 +18,6 @@ execute if score $heist_roll ff_heist matches 17 run function fossil_frights:gam
 execute if score $heist_roll ff_heist matches 18 run function fossil_frights:game/heists/loot/select/uncommon/pumpkin
 execute if score $heist_roll ff_heist matches 20 run function fossil_frights:game/heists/loot/select/uncommon/coal
 execute if score $heist_roll ff_heist matches 21 run function fossil_frights:game/heists/loot/select/uncommon/hot_chocolate
+
+execute if predicate fossil_frights:game_state/duel_mode_active store result storage fossil_frights:heist_loot index int 1 run scoreboard players get $heist_loot_index ff_heist_loot_memory
+execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/duel/save_loot with storage fossil_frights:heist_loot
