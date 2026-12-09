@@ -15,6 +15,6 @@ scoreboard players set $heist_duel_round ff_game_state 2
 
 function fossil_frights:game/heists/activate
 execute as @a if score @s ff_heist_team_memory matches 1 run function fossil_frights:join/thief
-execute as @a if score @s ff_heist_team_memory matches 2 run function fossil_frights:join/guard
+execute as @a if score @s ff_heist_team_memory matches 2 run function fossil_frights:join/guard/heist_enter
 
 scoreboard players set $heist_duel_swap ff_game_state 0
