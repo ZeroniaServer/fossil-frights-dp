@@ -1,4 +1,7 @@
 function fossil_frights:game/heists/loot/reset
+
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 2 run function fossil_frights:game/heists/loot/select/duel/load_loot
+
 function fossil_frights:game/heists/loot/select/common
 execute unless predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/uncommon
 execute unless predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/uncommon/non_basement
