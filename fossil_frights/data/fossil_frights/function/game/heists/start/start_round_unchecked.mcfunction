@@ -58,7 +58,7 @@ scoreboard players set $heist_compass_available_hash_prev ff_compass -1
 scoreboard players set $heist_compass_counting ff_compass 0
 
 # todo: add round check before resettings these
-scoreboard players set $heist_loot_index ff_heist_loot_memory 0
+scoreboard players set $heist_loot_index ff_heist_loot_memory 1
 scoreboard players set $heist_loot_1 ff_heist_loot_memory 0
 scoreboard players set $heist_loot_2 ff_heist_loot_memory 0
 scoreboard players set $heist_loot_3 ff_heist_loot_memory 0
