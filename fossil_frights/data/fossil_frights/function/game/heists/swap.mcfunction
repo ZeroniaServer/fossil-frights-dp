@@ -5,7 +5,11 @@ execute as @a[predicate=fossil_frights:player/team/guard] run scoreboard players
 execute as @a[predicate=fossil_frights:player/team/thief] run scoreboard players set @s ff_heist_team_memory 2
 
 function fossil_frights:game/reset
+
+scoreboard players set $game_running ff_game_state 1
+scoreboard players set $duel_mode_active ff_game_state 1
 scoreboard players set $heist_duel_round ff_game_state 2
+
 function fossil_frights:game/heists/activate
 execute as @a if score @s ff_heist_team_memory matches 1 run function fossil_frights:join/thief
 execute as @a if score @s ff_heist_team_memory matches 2 run function fossil_frights:join/guard
