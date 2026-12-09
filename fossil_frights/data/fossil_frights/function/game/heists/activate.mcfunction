@@ -31,7 +31,7 @@ execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_fr
 execute as @a[predicate=fossil_frights:player/team/guard] at @s run spawnpoint @s 20 70 20
 function fossil_frights:game/start_room/settings/sync_message_state
 function fossil_frights:game/start_room/settings/board/refresh
-function fossil_frights:animations/front_door/open
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:animations/front_door/open
 function fossil_frights:game/heists/day_tracker/hide
 function fossil_frights:game/heists/waiting_text/show
 setblock 0 109 55 minecraft:lectern[facing=north,has_book=false] strict
@@ -39,10 +39,10 @@ function fossil_frights:game/heists/detonator/setup
 data modify entity @e[limit=1,type=minecraft:item_display,tag=fh_thief_info_book] view_range set value 1
 function fossil_frights:game/start_room/locked_door/show
 function fossil_frights:game/heists/capture_point/setup
-function fossil_frights:join/join_pads/heists/setup
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:join/join_pads/heists/setup
 scoreboard players set $heist_wait_queue_present ff_heist 0
 scoreboard players set $heist_ready_click_at ff_button_unpress_timestamp -20
 function fossil_frights:key/lock/setup
 function fossil_frights:game/start_room/day_button/refresh
 function fossil_frights:game/start_room/settings/board/refresh
-function fossil_frights:messages/heists/activated
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:messages/heists/activated
