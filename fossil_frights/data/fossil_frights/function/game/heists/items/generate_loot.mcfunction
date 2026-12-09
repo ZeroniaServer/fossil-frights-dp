@@ -1,7 +1,7 @@
 function fossil_frights:game/heists/loot/reset
-execute unless predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/uncommon/non_basement
 function fossil_frights:game/heists/loot/select/common
 execute unless predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/uncommon
+execute unless predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/uncommon/non_basement
 execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/duel/basement
 execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/duel/non_basement
 execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/duel/uncommon_values

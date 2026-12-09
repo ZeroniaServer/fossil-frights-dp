@@ -13,3 +13,6 @@ execute if score $heist_roll ff_heist matches 12 run return run function fossil_
 execute if score $heist_roll ff_heist matches 13 run return run function fossil_frights:game/heists/loot/select/uncommon/cotton_candy
 execute if score $heist_roll ff_heist matches 14 run return run function fossil_frights:game/heists/loot/select/uncommon/frightmas_star
 execute if score $heist_roll ff_heist matches 15 run return run function fossil_frights:game/heists/loot/select/uncommon/pumpkin
+
+execute if predicate fossil_frights:game_state/duel_mode_active store result storage fossil_frights:heist_loot index int 1 run scoreboard players get $heist_loot_index ff_heist_loot_memory
+execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/loot/select/duel/save_loot with storage fossil_frights:heist_loot
