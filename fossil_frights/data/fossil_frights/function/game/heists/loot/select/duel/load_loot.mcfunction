@@ -5,7 +5,7 @@ $scoreboard players operation $heist_roll ff_heist = $heist_loot_$(index) ff_hei
 
 execute if score $heist_loot_index ff_heist_loot_memory matches 1..5 run function fossil_frights:game/heists/loot/select/common/random
 execute if score $heist_loot_index ff_heist_loot_memory matches 6..7 run function fossil_frights:game/heists/loot/select/duel/basement_pick
-execute if score $heist_loot_index ff_heist_loot_memory matches 8..9 run function fossil_frights:game/heists/loot/select/duel/basement_pick
+execute if score $heist_loot_index ff_heist_loot_memory matches 8..9 run function fossil_frights:game/heists/loot/select/duel/non_basement_pick
 execute if score $heist_loot_index ff_heist_loot_memory matches 10 run function fossil_frights:game/heists/loot/select/rare/random
 execute if score $heist_loot_index ff_heist_loot_memory matches 11 run function fossil_frights:game/heists/loot/select/heavy/random
 
