@@ -377,6 +377,7 @@ scoreboard players set $heist_wait_queue_present ff_heist 0
 scoreboard players set $heist_flash ff_heist 0
 scoreboard players set $heist_sidebar_slot ff_heist 12
 scoreboard players set $heist_uncommon_selected ff_heist 0
+scoreboard players set $heist_loot_select_success ff_heist_loot_state 0
 scoreboard players set $heist_roll ff_heist 0
 scoreboard players set $day_current ff_day 0
 scoreboard players set $day_result ff_day 0
