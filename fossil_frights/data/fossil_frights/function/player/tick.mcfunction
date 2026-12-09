@@ -27,6 +27,7 @@ scoreboard players enable @s info
 scoreboard players enable @s party
 scoreboard players enable @s heists
 scoreboard players enable @s duel
+scoreboard players enable @s swap
 scoreboard players enable @s challenge
 scoreboard players enable @s antfight
 scoreboard players enable @s sulfurstrikers
@@ -119,6 +120,9 @@ execute if score @s heists matches 1.. run scoreboard players set @s heists 0
 execute if score @s duel matches 1.. run function fossil_frights:command/duel
 execute if score @s duel matches 1.. run scoreboard players enable @s duel
 execute if score @s duel matches 1.. run scoreboard players set @s duel 0
+execute if score @s swap matches 1.. run function fossil_frights:command/swap
+execute if score @s swap matches 1.. run scoreboard players enable @s swap
+execute if score @s swap matches 1.. run scoreboard players set @s swap 0
 execute if score @s challenge matches ..-1 run function fossil_frights:command/challenge
 execute if score @s challenge matches ..-1 run scoreboard players enable @s challenge
 execute if score @s challenge matches ..-1 run scoreboard players set @s challenge 0

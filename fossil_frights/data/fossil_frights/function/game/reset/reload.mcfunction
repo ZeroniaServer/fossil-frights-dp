@@ -29,6 +29,8 @@ scoreboard players set @a heists 0
 scoreboard players enable @a heists
 scoreboard players set @a duel 0
 scoreboard players enable @a duel
+scoreboard players set @a swap 0
+scoreboard players enable @a swap
 scoreboard players set @a join_guard 0
 scoreboard players enable @a join_guard
 scoreboard players set @a join_thief 0

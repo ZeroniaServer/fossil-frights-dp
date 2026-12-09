@@ -1,0 +1,13 @@
+scoreboard players set $heist_loot_index ff_heist_loot_memory 1
+scoreboard players set $heist_loot_1 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_2 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_3 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_4 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_5 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_6 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_7 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_8 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_9 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_10 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_11 ff_heist_loot_memory 0
+scoreboard players set $heist_loot_scissors_loc ff_heist_loot_memory 0

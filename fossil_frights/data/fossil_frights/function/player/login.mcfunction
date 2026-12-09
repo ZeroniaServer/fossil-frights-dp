@@ -125,6 +125,7 @@ scoreboard players set @s tutorial 0
 scoreboard players set @s info 0
 scoreboard players set @s party 0
 scoreboard players set @s duel 0
+scoreboard players set @s swap 0
 scoreboard players set @s heists 0
 scoreboard players set @s join_guard 0
 scoreboard players set @s join_thief 0
@@ -139,6 +140,7 @@ scoreboard players enable @s info
 scoreboard players enable @s party
 scoreboard players enable @s heists
 scoreboard players enable @s duel
+scoreboard players enable @s swap
 scoreboard players enable @s join_guard
 scoreboard players enable @s join_thief
 scoreboard players enable @s spawn

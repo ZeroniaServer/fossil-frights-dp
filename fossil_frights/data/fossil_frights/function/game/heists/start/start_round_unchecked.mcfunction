@@ -1,6 +1,6 @@
 execute if score $victory_complete ff_game_state matches 1 run return 0
 scoreboard players set $heist_round_active ff_game_state 1
-scoreboard players add $heist_duel_round ff_game_state 1
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 0 run scoreboard players set $heist_duel_round ff_game_state 1
 scoreboard players set $heist_guard_count ff_heist 0
 scoreboard players set $heist_thief_count ff_heist 0
 scoreboard players set #dinonog_max ff_dinonog 7200
@@ -56,22 +56,6 @@ scoreboard players set $heist_compass_available_prev ff_compass -1
 scoreboard players set $heist_compass_available_hash ff_compass 0
 scoreboard players set $heist_compass_available_hash_prev ff_compass -1
 scoreboard players set $heist_compass_counting ff_compass 0
-
-# todo: add round check before resettings these
-scoreboard players set $heist_loot_index ff_heist_loot_memory 1
-scoreboard players set $heist_loot_1 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_2 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_3 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_4 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_5 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_6 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_7 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_8 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_9 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_10 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_11 ff_heist_loot_memory 0
-scoreboard players set $heist_loot_scissors_loc ff_heist_loot_memory 0
-
 schedule clear fossil_frights:game/heists/start_reveal/next
 schedule clear fossil_frights:game/heists/start_reveal/goodluck
 schedule clear fossil_frights:game/heists/start_reveal/go
