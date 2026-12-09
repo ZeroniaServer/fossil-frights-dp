@@ -93,7 +93,7 @@ tag @e[type=minecraft:item] remove ff_heist_capture_credit_known
 tag @a remove ff_heist_stat_participant
 tag @a remove ff_heist_stat_thief
 tag @a remove ff_heist_stat_guard
-execute unless score $heist_duel_round ff_heist matches 1 as @a[predicate=fossil_frights:player/team/thief] run function fossil_frights:player/set_team/lobby
+execute unless score $heist_duel_swap ff_game_state matches 1 as @a[predicate=fossil_frights:player/team/thief] run function fossil_frights:player/set_team/lobby
 scoreboard players set $heist_mode_active ff_game_state 0
 scoreboard players set $duel_mode_active ff_game_state 0
 scoreboard players set $heist_round_active ff_game_state 0
@@ -122,6 +122,6 @@ scoreboard players set $heist_guard_coin_pending ff_heist 0
 scoreboard players reset $loot ff_heist_sidebar
 scoreboard players reset * ff_heist_reveal
 function fossil_frights:key/lock/setup
-execute unless score $heist_duel_round ff_heist matches 1 run function fossil_frights:game/heists/waiting_text/hide
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:game/heists/waiting_text/hide
 setblock 0 109 55 minecraft:air strict
 data modify entity @e[limit=1,type=minecraft:item_display,tag=fh_thief_info_book] view_range set value 0
