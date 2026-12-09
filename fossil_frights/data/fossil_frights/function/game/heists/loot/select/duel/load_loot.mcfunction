@@ -9,5 +9,7 @@ execute if score $heist_loot_index ff_heist_loot_memory matches 8..9 run functio
 execute if score $heist_loot_index ff_heist_loot_memory matches 10 run function fossil_frights:game/heists/loot/select/rare/random
 execute if score $heist_loot_index ff_heist_loot_memory matches 11 run function fossil_frights:game/heists/loot/select/heavy/random
 
-execute store result storage fossil_frights:heist_loot index int 1 run scoreboard players add $heist_loot_index ff_heist_loot_memory 1
+scoreboard players add $heist_loot_index ff_heist_loot_memory 1
+execute store result storage fossil_frights:heist_loot index int 1 run scoreboard players get $heist_loot_index ff_heist_loot_memory
+
 execute unless score $heist_loot_index ff_heist_loot_memory matches 12 run function fossil_frights:game/heists/loot/select/duel/load_loot with storage fossil_frights:heist_loot
