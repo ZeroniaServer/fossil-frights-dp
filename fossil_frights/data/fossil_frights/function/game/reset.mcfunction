@@ -114,6 +114,6 @@ function fossil_frights:game/heists/alarm_effects/stop
 schedule function fossil_frights:game/reset_all_interaction_entity_memories 1t
 function fossil_frights:join/thief/reset_invisimask_pool
 function fossil_frights:animations/security_gate/load
-function fossil_frights:frightmas/santasaurus/reset
-function fossil_frights:frightmas/elfsembly_line/reset
-function fossil_frights:frightmas/barytender/reset
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:frightmas/santasaurus/reset
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:frightmas/elfsembly_line/reset
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:frightmas/barytender/reset
