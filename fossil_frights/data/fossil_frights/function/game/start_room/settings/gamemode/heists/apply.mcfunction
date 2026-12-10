@@ -4,10 +4,11 @@ scoreboard players operation $settings_saved_game_running ff_game_state = $game_
 scoreboard players operation $settings_saved_day_active ff_day = $day_active ff_day
 scoreboard players operation $settings_saved_day_current ff_day = $day_current ff_day
 function fossil_frights:game/start_room/settings/gamemode/remove_other_players
-execute if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:game/heists/reset/main
 function fossil_frights:game/party/reset
 scoreboard players set $party_mode_active ff_game_state 0
 scoreboard players set $heist_mode_active ff_game_state 0
+scoreboard players set $duel_mode_active ff_game_state 0
+scoreboard players set $heist_duel_round ff_game_state 0
 function fossil_frights:game/heists/activate
 scoreboard players set $heist_button_lock ff_game_state 40
 scoreboard players set $party_button_lock ff_game_state 40
