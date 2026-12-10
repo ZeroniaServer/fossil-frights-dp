@@ -93,7 +93,7 @@ tag @e[type=minecraft:item] remove ff_heist_capture_credit_known
 tag @a remove ff_heist_stat_participant
 tag @a remove ff_heist_stat_thief
 tag @a remove ff_heist_stat_guard
-execute unless score $heist_duel_swap ff_game_state matches 1 as @a[predicate=fossil_frights:player/team/thief] run function fossil_frights:player/set_team/lobby
+execute unless score $heist_duel_swap ff_game_state matches 1 unless score $heist_duel_round ff_game_state matches -1 as @a[predicate=fossil_frights:player/team/thief] run function fossil_frights:player/set_team/lobby
 scoreboard players set $heist_mode_active ff_game_state 0
 scoreboard players set $duel_mode_active ff_game_state 0
 scoreboard players set $heist_round_active ff_game_state 0
