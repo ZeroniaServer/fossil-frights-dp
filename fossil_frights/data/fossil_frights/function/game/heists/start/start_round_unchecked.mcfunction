@@ -1,6 +1,5 @@
 execute if score $victory_complete ff_game_state matches 1 run return 0
 scoreboard players set $heist_round_active ff_game_state 1
-execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 0 run scoreboard players set $heist_duel_round ff_game_state 1
 scoreboard players set $heist_guard_count ff_heist 0
 scoreboard players set $heist_thief_count ff_heist 0
 scoreboard players set #dinonog_max ff_dinonog 7200
