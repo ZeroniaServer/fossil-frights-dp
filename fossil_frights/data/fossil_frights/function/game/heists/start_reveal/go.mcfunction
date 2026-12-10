@@ -5,8 +5,9 @@ function fossil_frights:game/heists/detonator/explode
 function fossil_frights:items/heists/trap/balance/compute
 function fossil_frights:frights/dinonog/compute_drain
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/heists/trap/round_start_release
-execute if predicate fossil_frights:game_state/duel_mode_active run bossbar set fossil_frights:bossbar name [{translate:"ff.duel.bossbar",font:"fossil_frights:small_caps",color:"gold",with:[{text:"10:00",font:"minecraft:default"}]}]
 execute unless predicate fossil_frights:game_state/duel_mode_active run bossbar set fossil_frights:bossbar name [{translate:"ff.heists.bossbar",font:"fossil_frights:small_caps",color:"gold",with:[{text:"10:00",font:"minecraft:default"}]}]
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 1 run bossbar set fossil_frights:bossbar name [{translate:"ff.duel.bossbar_one",font:"fossil_frights:small_caps",color:"gold",with:[{text:"10:00",font:"minecraft:default"}]}]
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 2 run bossbar set fossil_frights:bossbar name [{translate:"ff.duel.bossbar_two",font:"fossil_frights:small_caps",color:"gold",with:[{text:"10:00",font:"minecraft:default"}]}]
 bossbar set fossil_frights:bossbar visible true
 bossbar set fossil_frights:bossbar color white
 bossbar set fossil_frights:bossbar style progress
