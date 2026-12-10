@@ -25,8 +25,7 @@
           "type": "minecraft:set_components",
           "components": {
             "minecraft:equippable": {
-              "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty"
+              "slot": "head"
             }
           },
           "condition": {
@@ -42,7 +41,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/1"
             }
           },
@@ -59,7 +57,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/2"
             }
           },
@@ -76,7 +73,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/3"
             }
           },
@@ -93,7 +89,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/4"
             }
           },
@@ -110,7 +105,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/5"
             }
           },
@@ -127,7 +121,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/6"
             }
           },
@@ -144,7 +137,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/7"
             }
           },
@@ -161,7 +153,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/8"
             }
           },
@@ -178,7 +169,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/9"
             }
           },
@@ -195,7 +185,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/10"
             }
           },
@@ -212,7 +201,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/11"
             }
           },
@@ -229,7 +217,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/12"
             }
           },
@@ -246,7 +233,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/13"
             }
           },
@@ -263,7 +249,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/14"
             }
           },
@@ -280,7 +265,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/15"
             }
           },
@@ -297,7 +281,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/16"
             }
           },
@@ -314,7 +297,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/17"
             }
           },
@@ -331,7 +313,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/18"
             }
           },
@@ -348,7 +329,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/19"
             }
           },
@@ -365,7 +345,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/20"
             }
           },
@@ -382,7 +361,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/21"
             }
           },
@@ -399,7 +377,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/22"
             }
           },
@@ -416,7 +393,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/23"
             }
           },
@@ -433,7 +409,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/24"
             }
           },
@@ -450,7 +425,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/25"
             }
           },
@@ -467,7 +441,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/26"
             }
           },
@@ -484,7 +457,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/27"
             }
           },
@@ -501,7 +473,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/28"
             }
           },
@@ -518,7 +489,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/29"
             }
           },
@@ -535,7 +505,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/30"
             }
           },
@@ -552,7 +521,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/31"
             }
           },
@@ -569,7 +537,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/32"
             }
           },
@@ -586,7 +553,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/33"
             }
           },
@@ -603,7 +569,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/34"
             }
           },
@@ -620,7 +585,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/35"
             }
           },
@@ -637,7 +601,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/36"
             }
           },
@@ -654,7 +617,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/37"
             }
           },
@@ -671,7 +633,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/38"
             }
           },
@@ -688,7 +649,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/39"
             }
           },
@@ -705,7 +665,6 @@
           "components": {
             "minecraft:equippable": {
               "slot": "head",
-              "equip_sound": "minecraft:intentionally_empty",
               "camera_overlay": "fossil_frights:overlays/glowing/thief/40"
             }
           },

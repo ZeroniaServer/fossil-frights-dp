@@ -37,8 +37,7 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:equippable": {
-                  "slot": "head",
-                  "equip_sound": "minecraft:intentionally_empty"
+                  "slot": "head"
                 },
                 "minecraft:enchantments": {
                   "minecraft:binding_curse": 1

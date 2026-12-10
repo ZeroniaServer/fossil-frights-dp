@@ -24,8 +24,7 @@
                 },
                 "minecraft:equippable": {
                   "slot": "head",
-                  "asset_id": "fossil_frights:paint",
-                  "equip_sound": "minecraft:intentionally_empty"
+                  "asset_id": "fossil_frights:paint"
                 },
                 "minecraft:enchantments": {
                   "minecraft:binding_curse": 1

@@ -21,7 +21,6 @@
         "components": {
           "minecraft:equippable": {
             "asset_id": "minecraft:leather",
-            "equip_sound": "minecraft:intentionally_empty",
             "slot": "feet"
           }
         }

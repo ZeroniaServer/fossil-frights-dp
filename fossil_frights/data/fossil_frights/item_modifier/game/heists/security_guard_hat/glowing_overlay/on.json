@@ -14,8 +14,7 @@
         "type": "minecraft:set_components",
         "components": {
           "minecraft:equippable": {
-            "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty"
+            "slot": "head"
           }
         },
         "condition": {
@@ -31,7 +30,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/1"
           }
         },
@@ -48,7 +46,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/2"
           }
         },
@@ -65,7 +62,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/3"
           }
         },
@@ -82,7 +78,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/4"
           }
         },
@@ -99,7 +94,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/5"
           }
         },
@@ -116,7 +110,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/6"
           }
         },
@@ -133,7 +126,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/7"
           }
         },
@@ -150,7 +142,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/8"
           }
         },
@@ -167,7 +158,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/9"
           }
         },
@@ -184,7 +174,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/10"
           }
         },
@@ -201,7 +190,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/11"
           }
         },
@@ -218,7 +206,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/12"
           }
         },
@@ -235,7 +222,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/13"
           }
         },
@@ -252,7 +238,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/14"
           }
         },
@@ -269,7 +254,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/15"
           }
         },
@@ -286,7 +270,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/16"
           }
         },
@@ -303,7 +286,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/17"
           }
         },
@@ -320,7 +302,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/18"
           }
         },
@@ -337,7 +318,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/19"
           }
         },
@@ -354,7 +334,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/20"
           }
         },
@@ -371,7 +350,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/21"
           }
         },
@@ -388,7 +366,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/22"
           }
         },
@@ -405,7 +382,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/23"
           }
         },
@@ -422,7 +398,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/24"
           }
         },
@@ -439,7 +414,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/25"
           }
         },
@@ -456,7 +430,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/26"
           }
         },
@@ -473,7 +446,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/27"
           }
         },
@@ -490,7 +462,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/28"
           }
         },
@@ -507,7 +478,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/29"
           }
         },
@@ -524,7 +494,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/30"
           }
         },
@@ -541,7 +510,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/31"
           }
         },
@@ -558,7 +526,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/32"
           }
         },
@@ -575,7 +542,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/33"
           }
         },
@@ -592,7 +558,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/34"
           }
         },
@@ -609,7 +574,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/35"
           }
         },
@@ -626,7 +590,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/36"
           }
         },
@@ -643,7 +606,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/37"
           }
         },
@@ -660,7 +622,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/38"
           }
         },
@@ -677,7 +638,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/39"
           }
         },
@@ -694,7 +654,6 @@
         "components": {
           "minecraft:equippable": {
             "slot": "head",
-            "equip_sound": "minecraft:intentionally_empty",
             "camera_overlay": "fossil_frights:overlays/glowing/guard/40"
           }
         },

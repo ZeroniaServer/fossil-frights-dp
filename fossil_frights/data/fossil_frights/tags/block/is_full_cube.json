@@ -1,37 +1,5 @@
 {
   "values": [
-    {
-      "id": "minecraft:brittle_ice",
-      "required": false
-    },
-    {
-      "id": "minecraft:calcite_pillar",
-      "required": false
-    },
-    {
-      "id": "minecraft:chiseled_packed_ice",
-      "required": false
-    },
-    {
-      "id": "minecraft:chiseled_soulshale",
-      "required": false
-    },
-    {
-      "id": "minecraft:packed_ice_bricks",
-      "required": false
-    },
-    {
-      "id": "minecraft:polished_calcite",
-      "required": false
-    },
-    {
-      "id": "minecraft:polished_calcite_bricks",
-      "required": false
-    },
-    {
-      "id": "minecraft:snow_bricks",
-      "required": false
-    },
     "#minecraft:leaves",
     "#minecraft:logs",
     "#minecraft:planks",
@@ -68,6 +36,7 @@
     "minecraft:bookshelf",
     "minecraft:brain_coral_block",
     "minecraft:bricks",
+    "minecraft:brittle_ice",
     "minecraft:brown_concrete",
     "minecraft:brown_concrete_powder",
     "minecraft:brown_glazed_terracotta",
@@ -79,6 +48,7 @@
     "minecraft:bubble_coral_block",
     "minecraft:budding_amethyst",
     "minecraft:calcite",
+    "minecraft:calcite_pillar",
     "minecraft:cartography_table",
     "minecraft:carved_pumpkin",
     "minecraft:chain_command_block",
@@ -87,11 +57,13 @@
     "minecraft:chiseled_copper",
     "minecraft:chiseled_deepslate",
     "minecraft:chiseled_nether_bricks",
+    "minecraft:chiseled_packed_ice",
     "minecraft:chiseled_polished_blackstone",
     "minecraft:chiseled_quartz_block",
     "minecraft:chiseled_red_sandstone",
     "minecraft:chiseled_resin_bricks",
     "minecraft:chiseled_sandstone",
+    "minecraft:chiseled_soulshale",
     "minecraft:chiseled_stone_bricks",
     "minecraft:chiseled_sulfur",
     "minecraft:chiseled_tuff",
@@ -273,6 +245,7 @@
     "minecraft:oxidized_copper_grate",
     "minecraft:oxidized_cut_copper",
     "minecraft:packed_ice",
+    "minecraft:packed_ice_bricks",
     "minecraft:packed_mud",
     "minecraft:pale_moss_block",
     "minecraft:pearlescent_froglight",
@@ -288,6 +261,8 @@
     "minecraft:polished_basalt",
     "minecraft:polished_blackstone",
     "minecraft:polished_blackstone_bricks",
+    "minecraft:polished_calcite",
+    "minecraft:polished_calcite_bricks",
     "minecraft:polished_cinnabar",
     "minecraft:polished_deepslate",
     "minecraft:polished_diorite",
@@ -349,6 +324,7 @@
     "minecraft:smooth_sandstone",
     "minecraft:smooth_stone",
     "minecraft:snow_block",
+    "minecraft:snow_bricks",
     "minecraft:soul_soil",
     "minecraft:spawner",
     "minecraft:sponge",
