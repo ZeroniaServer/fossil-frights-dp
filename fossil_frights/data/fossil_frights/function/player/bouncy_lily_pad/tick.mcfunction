@@ -1,1 +1,1 @@
-execute as @a[gamemode=!spectator,predicate=fossil_frights:player/bouncy_lily_pad/can_bounce] at @s if entity @e[type=minecraft:item_display,tag=bouncy_lily_pad,distance=..3] run function fossil_frights:player/bouncy_lily_pad/apply
+execute as @a[gamemode=!spectator,predicate=fossil_frights:player/bouncy_lily_pad/can_bounce] unless entity @s[x=-23.0,y=95.00,z=32.0,distance=..2,predicate=fossil_frights:player/is_sneaking] at @s if entity @e[type=minecraft:item_display,tag=bouncy_lily_pad,distance=..3] run function fossil_frights:player/bouncy_lily_pad/apply
