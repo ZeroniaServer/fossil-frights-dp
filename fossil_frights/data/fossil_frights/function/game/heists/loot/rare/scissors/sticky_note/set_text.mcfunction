@@ -35,6 +35,9 @@ execute positioned 23.4375 76.01171736280268 81.125 if entity @s[distance=..1] r
 execute positioned -19.75 71.1416015625 9.6875 if entity @s[distance=..1] run return run \
     execute store success score #text_changed ff_dummy run data modify storage fossil_frights:sticky_note text set value {translate:"ff.heists.scissors.note.basement",color:"black"}
 
+execute positioned -10.25 70.0 28.375 if entity @s[distance=..1] run return run \
+    execute store success score #text_changed ff_dummy run data modify storage fossil_frights:sticky_note text set value {translate:"ff.heists.scissors.note.basement",color:"black"}
+
 execute positioned 18.6875 101.4375 56.4375 if entity @s[distance=..1] run return run \
     execute store success score #text_changed ff_dummy run data modify storage fossil_frights:sticky_note text set value {translate:"ff.heists.scissors.note.floor_2",color:"black"}
 

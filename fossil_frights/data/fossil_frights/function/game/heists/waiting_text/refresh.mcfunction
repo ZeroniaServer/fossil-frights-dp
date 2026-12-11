@@ -6,16 +6,19 @@ scoreboard players operation $heist_flash ff_heist = $heist_wait_ticks ff_heist
 scoreboard players operation $heist_flash ff_heist %= #20 ff_constant
 execute if score $heist_round_active ff_game_state matches 1 run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.game_starting","color":"green","italic":false}
 execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:text_display,tag=ff_heist_ready_button]
+execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:text_display,tag=ff_heist_bounty_locked]
 execute if score $heist_round_active ff_game_state matches 1 run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
 execute if score $heist_round_active ff_game_state matches 1 run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute if score $heist_round_active ff_game_state matches 1 run return 0
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.waiting_for_thief","color":"yellow","italic":false}
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run kill @e[type=minecraft:text_display,tag=ff_heist_ready_button]
+execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run kill @e[type=minecraft:text_display,tag=ff_heist_bounty_locked]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run return 0
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.waiting_for_guard","color":"gray","italic":false}
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run kill @e[type=minecraft:text_display,tag=ff_heist_ready_button]
+execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run kill @e[type=minecraft:text_display,tag=ff_heist_bounty_locked]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run return 0
@@ -31,4 +34,6 @@ execute unless entity @e[type=minecraft:interaction,tag=ff_heist_waiting_text_cl
 tp @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click,tag=!ff_heist_ready_position_v4] -1.0 110.65 51.500
 execute as @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click,tag=!ff_heist_ready_position_v4] run data merge entity @s {height:0.5f,width:2.0f}
 tag @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click,tag=!ff_heist_ready_position_v4] add ff_heist_ready_position_v4
-function fossil_frights:game/heists/waiting_text/bounty/refresh
+execute if predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/waiting_text/bounty/hide
+execute if predicate fossil_frights:game_state/duel_mode_active unless entity @e[type=minecraft:text_display,tag=ff_heist_bounty_locked,limit=1] run summon text_display -1.0 110.35 52.55 {Tags:["ff_heist_bounty_locked"],text:{translate:"ff.heist.bounty_locked",with:[{"text":"","font":"fossil_frights:icons"}],"color":"red","italic":false},billboard:"fixed",Rotation:[0,0],background:1073741824,default_background:true,shadow:true,brightness:{sky:15,block:15},transformation:{right_rotation:[0,0,0,1],left_rotation:[0,0,0,1],translation:[0,0,0],scale:[0.8,0.8,0.8]},width:5,height:0.5}
+execute unless predicate fossil_frights:game_state/duel_mode_active run function fossil_frights:game/heists/waiting_text/bounty/refresh

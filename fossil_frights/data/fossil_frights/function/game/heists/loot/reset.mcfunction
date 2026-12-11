@@ -1,3 +1,6 @@
+function fossil_frights:game/heists/loot/select/duel/reset_saved_loot
+
+scoreboard players set $heist_loot_index ff_heist_loot_memory 1
 scoreboard players set $heist_flash ff_heist 0
 scoreboard players set $taken_common_uncommon_prev ff_heist 0
 scoreboard players set $heist_sidebar_slot ff_heist 11
@@ -6,6 +9,7 @@ scoreboard players set $heist_uncommon_selected ff_heist 0
 scoreboard players set $heist_rare_selected ff_heist 0
 scoreboard players set $heist_heavy_selected ff_heist 0
 scoreboard players set $heist_roll ff_heist 0
+scoreboard players set $heist_loot_select_success ff_heist 0
 scoreboard players set $loot_poster_tube ff_heist_loot_state 0
 scoreboard players set $loot_poster_tube ff_heist_loot_value 0
 scoreboard players reset $loot_poster_tube ff_heist_sidebar

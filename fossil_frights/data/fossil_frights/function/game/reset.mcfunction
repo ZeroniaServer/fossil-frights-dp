@@ -29,7 +29,7 @@ function fossil_frights:animations/credits/cleanup
 function fossil_frights:game/frights/worldborder/reset
 function fossil_frights:game/time/start_rest
 function fossil_frights:game/frights/timer/reset
-function fossil_frights:animations/front_door/open
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:animations/front_door/open
 function fossil_frights:animations/dinocoin/crane/reset
 function fossil_frights:animations/dinocoin/sarcophagus/reset
 function fossil_frights:animations/dinocoin/crab/reset
@@ -52,7 +52,7 @@ stopsound @a record fossil_frights:ff_night_shift
 execute if score $run_multiplayer ff_game_state matches 0 as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:leaderboards/update_top_day_from_current
 execute if score $run_multiplayer ff_game_state matches 0 run function fossil_frights:leaderboards/display/refresh
 execute unless score $victory_complete ff_game_state matches 1 run function fossil_frights:messages/game/exit_day_reached
-function fossil_frights:game/reset/spectators
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:game/reset/spectators
 scoreboard players reset @a ff_fright_timer
 gamemode adventure @a[predicate=fossil_frights:player/is_playing]
 execute as @a[predicate=fossil_frights:player/is_playing] run attribute @s minecraft:scale base reset
@@ -65,16 +65,16 @@ execute as @a[predicate=fossil_frights:player/is_playing] run function fossil_fr
 clear @a[predicate=fossil_frights:player/is_playing] *
 execute as @a[predicate=fossil_frights:player/is_playing,tag=!ff_fade_tp_active] run title @s times 5 3 10
 execute as @a[predicate=fossil_frights:player/is_playing,tag=!ff_fade_tp_active] run title @s title {"text":"","font":"fossil_frights:title_overlays/fade_black","italic":false,"shadow_color":0}
-scoreboard players set @a[predicate=fossil_frights:player/is_playing,tag=!ff_fade_tp_active] ff_tp_action 24
-scoreboard players set @a[scores={ff_tp_action=24},tag=!ff_fade_tp_active] ff_tp_delay 18
-tag @a[scores={ff_tp_action=24},tag=!ff_fade_tp_active] add ff_fade_tp_active
-execute as @a[predicate=fossil_frights:player/is_playing] run spawnpoint @s 0 80 0
-execute as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:items/plushies/restore
+execute unless score $heist_duel_swap ff_game_state matches 1 run scoreboard players set @a[predicate=fossil_frights:player/is_playing,tag=!ff_fade_tp_active] ff_tp_action 24
+execute unless score $heist_duel_swap ff_game_state matches 1 run scoreboard players set @a[scores={ff_tp_action=24},tag=!ff_fade_tp_active] ff_tp_delay 18
+execute unless score $heist_duel_swap ff_game_state matches 1 run tag @a[scores={ff_tp_action=24},tag=!ff_fade_tp_active] add ff_fade_tp_active
+execute unless score $heist_duel_swap ff_game_state matches 1 as @a[predicate=fossil_frights:player/is_playing] run spawnpoint @s 0 80 0
+execute unless score $heist_duel_swap ff_game_state matches 1 as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:items/plushies/restore
 execute as @a[tag=ff_camera_remote_active] run function fossil_frights:items/heists/camera_remote/exit
 tag @a[predicate=fossil_frights:player/is_playing] remove ff_forced_spectate
 tag @a[predicate=fossil_frights:player/is_playing] remove ff_camera_remote_active
 tag @a[predicate=fossil_frights:player/is_playing] remove ff_muted_chat
-execute as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:player/set_team/lobby
+execute unless score $heist_duel_swap ff_game_state matches 1 as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:player/set_team/lobby
 function fossil_frights:game/party/reset
 function fossil_frights:game/heists/reset/main
 scoreboard players set $active_set ff_game_state 0
@@ -105,7 +105,7 @@ function fossil_frights:game/start_room/day_tracker/refresh
 function fossil_frights:game/start_room/day_button/refresh
 function fossil_frights:game/start_room/settings/board/refresh
 function fossil_frights:tasks/tracker/hide
-function fossil_frights:join/queue/maybe_notify_next
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:join/queue/maybe_notify_next
 function fossil_frights:interactions/door/close_all
 function fossil_frights:interactions/fence_gate/reset
 function fossil_frights:cameras/update_camera_models
@@ -114,6 +114,6 @@ function fossil_frights:game/heists/alarm_effects/stop
 schedule function fossil_frights:game/reset_all_interaction_entity_memories 1t
 function fossil_frights:join/thief/reset_invisimask_pool
 function fossil_frights:animations/security_gate/load
-function fossil_frights:frightmas/santasaurus/reset
-function fossil_frights:frightmas/elfsembly_line/reset
-function fossil_frights:frightmas/barytender/reset
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:frightmas/santasaurus/reset
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:frightmas/elfsembly_line/reset
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:frightmas/barytender/reset

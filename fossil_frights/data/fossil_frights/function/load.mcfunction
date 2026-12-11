@@ -105,6 +105,8 @@ scoreboard objectives add tutorial trigger
 scoreboard objectives add info trigger
 scoreboard objectives add party trigger
 scoreboard objectives add heists trigger
+scoreboard objectives add duel trigger
+scoreboard objectives add swap trigger
 scoreboard objectives add challenge trigger
 scoreboard objectives add antfight trigger
 scoreboard objectives add sulfurstrikers trigger
@@ -276,6 +278,8 @@ scoreboard objectives add ff_heist_loot_security_progress dummy
 scoreboard objectives add ff_heist_loot_security_flash dummy
 scoreboard objectives add ff_heist_loot_security_lease dummy
 scoreboard objectives add ff_heist_loot_security_locked dummy
+scoreboard objectives add ff_heist_loot_memory dummy
+scoreboard objectives add ff_heist_team_memory dummy
 scoreboard objectives add ff_dropped_item_despawn_timestamp dummy
 scoreboard objectives add ff_dropped_item_pickup_blocked_until_timestamp dummy
 scoreboard objectives add ff_dropped_item_guard_pickup_blocked_until_timestamp dummy
@@ -373,6 +377,7 @@ scoreboard players set $heist_wait_queue_present ff_heist 0
 scoreboard players set $heist_flash ff_heist 0
 scoreboard players set $heist_sidebar_slot ff_heist 12
 scoreboard players set $heist_uncommon_selected ff_heist 0
+scoreboard players set $heist_loot_select_success ff_heist 0
 scoreboard players set $heist_roll ff_heist 0
 scoreboard players set $day_current ff_day 0
 scoreboard players set $day_result ff_day 0
@@ -421,6 +426,9 @@ scoreboard players set $party_button_lock ff_game_state 0
 scoreboard players set $party_button_prev ff_gui 0
 scoreboard players set $party_member_count ff_game_state 0
 scoreboard players set $heist_mode_active ff_game_state 0
+scoreboard players set $duel_mode_active ff_game_state 0
+scoreboard players set $heist_duel_round ff_game_state 0
+scoreboard players set $heist_duel_swap ff_game_state 0
 scoreboard players set $heist_round_active ff_game_state 0
 scoreboard players set $heist_admin_bypass_team_check ff_game_state 0
 scoreboard players set $heist_capture_disabled ff_game_state 0

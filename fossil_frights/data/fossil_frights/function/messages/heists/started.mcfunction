@@ -1,1 +1,3 @@
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 1 run return run tellraw @a [{"translate":"ff.messages.info",color:"green",with:[{"translate":"ff.messages.info.duel_started_one"}]}]
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 2 run return run tellraw @a [{"translate":"ff.messages.info",color:"green",with:[{"translate":"ff.messages.info.duel_started_two"}]}]
 tellraw @a [{"translate":"ff.messages.info",color:"green",with:[{"translate":"ff.messages.info.fossil_heists_started"}]}]

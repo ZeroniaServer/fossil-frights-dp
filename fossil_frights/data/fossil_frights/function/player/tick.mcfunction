@@ -26,6 +26,8 @@ scoreboard players enable @s tutorial
 scoreboard players enable @s info
 scoreboard players enable @s party
 scoreboard players enable @s heists
+scoreboard players enable @s duel
+scoreboard players enable @s swap
 scoreboard players enable @s challenge
 scoreboard players enable @s antfight
 scoreboard players enable @s sulfurstrikers
@@ -50,6 +52,7 @@ execute if score @s ff_settings_confirm matches 9 run function fossil_frights:ga
 execute if score @s ff_settings_confirm matches 10 run function fossil_frights:game/start_room/settings/chat/click
 execute if score @s ff_settings_confirm matches 11 run function fossil_frights:game/start_room/settings/speedrun/click
 execute if score @s ff_settings_confirm matches 12 run function fossil_frights:game/start_room/settings/randomizer/click
+execute if score @s ff_settings_confirm matches 13 run function fossil_frights:game/start_room/settings/gamemode/duel/apply
 execute if score @s ff_settings_confirm matches 1.. run scoreboard players set @s ff_settings_confirm 0
 execute if score @s ff_tutorial_prompt matches 1 run function fossil_frights:game/frights/day/tutorial_prompt/yes
 execute if score @s ff_tutorial_prompt matches 2 run function fossil_frights:game/frights/day/tutorial_prompt/no
@@ -114,6 +117,12 @@ execute if score @s party matches 1.. run scoreboard players set @s party 0
 execute if score @s heists matches 1.. run function fossil_frights:command/heists
 execute if score @s heists matches 1.. run scoreboard players enable @s heists
 execute if score @s heists matches 1.. run scoreboard players set @s heists 0
+execute if score @s duel matches 1.. run function fossil_frights:command/duel
+execute if score @s duel matches 1.. run scoreboard players enable @s duel
+execute if score @s duel matches 1.. run scoreboard players set @s duel 0
+execute if score @s swap matches 1.. run function fossil_frights:command/swap
+execute if score @s swap matches 1.. run scoreboard players enable @s swap
+execute if score @s swap matches 1.. run scoreboard players set @s swap 0
 execute if score @s challenge matches ..-1 run function fossil_frights:command/challenge
 execute if score @s challenge matches ..-1 run scoreboard players enable @s challenge
 execute if score @s challenge matches ..-1 run scoreboard players set @s challenge 0
@@ -154,7 +163,8 @@ execute if score @s version matches 1.. run scoreboard players enable @s version
 execute if score @s version matches 1.. run scoreboard players set @s version 0
 execute if entity @s[tag=ff_tutorial] run function fossil_frights:tutorial/tick
 execute if entity @s[tag=ff_tutorial_return_to_game,tag=ff_tutorial_return_started,tag=!ff_tutorial,tag=!ff_fade_tp_active] run function fossil_frights:tutorial/return_to_game
-execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if score $victory_complete ff_game_state matches 1 if predicate fossil_frights:player/is_playing run return run function fossil_frights:command/leave
+execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if score $victory_complete ff_game_state matches 1 unless predicate fossil_frights:game_state/duel_mode_active if predicate fossil_frights:player/is_playing run return run function fossil_frights:command/leave
+execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if score $victory_complete ff_game_state matches 1 if predicate fossil_frights:game_state/duel_mode_active unless score $heist_duel_round ff_game_state matches 1 if predicate fossil_frights:player/is_playing run return run function fossil_frights:command/leave
 execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if predicate fossil_frights:game_state/game_running if predicate fossil_frights:player/is_playing run function fossil_frights:player/death_active
 execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] unless predicate fossil_frights:game_state/game_running run function fossil_frights:player/respawn_lobby
 execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:player/is_playing run function fossil_frights:player/respawn_lobby
