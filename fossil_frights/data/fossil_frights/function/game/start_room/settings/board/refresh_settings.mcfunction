@@ -42,6 +42,9 @@ data modify entity @e[type=minecraft:text_display,tag=ff_settings_randomizer_lab
 execute if score $settings_mode ff_game_state matches 2 run data modify entity @e[type=minecraft:text_display,tag=ff_settings_randomizer_label,limit=1] text set value {translate:"ff.settings.board.random",font:"fossil_frights:small_caps",color:"red"}
 execute if score $settings_mode ff_game_state matches 2 if score $settings_randomizer_on ff_game_state matches 1 run data modify entity @e[type=minecraft:text_display,tag=ff_settings_randomizer_label,limit=1] text set value {translate:"ff.settings.board.random",font:"fossil_frights:small_caps",color:"green"}
 
+execute if predicate fossil_frights:game_state/duel_mode_active run data modify entity @e[type=minecraft:text_display,tag=ff_settings_randomizer_icon,limit=1] text set value [{text:"",font:"fossil_frights:settings_board",color:"white"}]
+execute if predicate fossil_frights:game_state/duel_mode_active run data modify entity @e[type=minecraft:text_display,tag=ff_settings_randomizer_label,limit=1] text set value {translate:"ff.settings.board.random",font:"fossil_frights:small_caps",color:"gray"}
+
 execute if score $settings_locked ff_game_state matches 1 as @e[type=minecraft:text_display,tag=ff_settings_music_label] run data modify entity @s text set value ""
 execute if score $settings_locked ff_game_state matches 1 as @e[type=minecraft:text_display,tag=ff_settings_spectators_label] run data modify entity @s text set value ""
 execute if score $settings_locked ff_game_state matches 1 as @e[type=minecraft:text_display,tag=ff_settings_chat_label] run data modify entity @s text set value ""

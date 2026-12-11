@@ -105,7 +105,7 @@ function fossil_frights:game/start_room/day_tracker/refresh
 function fossil_frights:game/start_room/day_button/refresh
 function fossil_frights:game/start_room/settings/board/refresh
 function fossil_frights:tasks/tracker/hide
-function fossil_frights:join/queue/maybe_notify_next
+execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:join/queue/maybe_notify_next
 function fossil_frights:interactions/door/close_all
 function fossil_frights:interactions/fence_gate/reset
 function fossil_frights:cameras/update_camera_models

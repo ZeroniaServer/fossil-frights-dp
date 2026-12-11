@@ -1,3 +1,4 @@
+execute if predicate fossil_frights:game_state/duel_mode_active run return 0
 execute unless predicate fossil_frights:game_state/game_running run return 0
 execute unless predicate fossil_frights:game_state/heist_mode_active run return 0
 execute unless predicate fossil_frights:player/team/guard unless predicate fossil_frights:player/team/thief run return 0
