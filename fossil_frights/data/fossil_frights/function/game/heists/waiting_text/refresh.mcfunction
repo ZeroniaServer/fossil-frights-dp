@@ -12,11 +12,13 @@ execute if score $heist_round_active ff_game_state matches 1 run function fossil
 execute if score $heist_round_active ff_game_state matches 1 run return 0
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.waiting_for_thief","color":"yellow","italic":false}
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run kill @e[type=minecraft:text_display,tag=ff_heist_ready_button]
+execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run kill @e[type=minecraft:text_display,tag=ff_heist_bounty_locked]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/thief] run return 0
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run data modify entity @e[type=minecraft:text_display,tag=ff_heist_waiting_for_guards,limit=1] text set value {"translate":"ff.heist.waiting_for_guard","color":"gray","italic":false}
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run kill @e[type=minecraft:text_display,tag=ff_heist_ready_button]
+execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run kill @e[type=minecraft:text_display,tag=ff_heist_bounty_locked]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run kill @e[type=minecraft:interaction,tag=ff_heist_waiting_text_click]
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run function fossil_frights:game/heists/waiting_text/bounty/hide
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run return 0
