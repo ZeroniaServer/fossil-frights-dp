@@ -1,3 +1,4 @@
+execute if predicate fossil_frights:game_state/duel_mode_active run return run function fossil_frights:game/heists/end/duel
 scoreboard players set $heist_capture_disabled ff_game_state 1
 function fossil_frights:game/heists/capture_point/clear
 function fossil_frights:messages/heists/guards_win
