@@ -51,3 +51,5 @@ attribute @s minecraft:below_name_distance modifier remove fossil_frights:ant_fi
 advancement revoke @s from fossil_frights:detection_root
 
 function fossil_frights:items/carrot_cake/trigger_model_change_check
+
+attribute @s minecraft:air_drag_modifier modifier remove fossil_frights:bouncy_lily_pad_guardrails
