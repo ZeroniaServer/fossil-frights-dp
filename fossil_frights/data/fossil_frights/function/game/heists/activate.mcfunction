@@ -44,6 +44,7 @@ function fossil_frights:join/join_pads/heists/setup
 scoreboard players set $heist_wait_queue_present ff_heist 0
 scoreboard players set $heist_ready_click_at ff_button_unpress_timestamp -20
 function fossil_frights:key/lock/setup
+function fossil_frights:game/heists/waiting_text/refresh
 function fossil_frights:game/start_room/day_button/refresh
 function fossil_frights:game/start_room/settings/board/refresh
 execute unless score $heist_duel_swap ff_game_state matches 1 run function fossil_frights:messages/heists/activated
