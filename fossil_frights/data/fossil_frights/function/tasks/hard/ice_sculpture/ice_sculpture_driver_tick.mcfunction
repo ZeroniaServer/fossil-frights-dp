@@ -9,3 +9,5 @@ execute if predicate {type:"minecraft:entity_properties",entity:"this",predicate
 
 execute if predicate {type:"minecraft:entity_properties",entity:"this",predicate:{"minecraft:movement":{z:{max:-0.001}}}} if block ~-0.4165 ~ ~-0.7 #fossil_frights:ice_sculpture_wall_bounce_override run return run execute store result entity @s Motion[2] float -0.001 run data get entity @s Motion[2] 1000
 execute if predicate {type:"minecraft:entity_properties",entity:"this",predicate:{"minecraft:movement":{z:{max:-0.001}}}} if block ~0.4165 ~ ~-0.7 #fossil_frights:ice_sculpture_wall_bounce_override run return run execute store result entity @s Motion[2] float -0.001 run data get entity @s Motion[2] 1000
+
+execute if predicate fossil_frights:game_state/heist_mode_active unless predicate {type:"minecraft:entity_properties",entity:"this",predicate:{"minecraft:location":{position:{y:{min:76.5}}}}} unless predicate fossil_frights:entity/is_falling if predicate fossil_frights:location/room/ruins/deep_dark run function fossil_frights:game/heists/loot/rare/ice_sculpture/smash
