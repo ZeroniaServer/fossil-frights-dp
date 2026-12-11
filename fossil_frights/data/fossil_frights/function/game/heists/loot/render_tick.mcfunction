@@ -68,6 +68,10 @@ execute unless score $heist_loot_render_state_claw ff_heist_loot_state = $loot_c
 execute unless score $heist_loot_render_state_mammoth_tusk ff_heist_loot_state = $loot_mammoth_tusk ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
 execute unless score $heist_loot_render_state_gold_shark ff_heist_loot_state = $loot_gold_shark ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
 execute unless score $heist_loot_render_state_giant_acorn ff_heist_loot_state = $loot_giant_acorn ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
+execute unless score $heist_loot_render_state_frightmas_star ff_heist_loot_state = $loot_frightmas_star ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
+execute unless score $heist_loot_render_state_pumpkin ff_heist_loot_state = $loot_pumpkin ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
+execute unless score $heist_loot_render_state_dinonog ff_heist_loot_state = $loot_dinonog ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
+execute unless score $heist_loot_render_state_coal ff_heist_loot_state = $loot_coal ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
 execute if score $heist_loot_render_dirty ff_heist matches 1 run scoreboard players set $heist_compass_available ff_compass 0
 execute if score $heist_loot_render_dirty ff_heist matches 1 run scoreboard players set $heist_compass_available_hash ff_compass 0
 execute if score $heist_loot_render_dirty ff_heist matches 1 run scoreboard players set $heist_compass_counting ff_compass 1
@@ -116,13 +120,9 @@ scoreboard players operation $heist_loot_render_state_raptor_skull ff_heist_loot
 scoreboard players operation $heist_loot_render_state_biplane ff_heist_loot_state = $loot_biplane ff_heist_loot_state
 scoreboard players operation $heist_loot_render_state_vault ff_heist_loot_state = $loot_vault ff_heist_loot_state
 scoreboard players operation $heist_loot_render_flash_hoverboard ff_heist_flash = $loot_hoverboard ff_heist_flash
-execute unless score $heist_loot_render_state_frightmas_star ff_heist_loot_state = $loot_frightmas_star ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
 scoreboard players operation $heist_loot_render_state_frightmas_star ff_heist_loot_state = $loot_frightmas_star ff_heist_loot_state
-execute unless score $heist_loot_render_state_pumpkin ff_heist_loot_state = $loot_pumpkin ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
 scoreboard players operation $heist_loot_render_state_pumpkin ff_heist_loot_state = $loot_pumpkin ff_heist_loot_state
-execute unless score $heist_loot_render_state_dinonog ff_heist_loot_state = $loot_dinonog ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
 scoreboard players operation $heist_loot_render_state_dinonog ff_heist_loot_state = $loot_dinonog ff_heist_loot_state
-execute unless score $heist_loot_render_state_coal ff_heist_loot_state = $loot_coal ff_heist_loot_state run scoreboard players set $heist_loot_render_dirty ff_heist 1
 scoreboard players operation $heist_loot_render_state_coal ff_heist_loot_state = $loot_coal ff_heist_loot_state
 scoreboard players operation $heist_loot_render_state_diamond ff_heist_loot_state = $loot_diamond ff_heist_loot_state
 scoreboard players operation $heist_loot_render_state_gingerbread_man ff_heist_loot_state = $loot_gingerbread_man ff_heist_loot_state

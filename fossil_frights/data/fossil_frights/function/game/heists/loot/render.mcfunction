@@ -1,58 +1,58 @@
 #> Use lootId for translation
-function fossil_frights:game/heists/loot/render_helper {"lootId":"poster_tube"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"ghast_plushie"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"piglin_head"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"popcorn"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"lollipop"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"fishing_rod"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"burger"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"chocolate_cake"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"ancient_scripture"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"chondrite"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"sand_dollar"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"fossilized_trilobite"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"golden_sword"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"ancient_portal_core"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"febreeze_rod"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"chlorine_tablet"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"scrap_metal"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"soap"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"dry_ice"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"fire_tablet"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"golden_nautilus"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"skeleton_plushie"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"fish_food"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"empty_popcorn_bucket"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"pink_jelly"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"leather"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"cotton_candy"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"credit_reel"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"icy_sherd"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"carrot_cake"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"hot_chocolate"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"lady_bug"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"misplaced_scissors"}
-function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"hoverboard"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"ice_sculpture"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"spyglass"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"treasure_chest"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"warden"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"crab"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"raptor_skull"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"biplane"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"vault"}
-function fossil_frights:game/heists/loot/render_helper_keyed {lootId:"frightmas_star"}
-function fossil_frights:game/heists/loot/render_helper_keyed {lootId:"pumpkin"}
-function fossil_frights:game/heists/loot/render_helper_keyed {lootId:"dinonog"}
-function fossil_frights:game/heists/loot/render_helper_keyed {lootId:"coal"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"diamond"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"gingerbread_man"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"stockings"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"pearl"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"lost_egg"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"armor_trim"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"penguin_eggs"}
-function fossil_frights:game/heists/loot/render_helper {"lootId":"claw"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"mammoth_tusk"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"gold_shark"}
-function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"giant_acorn"}
+execute unless score $loot_poster_tube ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"poster_tube"}
+execute unless score $loot_ghast_plushie ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"ghast_plushie"}
+execute unless score $loot_piglin_head ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"piglin_head"}
+execute unless score $loot_popcorn ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"popcorn"}
+execute unless score $loot_lollipop ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"lollipop"}
+execute unless score $loot_fishing_rod ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"fishing_rod"}
+execute unless score $loot_burger ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"burger"}
+execute unless score $loot_chocolate_cake ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"chocolate_cake"}
+execute unless score $loot_ancient_scripture ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"ancient_scripture"}
+execute unless score $loot_chondrite ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"chondrite"}
+execute unless score $loot_sand_dollar ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"sand_dollar"}
+execute unless score $loot_fossilized_trilobite ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"fossilized_trilobite"}
+execute unless score $loot_golden_sword ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"golden_sword"}
+execute unless score $loot_ancient_portal_core ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"ancient_portal_core"}
+execute unless score $loot_febreeze_rod ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"febreeze_rod"}
+execute unless score $loot_chlorine_tablet ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"chlorine_tablet"}
+execute unless score $loot_scrap_metal ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"scrap_metal"}
+execute unless score $loot_soap ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"soap"}
+execute unless score $loot_dry_ice ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"dry_ice"}
+execute unless score $loot_fire_tablet ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"fire_tablet"}
+execute unless score $loot_golden_nautilus ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"golden_nautilus"}
+execute unless score $loot_skeleton_plushie ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"skeleton_plushie"}
+execute unless score $loot_fish_food ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"fish_food"}
+execute unless score $loot_empty_popcorn_bucket ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"empty_popcorn_bucket"}
+execute unless score $loot_pink_jelly ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"pink_jelly"}
+execute unless score $loot_leather ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"leather"}
+execute unless score $loot_cotton_candy ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"cotton_candy"}
+execute unless score $loot_credit_reel ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"credit_reel"}
+execute unless score $loot_icy_sherd ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"icy_sherd"}
+execute unless score $loot_carrot_cake ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"carrot_cake"}
+execute unless score $loot_hot_chocolate ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"hot_chocolate"}
+execute unless score $loot_lady_bug ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"lady_bug"}
+execute unless score $loot_misplaced_scissors ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"misplaced_scissors"}
+execute unless score $loot_hoverboard ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {"lootId":"hoverboard"}
+execute unless score $loot_ice_sculpture ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"ice_sculpture"}
+execute unless score $loot_spyglass ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"spyglass"}
+execute unless score $loot_treasure_chest ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"treasure_chest"}
+execute unless score $loot_warden ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"warden"}
+execute unless score $loot_crab ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"crab"}
+execute unless score $loot_raptor_skull ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"raptor_skull"}
+execute unless score $loot_biplane ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"biplane"}
+execute unless score $loot_vault ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"vault"}
+execute unless score $loot_frightmas_star ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {lootId:"frightmas_star"}
+execute unless score $loot_pumpkin ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {lootId:"pumpkin"}
+execute unless score $loot_dinonog ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {lootId:"dinonog"}
+execute unless score $loot_coal ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_keyed {lootId:"coal"}
+execute unless score $loot_diamond ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"diamond"}
+execute unless score $loot_gingerbread_man ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"gingerbread_man"}
+execute unless score $loot_stockings ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"stockings"}
+execute unless score $loot_pearl ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"pearl"}
+execute unless score $loot_lost_egg ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"lost_egg"}
+execute unless score $loot_armor_trim ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"armor_trim"}
+execute unless score $loot_penguin_eggs ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"penguin_eggs"}
+execute unless score $loot_claw ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper {"lootId":"claw"}
+execute unless score $loot_mammoth_tusk ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"mammoth_tusk"}
+execute unless score $loot_gold_shark ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"gold_shark"}
+execute unless score $loot_giant_acorn ff_heist_loot_state matches 0 run function fossil_frights:game/heists/loot/render_helper_heavy {"lootId":"giant_acorn"}
