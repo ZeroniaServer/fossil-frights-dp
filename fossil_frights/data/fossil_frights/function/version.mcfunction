@@ -36,7 +36,7 @@
 #         where the game is being run distinctly in a specific environment.
 
 data modify storage fossil_frights:version version set value "1.0.8"
-data modify storage fossil_frights:version longversion set value "1.0.8+Frightmas-26.3"
+data modify storage fossil_frights:version longversion set value "1.0.8+Frightmas-patch1-26.3"
 
 # Examples:
 #
