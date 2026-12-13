@@ -31,4 +31,5 @@ tp @e[type=minecraft:sulfur_cube,tag=ff_heist_ice_sculpture_driver] 0 -1000 0
 kill @e[type=minecraft:sulfur_cube,tag=ff_heist_ice_sculpture_driver]
 tp @e[type=minecraft:item_display,tag=ff_ice_sculpture] 68.5 82.825 46.5 0 0
 data merge entity @e[type=minecraft:item_display,tag=ff_ice_sculpture,limit=1] {view_range:0f}
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 2 unless score $duel_lead_announced ff_game_state matches 1 if score $heist_loot ff_heist > $duel_round_one ff_game_state run function fossil_frights:game/heists/duel_lead
 execute if score $heist_loot ff_heist >= #heist_goal ff_heist unless score $victory_complete ff_game_state matches 1 run function fossil_frights:game/heists/end/thieves_win

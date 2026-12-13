@@ -24,4 +24,5 @@ execute on origin run tellraw @a {translate:"ff.messages.capture",color:"red",wi
 
 item modify entity @s contents fossil_frights:deduct_1
 execute if items entity @s contents *[count~{min:1}] run function fossil_frights:items/dropped_items/util/set_guard_pickup_delay
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 2 unless score $duel_lead_announced ff_game_state matches 1 if score $heist_loot ff_heist > $duel_round_one ff_game_state run function fossil_frights:game/heists/duel_lead
 execute if score $heist_loot ff_heist >= #heist_goal ff_heist unless score $victory_complete ff_game_state matches 1 run function fossil_frights:game/heists/end/thieves_win
