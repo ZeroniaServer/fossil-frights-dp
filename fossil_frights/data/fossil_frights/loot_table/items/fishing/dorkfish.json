@@ -12,6 +12,9 @@
               "components": {
                 "minecraft:item_name": "Dorkfish",
                 "minecraft:item_model": "fossil_frights:items/fishing/dorkfish",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "dorkfish"
                 },

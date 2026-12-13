@@ -14,6 +14,9 @@
                   "translate": "item.minecraft.saddle"
                 },
                 "minecraft:item_model": "fossil_frights:items/fishing/saddle",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:equippable": {
                   "slot": "saddle",
                   "allowed_entities": "#fossil_frights:can_equip_saddle",

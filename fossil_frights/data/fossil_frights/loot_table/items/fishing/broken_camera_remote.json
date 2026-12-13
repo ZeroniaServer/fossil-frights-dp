@@ -14,6 +14,9 @@
                   "translate": "ff.item.broken_camera_remote"
                 },
                 "minecraft:item_model": "fossil_frights:items/fishing/broken_camera_remote",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "broken_camera_remote"
                 }

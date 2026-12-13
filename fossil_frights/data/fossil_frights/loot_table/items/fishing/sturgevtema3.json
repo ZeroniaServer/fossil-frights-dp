@@ -12,6 +12,9 @@
               "components": {
                 "minecraft:item_name": "Sturgevtema3",
                 "minecraft:item_model": "fossil_frights:items/fishing/sturgevtema3",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "sturgevtema3"
                 },

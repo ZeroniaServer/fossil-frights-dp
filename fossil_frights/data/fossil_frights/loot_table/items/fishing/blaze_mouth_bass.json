@@ -12,6 +12,9 @@
               "components": {
                 "minecraft:item_name": "Blaze Mouth Bass",
                 "minecraft:item_model": "fossil_frights:items/fishing/blaze_mouth_bass",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "blaze_mouth_bass"
                 },

@@ -17,6 +17,9 @@
                   "color": "gold"
                 },
                 "minecraft:item_model": "fossil_frights:display/frightmas/presents/present_gold",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "naughty_or_nice_present"
                 }
@@ -38,6 +41,9 @@
                   "color": "gold"
                 },
                 "minecraft:item_model": "fossil_frights:display/frightmas/presents/present_lime",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "naughty_or_nice_present"
                 }
@@ -59,6 +65,9 @@
                   "color": "gold"
                 },
                 "minecraft:item_model": "fossil_frights:display/frightmas/presents/present_aqua",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "naughty_or_nice_present"
                 }
@@ -80,6 +89,9 @@
                   "color": "gold"
                 },
                 "minecraft:item_model": "fossil_frights:display/frightmas/presents/present_dark_red",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "naughty_or_nice_present"
                 }
@@ -101,6 +113,9 @@
                   "color": "gold"
                 },
                 "minecraft:item_model": "fossil_frights:display/frightmas/presents/present_red",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "naughty_or_nice_present"
                 }
@@ -122,6 +137,9 @@
                   "color": "gold"
                 },
                 "minecraft:item_model": "fossil_frights:display/frightmas/presents/present_dark_green",
+                "minecraft:tooltip_display": {
+                  "split_lines": false
+                },
                 "minecraft:custom_data": {
                   "itemID": "naughty_or_nice_present"
                 }
