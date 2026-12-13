@@ -576,10 +576,11 @@ execute in minecraft:overworld run forceload add 0 0
 execute in minecraft:overworld run forceload add -112 -96 191 100
 execute in minecraft:overworld run forceload add -112 101 191 271
 function fossil_frights:leaderboards/load
-function fossil_frights:leaderboards/display/rebuild
+schedule function fossil_frights:leaderboards/display/rebuild 1t
 function fossil_frights:animations/deep_dark_elevator/load
 function fossil_frights:game/reset/reload
 function fossil_frights:frightmas/santasaurus/reset
+function fossil_frights:game/heists/alarm_effects/reset
 schedule function fossil_frights:display/biplane/set_text 1t
 schedule function fossil_frights:util/player/extinguish/cleanup 1t
 schedule function fossil_frights:player/damage/tick 1t

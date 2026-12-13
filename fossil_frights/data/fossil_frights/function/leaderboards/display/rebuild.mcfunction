@@ -1,3 +1,5 @@
+execute unless loaded -6 79 5 run return run schedule function fossil_frights:leaderboards/display/rebuild 1t
+
 scoreboard players set $leaderboard_display_ready ff_lb_calc 0
 function fossil_frights:leaderboards/display/cleanup
 function fossil_frights:leaderboards/display/setup

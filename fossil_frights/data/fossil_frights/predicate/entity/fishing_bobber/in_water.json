@@ -27,7 +27,7 @@
           "offsetY": -1,
           "predicate": {
             "fluid": {
-              "fluids": "#minecraft:water"
+              "fluids": "minecraft:water"
             }
           }
         }

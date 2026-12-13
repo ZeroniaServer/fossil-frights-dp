@@ -25,7 +25,6 @@
                 "minecraft:equippable": {
                   "slot": "chest",
                   "asset_id": "fossil_frights:paint",
-                  "equip_sound": "minecraft:intentionally_empty",
                   "camera_overlay": "fossil_frights:overlays/paint"
                 },
                 "minecraft:enchantments": {
