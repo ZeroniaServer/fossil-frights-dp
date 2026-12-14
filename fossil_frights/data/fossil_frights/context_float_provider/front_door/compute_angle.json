@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:mul",
+  "inputs": [
+    "fossil_frights:front_door/open_angle",
+    0.5,
+    {
+      "type": "minecraft:sub",
+      "left": 1,
+      "right": {
+        "type": "minecraft:cos",
+        "input": {
+          "type": "minecraft:mul",
+          "inputs": [
+            "fossil_frights:pi",
+            "fossil_frights:front_door/compute_x"
+          ]
+        }
+      }
+    }
+  ]
+}

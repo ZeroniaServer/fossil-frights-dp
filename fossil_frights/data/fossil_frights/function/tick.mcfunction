@@ -47,7 +47,6 @@ kill @e[type=minecraft:interaction,tag=ff_lock_click,scores={ff_lock_click_ttl=.
 execute as @e[type=minecraft:item_display,tag=ff_lock_hovered] run item modify entity @s contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:display/general/lock"}}
 tag @e[type=minecraft:item_display,tag=ff_lock_hovered] remove ff_lock_hovered
 execute as @e[type=minecraft:item_display,tag=ff_key_anim] at @s run function fossil_frights:key/anim_tick
-execute as @e[type=minecraft:item_display,tag=ff_front_door] at @s run function fossil_frights:animations/front_door/tick
 execute if predicate fossil_frights:game_state/game_running if score $day_active ff_day matches 1 run function fossil_frights:tasks/task_book_shelf/onboarding_marker/tick
 execute if score $speedrunner_restart_window ff_game_state matches 1.. run scoreboard players remove $speedrunner_restart_window ff_game_state 1
 execute if score $crane_rat_cooldown ff_game_state matches 1.. run scoreboard players remove $crane_rat_cooldown ff_game_state 1
