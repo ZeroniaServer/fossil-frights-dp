@@ -43,10 +43,6 @@ scoreboard objectives add ff_lock_click_ttl dummy
 scoreboard objectives add ff_hazard_active dummy
 scoreboard objectives add ff_coin_used_run dummy
 scoreboard objectives add ff_hazard_rng dummy
-scoreboard objectives add ff_door_angle dummy
-scoreboard objectives add ff_door_target dummy
-scoreboard objectives add ff_door_tick dummy
-scoreboard objectives add ff_door_delay dummy
 scoreboard objectives add ff_game_state dummy
 scoreboard objectives add ff_party_sync_grace dummy
 scoreboard objectives add ff_map_region dummy
@@ -546,6 +542,7 @@ schedule function fossil_frights:player/name_tag/load 1t
 schedule function fossil_frights:player/health_regeneration/tick 1t
 schedule function fossil_frights:player/sprint_ability/tick 1t
 schedule function fossil_frights:game/heists/invisibility_fx/tick 1t
+schedule function fossil_frights:animations/front_door/load 1t
 
 gamerule minecraft:fire_spread_radius_around_player 0
 gamerule minecraft:mob_griefing false

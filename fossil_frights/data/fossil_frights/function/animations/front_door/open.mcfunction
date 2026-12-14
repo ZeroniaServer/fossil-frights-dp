@@ -1,7 +1,6 @@
-execute as @e[type=minecraft:item_display,tag=ff_front_door] unless score @s ff_door_angle matches -2147483648..2147483647 run scoreboard players set @s ff_door_angle 0
-execute as @e[type=minecraft:item_display,tag=ff_front_door] unless score @s ff_door_target matches -2147483648..2147483647 run scoreboard players set @s ff_door_target 0
-tag @e[type=minecraft:item_display,tag=ff_front_door] remove ff_front_door.closing
-scoreboard players set @e[type=minecraft:item_display,tag=ff_front_door] ff_door_tick 0
-scoreboard players set @e[type=minecraft:item_display,tag=ff_front_door] ff_door_delay 4
-execute as @e[type=minecraft:item_display,tag=ff_front_door] at @s run playsound minecraft:entity.creaking.activate block @a[distance=..24] ~ ~ ~ 0.9 1.15
-scoreboard players set @e[type=minecraft:item_display,tag=ff_front_door] ff_door_target 50
+execute if score #front_door.state ff_global matches 1 run return 0
+
+scoreboard players set #front_door.state ff_global 1
+execute if score #front_door.step ff_global matches 50 run scoreboard players set #front_door.delay ff_global 4
+execute positioned 0.5 80.00 9.00 run playsound minecraft:entity.creaking.activate block @a[distance=..24] ~ ~ ~ 0.9 1.15
+schedule function fossil_frights:animations/front_door/tick 1t

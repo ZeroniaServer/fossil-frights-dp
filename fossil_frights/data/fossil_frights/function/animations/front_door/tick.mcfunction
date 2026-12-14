@@ -1,123 +1,34 @@
-execute unless score @s ff_door_angle matches -2147483648..2147483647 run scoreboard players set @s ff_door_angle 0
-execute unless score @s ff_door_target matches -2147483648..2147483647 run scoreboard players set @s ff_door_target 0
-execute unless score @s ff_door_tick matches -2147483648..2147483647 run scoreboard players set @s ff_door_tick 0
-execute unless score @s ff_door_delay matches -2147483648..2147483647 run scoreboard players set @s ff_door_delay 0
-execute if score @s ff_door_delay matches 1.. run scoreboard players remove @s ff_door_delay 1
-execute if score @s ff_door_delay matches 0 if score @s ff_door_angle < @s ff_door_target run scoreboard players add @s ff_door_angle 1
-execute if score @s ff_door_delay matches 0 if score @s ff_door_angle > @s ff_door_target run scoreboard players remove @s ff_door_angle 1
-execute if entity @s[tag=ff_front_door.closing] if score @s ff_door_delay matches 0 if score @s ff_door_target matches 0 if score @s ff_door_angle matches 0 at @s run particle minecraft:campfire_cosy_smoke 0.5 81.5 8.5 0 2 0 0.01 10
-execute if entity @s[tag=ff_front_door.closing] if score @s ff_door_delay matches 0 if score @s ff_door_target matches 0 if score @s ff_door_angle matches 0 run tag @s remove ff_front_door.closing
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 0 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.00000000,0,1.00000000]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 1 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.00095571,0,0.99999954]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 2 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.00381907,0,0.99999271]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 3 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.00857869,0,0.99996320]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 4 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.01521549,0,0.99988424]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 5 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.02370252,0,0.99971906]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 6 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.03400472,0,0.99942167]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 7 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.04607868,0,0.99893781]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 8 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.05987242,0,0.99820604]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 9 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.07532507,0,0.99715903]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 10 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.09236674,0,0.99572506]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 11 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.11091836,0,0.99382952]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 12 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.13089165,0,0.99139668]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 13 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.15218924,0,0.98835137]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 14 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.17470488,0,0.98462084]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 15 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.19832385,0,0.98013655]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 16 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.22292357,0,0.97483593]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 17 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.24837435,0,0.96866412]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 18 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.27454036,0,0.96157558]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 19 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.30128074,0,0.95353548]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 20 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.32845090,0,0.94452105]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 21 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.35590395,0,0.93452254]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 22 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.38349224,0,0.92354410]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 23 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.41106896,0,0.91160425]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 24 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.43848978,0,0.89873617]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 25 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.46561452,0,0.88498764]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 26 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.49230867,0,0.87042069]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 27 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.51844492,0,0.85511103]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 28 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.54390448,0,0.83914714]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 29 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.56857828,0,0.82262916]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 30 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.59236789,0,0.80566760]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 31 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.61518627,0,0.78838179]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 32 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.63695824,0,0.77089831]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 33 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.65762069,0,0.75334921]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 34 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.67712252,0,0.73587030]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 35 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.69542433,0,0.71859933]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 36 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.71249789,0,0.70167425]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 37 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.72832531,0,0.68523152]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 38 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.74289812,0,0.66940450]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 39 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.75621609,0,0.65432196]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 40 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.76828600,0,0.64010673]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 41 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.77912028,0,0.62687445]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 42 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.78873563,0,0.61473255]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 43 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.79715156,0,0.60377926]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 44 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.80438909,0,0.59410285]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 45 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.81046940,0,0.58578098]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 46 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.81541263,0,0.57888016]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 47 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.81923684,0,0.57345532]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 48 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.82195703,0,0.56954950]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 49 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.82358449,0,0.56719361]}}
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 50 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,-0.82412619,0,0.56640624]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 0 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.00000000,0,1.00000000]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 1 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.00095571,0,0.99999954]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 2 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.00381907,0,0.99999271]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 3 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.00857869,0,0.99996320]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 4 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.01521549,0,0.99988424]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 5 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.02370252,0,0.99971906]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 6 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.03400472,0,0.99942167]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 7 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.04607868,0,0.99893781]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 8 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.05987242,0,0.99820604]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 9 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.07532507,0,0.99715903]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 10 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.09236674,0,0.99572506]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 11 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.11091836,0,0.99382952]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 12 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.13089165,0,0.99139668]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 13 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.15218924,0,0.98835137]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 14 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.17470488,0,0.98462084]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 15 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.19832385,0,0.98013655]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 16 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.22292357,0,0.97483593]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 17 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.24837435,0,0.96866412]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 18 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.27454036,0,0.96157558]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 19 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.30128074,0,0.95353548]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 20 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.32845090,0,0.94452105]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 21 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.35590395,0,0.93452254]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 22 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.38349224,0,0.92354410]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 23 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.41106896,0,0.91160425]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 24 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.43848978,0,0.89873617]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 25 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.46561452,0,0.88498764]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 26 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.49230867,0,0.87042069]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 27 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.51844492,0,0.85511103]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 28 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.54390448,0,0.83914714]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 29 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.56857828,0,0.82262916]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 30 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.59236789,0,0.80566760]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 31 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.61518627,0,0.78838179]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 32 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.63695824,0,0.77089831]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 33 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.65762069,0,0.75334921]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 34 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.67712252,0,0.73587030]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 35 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.69542433,0,0.71859933]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 36 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.71249789,0,0.70167425]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 37 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.72832531,0,0.68523152]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 38 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.74289812,0,0.66940450]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 39 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.75621609,0,0.65432196]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 40 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.76828600,0,0.64010673]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 41 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.77912028,0,0.62687445]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 42 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.78873563,0,0.61473255]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 43 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.79715156,0,0.60377926]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 44 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.80438909,0,0.59410285]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 45 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.81046940,0,0.58578098]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 46 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.81541263,0,0.57888016]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 47 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.81923684,0,0.57345532]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 48 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.82195703,0,0.56954950]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 49 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.82358449,0,0.56719361]}}
-execute if entity @s[tag=ff_front_door.right] if score @s ff_door_angle matches 50 run data merge entity @s {start_interpolation:0,interpolation_duration:1,transformation:{left_rotation:[0,0.82412619,0,0.56640624]}}
+# Stop if already in final step for the target state
+execute if score #front_door.state ff_global matches 0 if score #front_door.step ff_global matches 0 run return 0
+execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global matches 50 run return 0
 
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 0 run fill -2 80 9 2 80 9 minecraft:pink_wool_stairs[facing=south,half=top] strict
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 0 run fill -2 81 9 2 85 9 minecraft:pink_wool_stairs[facing=south,half=bottom] strict
-execute if entity @s[tag=ff_front_door.left] unless score @s ff_door_angle matches 0 run fill -2 80 9 2 85 9 minecraft:barrier strict
+# Check for delay
+execute if score #front_door.delay ff_global matches ..0 run scoreboard players reset #front_door.delay ff_global
+execute if score #front_door.delay ff_global matches 1.. run scoreboard players remove #front_door.delay ff_global 1
+execute if score #front_door.delay ff_global matches 0.. run return run schedule function fossil_frights:animations/front_door/tick 1t
 
-execute if entity @s[tag=ff_front_door.left,tag=!ff_front_door.closing] if score @s ff_door_angle matches 49 as @e[type=player,gamemode=!spectator,predicate=fossil_frights:location/front_door_suffocation_region] run function fossil_frights:animations/front_door/kill
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 50 run fill 3 80 6 3 85 6 minecraft:zombie_wall_head[facing=north,powered=false] strict
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 50 run fill 3 80 7 3 85 7 minecraft:zombie_wall_head[facing=east,powered=false] strict
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 50 run fill -3 80 6 -3 85 6 minecraft:zombie_wall_head[facing=north,powered=false] strict
-execute if entity @s[tag=ff_front_door.left] if score @s ff_door_angle matches 50 run fill -3 80 7 -3 85 7 minecraft:zombie_wall_head[facing=west,powered=false] strict
-execute if entity @s[tag=ff_front_door.left] unless score @s ff_door_angle matches 50 run fill 3 80 6 3 85 7 air strict
-execute if entity @s[tag=ff_front_door.left] unless score @s ff_door_angle matches 50 run fill -3 80 6 -3 85 7 air strict
+# Check for step change
+scoreboard players operation #previous_step ff_dummy = #front_door.step ff_global
+execute if score #front_door.state ff_global matches 0 if score #front_door.step ff_global matches ..-1 run scoreboard players set #front_door.step ff_global 0
+execute if score #front_door.state ff_global matches 0 if score #front_door.step ff_global matches 1.. run scoreboard players remove #front_door.step ff_global 1
+execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global matches ..49 run scoreboard players add #front_door.step ff_global 1
+execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global matches 51.. run scoreboard players remove #front_door.step ff_global 1
+execute if score #previous_step ff_dummy = #front_door.step ff_global run return 0
+
+# Update door angles
+data modify storage fossil_frights:front_door angle set compute default float fossil_frights:front_door/compute_angle
+data modify storage fossil_frights:front_door left_door_angle set compute default float {type:"minecraft:add",inputs:[90,{type:"minecraft:storage",storage:"fossil_frights:front_door",path:"angle"}]}
+data modify storage fossil_frights:front_door right_door_angle set compute default float {type:"minecraft:sub",left:-90,right:{type:"minecraft:storage",storage:"fossil_frights:front_door",path:"angle"}}
+function fossil_frights:animations/front_door/rotate_doors with storage fossil_frights:front_door {}
+
+# Effects for first/final step
+execute if score #front_door.step ff_global matches 0 run function fossil_frights:animations/front_door/effects/poof_close_dust
+execute if score #front_door.step ff_global matches 0 run function fossil_frights:animations/front_door/effects/place_light_occluding_blocks
+execute if score #previous_step ff_dummy matches 0 run function fossil_frights:animations/front_door/effects/clear_light_occluding_blocks
+
+execute if score #front_door.step ff_global matches 50 as @e[type=player,gamemode=!spectator,predicate=fossil_frights:location/front_door_suffocation_region] run function fossil_frights:animations/front_door/effects/slam_player_behind_door
+execute if score #front_door.step ff_global matches 50 run function fossil_frights:animations/front_door/effects/place_fully_open_collision
+execute if score #previous_step ff_dummy matches 50 run function fossil_frights:animations/front_door/effects/clear_fully_open_collision
+
+# Continue
+schedule function fossil_frights:animations/front_door/tick 1t
