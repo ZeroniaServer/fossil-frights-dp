@@ -1,1 +1,2 @@
 tellraw @a[predicate=fossil_frights:player/team/guard] {"translate":"ff.messages.warning","color":"red","with":[{"translate":"ff.messages.warning.idle_warning_ten_seconds"}]}
+execute if predicate fossil_frights:game_state/heist_mode_active run tellraw @a[predicate=fossil_frights:player/team/thief] {"translate":"ff.messages.warning","color":"red","with":[{"translate":"ff.messages.warning.idle_warning_ten_seconds"}]}
