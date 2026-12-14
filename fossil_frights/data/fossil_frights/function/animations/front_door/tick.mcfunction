@@ -1,6 +1,6 @@
 # Stop if already in final step for the target state
 execute if score #front_door.state ff_global matches 0 if score #front_door.step ff_global matches 0 run return 0
-execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global matches 50 run return 0
+execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global = #front_door.max_step ff_global run return 0
 
 # Check for delay
 execute if score #front_door.delay ff_global matches ..0 run scoreboard players reset #front_door.delay ff_global
@@ -11,8 +11,8 @@ execute if score #front_door.delay ff_global matches 0.. run return run schedule
 scoreboard players operation #previous_step ff_dummy = #front_door.step ff_global
 execute if score #front_door.state ff_global matches 0 if score #front_door.step ff_global matches ..-1 run scoreboard players set #front_door.step ff_global 0
 execute if score #front_door.state ff_global matches 0 if score #front_door.step ff_global matches 1.. run scoreboard players remove #front_door.step ff_global 1
-execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global matches ..49 run scoreboard players add #front_door.step ff_global 1
-execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global matches 51.. run scoreboard players remove #front_door.step ff_global 1
+execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global < #front_door.max_step ff_global run scoreboard players add #front_door.step ff_global 1
+execute if score #front_door.state ff_global matches 1 if score #front_door.step ff_global > #front_door.max_step ff_global run scoreboard players operation #front_door.step ff_global = #front_door.max_step ff_global
 execute if score #previous_step ff_dummy = #front_door.step ff_global run return 0
 
 # Update door angles
@@ -26,9 +26,9 @@ execute if score #front_door.step ff_global matches 0 run function fossil_fright
 execute if score #front_door.step ff_global matches 0 run function fossil_frights:animations/front_door/effects/place_light_occluding_blocks
 execute if score #previous_step ff_dummy matches 0 run function fossil_frights:animations/front_door/effects/clear_light_occluding_blocks
 
-execute if score #front_door.step ff_global matches 50 as @e[type=player,gamemode=!spectator,predicate=fossil_frights:location/front_door_suffocation_region] run function fossil_frights:animations/front_door/effects/slam_player_behind_door
-execute if score #front_door.step ff_global matches 50 run function fossil_frights:animations/front_door/effects/place_fully_open_collision
-execute if score #previous_step ff_dummy matches 50 run function fossil_frights:animations/front_door/effects/clear_fully_open_collision
+execute if score #front_door.step ff_global = #front_door.max_step ff_global as @e[type=player,gamemode=!spectator,predicate=fossil_frights:location/front_door_suffocation_region] run function fossil_frights:animations/front_door/effects/slam_player_behind_door
+execute if score #front_door.step ff_global = #front_door.max_step ff_global run function fossil_frights:animations/front_door/effects/place_fully_open_collision
+execute if score #previous_step ff_dummy = #front_door.max_step ff_global run function fossil_frights:animations/front_door/effects/clear_fully_open_collision
 
 # Continue
 schedule function fossil_frights:animations/front_door/tick 1t

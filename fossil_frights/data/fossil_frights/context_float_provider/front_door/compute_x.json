@@ -19,7 +19,17 @@
               "score": "ff_global"
             }
           },
-          "right": 50
+          "right": {
+            "type": "minecraft:from_int",
+            "input": {
+              "type": "minecraft:score",
+              "target": {
+                "type": "minecraft:fixed",
+                "name": "#front_door.max_step"
+              },
+              "score": "ff_global"
+            }
+          }
         }
       ]
     }
