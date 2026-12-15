@@ -14,3 +14,4 @@ schedule clear fossil_frights:game/heists/detonator/wire_2
 schedule clear fossil_frights:game/heists/detonator/wire_3
 schedule clear fossil_frights:game/heists/detonator/wire_4
 schedule clear fossil_frights:game/heists/detonator/wire_5
+scoreboard players set $detonator_setup ff_game_state 0
