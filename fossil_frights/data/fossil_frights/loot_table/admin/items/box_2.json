@@ -56,7 +56,7 @@
                 },
                 {
                   "type": "minecraft:loot_table",
-                  "value": "fossil_frights:items/key/storage_key"
+                  "value": "fossil_frights:items/key/frights_key"
                 },
                 {
                   "type": "minecraft:loot_table",

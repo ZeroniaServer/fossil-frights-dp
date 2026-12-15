@@ -1,10 +1,15 @@
 advancement revoke @s only fossil_frights:items/key/click
 execute if predicate fossil_frights:game_state/heist_mode_active run scoreboard players reset @s ff_key_cooldown
 execute if score @s ff_key_cooldown matches 1.. run return 0
-execute unless items entity @s weapon.* *[custom_data~{itemID:"key"}] run return 0
+execute unless items entity @s weapon.* *[custom_data~{ff_key:{}}] run return 0
 
-execute if items entity @s weapon.mainhand *[custom_data~{itemID:"key"}] run swing @s mainhand
-execute unless items entity @s weapon.mainhand *[custom_data~{itemID:"key"}] run swing @s offhand
+execute if items entity @s weapon.mainhand *[custom_data~{ff_key:{}}] run swing @s mainhand
+execute unless items entity @s weapon.mainhand *[custom_data~{ff_key:{}}] run swing @s offhand
+
+execute if items entity @s weapon.mainhand *[custom_data~{ff_key:{}}] store success score #post_use_cooldown ff_dummy if items entity @s weapon.mainhand *[custom_data~{ff_key:{post_use:"cooldown"}}]
+execute unless items entity @s weapon.mainhand *[custom_data~{ff_key:{}}] store success score #post_use_cooldown ff_dummy if items entity @s weapon.offhand *[custom_data~{ff_key:{post_use:"cooldown"}}]
+execute if items entity @s weapon.mainhand *[custom_data~{ff_key:{}}] store success score #post_use_deplete ff_dummy if items entity @s weapon.mainhand *[custom_data~{ff_key:{post_use:"deplete"}}]
+execute unless items entity @s weapon.mainhand *[custom_data~{ff_key:{}}] store success score #post_use_deplete ff_dummy if items entity @s weapon.offhand *[custom_data~{ff_key:{post_use:"deplete"}}]
 
 tag @s add ff_key_lock_clicked_player
 
@@ -15,7 +20,7 @@ execute if score @s ff_lock_look matches 1 run playsound fossil_frights:animatio
 scoreboard players set @s ff_scan 6
 execute unless score @s ff_lock_look matches 1 anchored eyes positioned ^ ^ ^0.5 run function fossil_frights:key/anim_raycast
 execute if score @s ff_lock_look matches 1 run function fossil_frights:player/actionbar/show/generic/key.unlocking
-execute if score @s ff_lock_look matches 1 if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:game/heists/items/consume_key
-execute if score @s ff_lock_look matches 1 unless predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:key/start_cooldown
+execute if score @s ff_lock_look matches 1 if score #post_use_deplete ff_dummy matches 1 run function fossil_frights:items/key/deplete
+execute if score @s ff_lock_look matches 1 if score #post_use_cooldown ff_dummy matches 1 run function fossil_frights:items/key/cooldown/start
 
 tag @s remove ff_key_lock_clicked_player

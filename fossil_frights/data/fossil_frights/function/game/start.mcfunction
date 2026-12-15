@@ -49,7 +49,7 @@ tag @a[scores={ff_tp_action=23},tag=!ff_fade_tp_active] add ff_fade_tp_active
 gamemode adventure @a[predicate=fossil_frights:player/team/guard]
 execute as @a[predicate=fossil_frights:player/team/guard] run attribute @s minecraft:scale base reset
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:player/protection_disable
-clear @a[predicate=fossil_frights:player/team/guard]
+clear @a[predicate=fossil_frights:player/team/guard] *
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_plushie_restore_pending
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_plushie_restore_queued
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/plushies/clear_items
@@ -64,7 +64,7 @@ execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_fr
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_map_auto_given
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_map_claimed
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:player/equip_security_hat
-execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:key/give_waiting
+execute as @a[predicate=fossil_frights:player/team/guard] run loot replace entity @s hotbar.0 loot fossil_frights:items/key/frights_key
 execute as @a[predicate=fossil_frights:player/team/guard,scores={ff_run_count=..9,ff_top_day=..9}] run function fossil_frights:map/give_start_room
 execute as @a[predicate=fossil_frights:player/team/guard] at @s run spawnpoint @s 20 70 20
 scoreboard players set $sniffer_fright ff_game_state 0
@@ -91,7 +91,7 @@ scoreboard players set $run_admin_modified ff_game_state 0
 scoreboard players set $victory_complete ff_game_state 0
 scoreboard players set $speedrun_victory_blink ff_speedrun_blink 0
 scoreboard players set $defeat_lock ff_game_state 0
-execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:key/refresh
+execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/key/refresh_inventory
 scoreboard players set $idle_ticks ff_game_state 0
 scoreboard players set $idle_queue_present ff_game_state 0
 scoreboard players set $forklift_watch ff_game_state 1

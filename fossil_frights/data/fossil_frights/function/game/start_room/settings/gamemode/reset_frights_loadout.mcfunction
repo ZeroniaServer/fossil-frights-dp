@@ -1,4 +1,4 @@
-clear @s
+clear @s *
 tag @s remove ff_map_claimed
 tag @s remove ff_map_auto_given
 effect clear @s minecraft:absorption
@@ -8,5 +8,4 @@ function fossil_frights:game/heists/invisibility_fx/check_player
 effect clear @s minecraft:speed
 scoreboard players reset @s ff_key_cooldown
 function fossil_frights:player/equip_security_hat
-function fossil_frights:key/give_waiting
-function fossil_frights:key/refresh
+loot replace entity @s hotbar.0 loot fossil_frights:items/key/frights_key

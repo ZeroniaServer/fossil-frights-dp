@@ -4,7 +4,7 @@
   "item_filter": {
     "predicates": {
       "minecraft:custom_data": {
-        "ff_any_key": true
+        "ff_key": {}
       }
     }
   }

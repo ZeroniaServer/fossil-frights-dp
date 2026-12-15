@@ -1,0 +1,116 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_custom_model_data",
+      "floats": {
+        "values": [
+          -1
+        ],
+        "mode": "replace_all"
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": {
+        "type": "minecraft:set_custom_model_data",
+        "floats": {
+          "values": [
+            {
+              "type": "minecraft:sub",
+              "left": 1,
+              "right": {
+                "type": "minecraft:div",
+                "left": {
+                  "type": "minecraft:from_int",
+                  "input": {
+                    "type": "minecraft:score",
+                    "target": "this",
+                    "score": "ff_key_cooldown"
+                  }
+                },
+                "right": 600
+              }
+            }
+          ],
+          "mode": "replace_all"
+        }
+      },
+      "condition": {
+        "type": "minecraft:entity_scores",
+        "entity": "this",
+        "scores": {
+          "ff_key_cooldown": {
+            "min": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_model_data",
+      "flags": {
+        "values": [
+          true
+        ],
+        "mode": "replace_all"
+      }
+    },
+    {
+      "type": "minecraft:set_name",
+      "name": {
+        "translate": "ff.item.storage_key",
+        "color": "yellow"
+      },
+      "target": "item_name"
+    },
+    {
+      "type": "minecraft:filtered",
+      "item_filter": {
+        "predicates": {
+          "minecraft:custom_data": {
+            "ff_key": {
+              "post_use": "deplete"
+            }
+          }
+        }
+      },
+      "on_pass": {
+        "type": "minecraft:set_name",
+        "name": {
+          "translate": "ff.item.one_time_key",
+          "color": "yellow"
+        },
+        "target": "item_name"
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        {
+          "type": "minecraft:set_custom_model_data",
+          "flags": {
+            "values": [
+              false
+            ],
+            "mode": "replace_all"
+          }
+        },
+        {
+          "type": "minecraft:set_name",
+          "name": {
+            "translate": "ff.item.storage_key.modified",
+            "color": "yellow",
+            "with": [
+              {
+                "translate": "ff.item.disabled",
+                "color": "gray"
+              }
+            ]
+          },
+          "target": "item_name"
+        }
+      ],
+      "condition": "fossil_frights:items/key/disabled"
+    }
+  ]
+}

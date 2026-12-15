@@ -40,7 +40,7 @@ function fossil_frights:items/catalog/from_loot {loot:"items/dna/plesiosaur",pag
 function fossil_frights:items/catalog/from_loot {loot:"items/dna/velociraptor",page:"page_2",slot:5}
 function fossil_frights:items/catalog/from_loot {loot:"items/dna/trike",page:"page_2",slot:6}
 function fossil_frights:items/catalog/from_loot {loot:"items/dna/t_rex",page:"page_2",slot:7}
-function fossil_frights:items/catalog/from_loot {loot:"items/key/storage_key",page:"page_2",slot:8}
+function fossil_frights:items/catalog/from_loot {loot:"items/key/frights_key",page:"page_2",slot:8}
 function fossil_frights:items/catalog/from_loot {loot:"items/confetti_cannon_remote",page:"page_2",slot:9}
 function fossil_frights:items/catalog/from_loot {loot:"items/plushies/golden_t_rex",page:"page_2",slot:10}
 function fossil_frights:items/catalog/from_loot {loot:"items/plushies/sniffer",page:"page_2",slot:11}

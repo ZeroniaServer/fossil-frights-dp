@@ -23,7 +23,7 @@ scoreboard players set $day_active ff_day 1
 execute if score $day_current ff_day matches 1 run scoreboard players set $speedrunner_restart_window ff_game_state 100
 scoreboard players set $day_flash ff_day 0
 scoreboard players set $idle_ticks ff_game_state 0
-execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:key/refresh
+execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/key/refresh_inventory
 clear @a[predicate=fossil_frights:player/team/guard] minecraft:written_book
 kill @e[type=minecraft:item,predicate=fossil_frights:entity/contents/vanilla/written_book]
 function fossil_frights:tasks/task_book_shelf/clear

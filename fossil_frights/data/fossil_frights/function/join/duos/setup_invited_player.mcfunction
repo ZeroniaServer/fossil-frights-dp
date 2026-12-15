@@ -20,14 +20,14 @@ gamemode adventure @s
 effect clear @s minecraft:invisibility
 attribute @s minecraft:scale base reset
 function fossil_frights:player/protection_disable
-clear @s
+clear @s *
 effect clear @s minecraft:absorption
 effect clear @s minecraft:health_boost
 effect give @s minecraft:instant_health 100 0 true
 scoreboard players reset @s ff_key_cooldown
 function fossil_frights:player/actionbar/clear
 function fossil_frights:player/equip_security_hat
-function fossil_frights:key/give_waiting
+loot replace entity @s hotbar.0 loot fossil_frights:items/key/frights_key
 title @s times 5 3 10
 title @s title {"text":"","font":"fossil_frights:title_overlays/fade_black","italic":false,"shadow_color":0}
 scoreboard players set @s ff_tp_action 21

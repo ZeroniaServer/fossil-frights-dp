@@ -60,7 +60,7 @@
                 },
                 {
                   "type": "minecraft:loot_table",
-                  "value": "fossil_frights:items/heists/one_time_key"
+                  "value": "fossil_frights:items/key/heists_thief_key"
                 }
               ]
             }

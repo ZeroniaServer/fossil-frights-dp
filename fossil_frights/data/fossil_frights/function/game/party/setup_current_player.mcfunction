@@ -17,7 +17,7 @@ tag @s remove ff_forced_spectate
 gamemode adventure @s
 attribute @s minecraft:scale base reset
 function fossil_frights:player/protection_disable
-clear @s
+clear @s *
 effect clear @s minecraft:absorption
 effect clear @s minecraft:health_boost
 effect give @s minecraft:instant_health 100 0 true
@@ -27,8 +27,7 @@ scoreboard players set @s ff_speedrun_sign 0
 title @s subtitle ""
 function fossil_frights:player/actionbar/clear
 function fossil_frights:player/equip_security_hat
-function fossil_frights:key/give_waiting
-function fossil_frights:key/refresh
+loot replace entity @s hotbar.0 loot fossil_frights:items/key/frights_key
 spawnpoint @s 20 70 20
 title @s times 5 3 10
 title @s title {"text":"","font":"fossil_frights:title_overlays/fade_black","italic":false,"shadow_color":0}

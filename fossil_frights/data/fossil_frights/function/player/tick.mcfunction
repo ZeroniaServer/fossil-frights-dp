@@ -180,7 +180,7 @@ execute unless items entity @s weapon.* *[custom_data~{itemID:"microfiber_cloth"
 execute if entity @s[tag=ff_microfiber_cloth_holder] run function fossil_frights:tasks/final/dna/hover_check
 scoreboard players set @s ff_lock_look 0
 scoreboard players set @s ff_scan 6
-execute unless score @s ff_key_cooldown matches 1.. if items entity @s weapon.* *[custom_data~{itemID:"key"}] anchored eyes positioned ^ ^ ^0.5 run function fossil_frights:key/lock/raycast_step
+execute unless score @s ff_key_cooldown matches 1.. if items entity @s weapon.* *[custom_data~{ff_key:{}}] anchored eyes positioned ^ ^ ^0.5 run function fossil_frights:key/lock/raycast_step
 attribute @s minecraft:waypoint_transmit_range base set 0
 attribute @s[predicate=fossil_frights:player/team/lobby,gamemode=!spectator] minecraft:waypoint_receive_range base set 0
 attribute @s[predicate=fossil_frights:player/is_playing] minecraft:waypoint_receive_range base set 60000000

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:inverted",
+      "term": "fossil_frights:game_state/heist_mode_active"
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": "fossil_frights:game_state/frights/day_active"
+    }
+  ]
+}
