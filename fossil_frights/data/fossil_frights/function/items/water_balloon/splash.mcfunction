@@ -9,7 +9,7 @@ playsound minecraft:entity.player.splash neutral @a ~ ~ ~ 1 1.1
 particle minecraft:splash ~ ~ ~ 1 1 1 0 30
 
 # extinguish nearby players
-execute as @e[distance=..4,type=player,gamemode=!spectator] run function fossil_frights:util/player/extinguish
+execute as @e[distance=..4,type=player,gamemode=!spectator] run function fossil_frights:player/extinguish
 
 # always soften falling players' landing if possible
 execute positioned ~ ~2 ~ at @e[distance=..3,type=player,gamemode=!spectator,predicate=!fossil_frights:entity/on_ground] run function fossil_frights:items/water_balloon/splash_fall

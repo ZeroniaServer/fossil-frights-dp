@@ -1,4 +1,4 @@
-advancement revoke @s only fossil_frights:util/player/extinguish/post
+advancement revoke @s only fossil_frights:player/extinguish/post
 
 execute if score #player_game_type ff_dummy matches 0 run gamemode survival @s
 execute if score #player_game_type ff_dummy matches 1 run gamemode creative @s

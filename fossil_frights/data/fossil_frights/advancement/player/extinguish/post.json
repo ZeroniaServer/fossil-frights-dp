@@ -20,6 +20,6 @@
     }
   },
   "rewards": {
-    "function": "fossil_frights:util/player/extinguish/post"
+    "function": "fossil_frights:player/extinguish/post"
   }
 }

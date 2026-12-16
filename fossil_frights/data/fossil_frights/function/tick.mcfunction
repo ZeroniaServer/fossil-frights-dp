@@ -9,7 +9,7 @@ execute as @a[predicate=fossil_frights:player/cancel_block_interactions] run att
 execute as @a[predicate=!fossil_frights:player/cancel_block_interactions] run attribute @s minecraft:block_interaction_range base reset
 tag @a[scores={ff_tp_delay=12,ff_tp_action=1..}] add ff_tp_dispatch
 execute as @a[tag=ff_tp_dispatch] run function #fossil_frights:tp_callbacks
-execute as @a[tag=ff_tp_dispatch] run function fossil_frights:util/player/extinguish
+execute as @a[tag=ff_tp_dispatch] run function fossil_frights:player/extinguish
 execute as @a[tag=ff_tp_dispatch] run posteffect clear @s
 execute as @a[tag=ff_tp_dispatch] run function fossil_frights:cameras/clear_posteffect
 execute as @a[tag=ff_tp_dispatch] run function fossil_frights:items/febreeze_rod/fx/stop
