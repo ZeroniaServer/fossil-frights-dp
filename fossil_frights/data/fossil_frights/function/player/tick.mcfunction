@@ -158,10 +158,10 @@ execute if entity @s[tag=ff_damage_guard] if predicate fossil_frights:game_state
 execute if entity @s[gamemode=!spectator,tag=!ff_damage_guard] unless predicate fossil_frights:game_state/game_running run function fossil_frights:player/protection_enable
 execute if entity @s[gamemode=!spectator,tag=!ff_damage_guard] if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:player/is_playing run function fossil_frights:player/protection_enable
 function fossil_frights:player/effects/tick
-execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:items/heists/ice_cannon/player_tick
-execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:items/heists/trap/player_tick
-execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/heist_mode_active if score $heist_round_active ff_game_state matches 1 run function fossil_frights:game/heists/guard_tick
-execute if entity @s[predicate=fossil_frights:player/team/thief,gamemode=!spectator] if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:game/heists/thief_tick
+execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:items/heists/ice_cannon/player_tick
+execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:items/heists/trap/player_tick
+execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/game_mode/heists if score $heist_round_active ff_game_state matches 1 run function fossil_frights:game/heists/guard_tick
+execute if entity @s[predicate=fossil_frights:player/team/thief,gamemode=!spectator] if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:game/heists/thief_tick
 function fossil_frights:lobby_games/parkour/player_tick
 function fossil_frights:lobby_games/temple_run/player_tick
 function fossil_frights:lobby_games/ant_fight/player_tick

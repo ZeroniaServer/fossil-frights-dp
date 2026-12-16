@@ -43,7 +43,7 @@
                   "minecraft:binding_curse": 1
                 }
               },
-              "condition": "fossil_frights:game_state/heist_mode_active"
+              "condition": "fossil_frights:game_state/game_mode/heists"
             },
             "fossil_frights:item_definition/base_item_data"
           ]

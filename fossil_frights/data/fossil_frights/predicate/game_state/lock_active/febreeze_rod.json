@@ -1,23 +1,26 @@
 {
   "type": "minecraft:any_of",
   "terms": [
+    "fossil_frights:game_state/game_mode/frights",
     {
-      "type": "minecraft:inverted",
-      "term": "fossil_frights:game_state/heist_mode_active"
-    },
-    {
-      "type": "minecraft:int_value_check",
-      "value": {
-        "type": "minecraft:score",
-        "target": {
-          "type": "minecraft:fixed",
-          "name": "$loot_febreeze_rod"
-        },
-        "score": "ff_heist_loot_state"
-      },
-      "test": {
-        "min": 1
-      }
+      "type": "minecraft:all_of",
+      "terms": [
+        "fossil_frights:game_state/game_mode/heists",
+        {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:score",
+            "target": {
+              "type": "minecraft:fixed",
+              "name": "$loot_febreeze_rod"
+            },
+            "score": "ff_heist_loot_state"
+          },
+          "test": {
+            "min": 1
+          }
+        }
+      ]
     }
   ]
 }

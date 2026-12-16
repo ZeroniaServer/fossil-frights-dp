@@ -23,11 +23,11 @@ data modify storage fossil_frights:febreeze_rod velocity.z set compute default f
 execute anchored eyes positioned ^ ^-0.4 ^0.5 run function fossil_frights:items/febreeze_rod/particles/create_particle with storage fossil_frights:febreeze_rod velocity
 
 # Frights Mode tracking
-execute if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:game_state/heist_mode_active unless entity @s[tag=ff_febreeze_rod.sprayed_smelly_toilet] anchored eyes positioned ^ ^ ^ run function fossil_frights:items/febreeze_rod/check/smelly_toilet
-execute if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:game_state/heist_mode_active unless entity @s[tag=ff_febreeze_rod.sprayed_ancient_portal] anchored eyes positioned ^ ^ ^ run function fossil_frights:items/febreeze_rod/check/ancient_portal
+execute if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:game_state/game_mode/heists unless entity @s[tag=ff_febreeze_rod.sprayed_smelly_toilet] anchored eyes positioned ^ ^ ^ run function fossil_frights:items/febreeze_rod/check/smelly_toilet
+execute if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:game_state/game_mode/heists unless entity @s[tag=ff_febreeze_rod.sprayed_ancient_portal] anchored eyes positioned ^ ^ ^ run function fossil_frights:items/febreeze_rod/check/ancient_portal
 
 # Heists Mode attacking
-execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/heist_mode_active if predicate fossil_frights:player/team/thief anchored eyes positioned ^ ^ ^ run function fossil_frights:items/febreeze_rod/attack/as_thief
-execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/heist_mode_active if predicate fossil_frights:player/team/guard anchored eyes positioned ^ ^ ^ run function fossil_frights:items/febreeze_rod/attack/as_guard
-execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/heist_mode_active if entity @a[tag=ff_febreeze_rod.target] run function fossil_frights:items/febreeze_rod/attack/attack_targets
-execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:items/febreeze_rod/attack/damage_item
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/game_mode/heists if predicate fossil_frights:player/team/thief anchored eyes positioned ^ ^ ^ run function fossil_frights:items/febreeze_rod/attack/as_thief
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/game_mode/heists if predicate fossil_frights:player/team/guard anchored eyes positioned ^ ^ ^ run function fossil_frights:items/febreeze_rod/attack/as_guard
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/game_mode/heists if entity @a[tag=ff_febreeze_rod.target] run function fossil_frights:items/febreeze_rod/attack/attack_targets
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:items/febreeze_rod/attack/damage_item

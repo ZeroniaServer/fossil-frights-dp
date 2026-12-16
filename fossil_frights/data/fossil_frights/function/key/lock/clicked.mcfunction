@@ -1,5 +1,5 @@
 advancement revoke @s only fossil_frights:items/key/click
-execute if predicate fossil_frights:game_state/heist_mode_active run scoreboard players reset @s ff_key_cooldown
+execute if predicate fossil_frights:game_state/game_mode/heists run scoreboard players reset @s ff_key_cooldown
 execute if score @s ff_key_cooldown matches 1.. run return 0
 execute unless items entity @s weapon.* *[custom_data~{ff_key:{}}] run return 0
 

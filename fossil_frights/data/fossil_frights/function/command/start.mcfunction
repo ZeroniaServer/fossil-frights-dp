@@ -10,7 +10,7 @@ execute if predicate fossil_frights:player/is_playing_parkour run function fossi
 execute if predicate fossil_frights:player/is_playing_temple_run run function fossil_frights:lobby_games/temple_run/end
 execute if predicate fossil_frights:player/is_playing_ant_fight run function fossil_frights:lobby_games/ant_fight/end
 execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/party_mode_active run return run function fossil_frights:join/party/enter
-execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/heist_mode_active if score $heist_round_active ff_game_state matches 0 run return run function fossil_frights:join/heists/random
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/game_mode/heists if score $heist_round_active ff_game_state matches 0 run return run function fossil_frights:join/heists/random
 execute if predicate fossil_frights:game_state/game_running run return run function fossil_frights:join/queue/enter
 execute if score $active_set ff_game_state matches 0 unless entity @a[limit=1,tag=ff_in_queue] run scoreboard players set $game_start_spawn_mode ff_game_state 0
 execute if score $active_set ff_game_state matches 0 unless entity @a[limit=1,tag=ff_in_queue] run return run function fossil_frights:join/guard/enter

@@ -1,10 +1,7 @@
 {
   "type": "minecraft:all_of",
   "terms": [
-    {
-      "type": "minecraft:inverted",
-      "term": "fossil_frights:game_state/heist_mode_active"
-    },
+    "fossil_frights:game_state/game_mode/frights",
     {
       "type": "minecraft:inverted",
       "term": "fossil_frights:game_state/frights/day_active"

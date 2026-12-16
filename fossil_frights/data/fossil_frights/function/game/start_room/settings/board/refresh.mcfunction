@@ -6,7 +6,7 @@ execute if score $settings_locked ff_game_state matches 1 as @e[type=minecraft:t
 
 scoreboard players set $settings_mode ff_game_state 0
 execute if predicate fossil_frights:game_state/party_mode_active run scoreboard players set $settings_mode ff_game_state 1
-execute if predicate fossil_frights:game_state/heist_mode_active run scoreboard players set $settings_mode ff_game_state 2
+execute if predicate fossil_frights:game_state/game_mode/heists run scoreboard players set $settings_mode ff_game_state 2
 
 scoreboard players set $settings_guard_count ff_game_state 0
 scoreboard players set $settings_thief_count ff_game_state 0

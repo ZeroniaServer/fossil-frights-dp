@@ -8,7 +8,7 @@ execute if entity @s[tag=ff_tp_dispatch] run return 0
 
 execute as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:player/reset_attributes
 execute as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:player/reset_effects
-execute if predicate fossil_frights:game_state/heist_mode_active run return run function fossil_frights:game/heists/start/start_round
+execute if predicate fossil_frights:game_state/game_mode/heists run return run function fossil_frights:game/heists/start/start_round
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run function fossil_frights:messages/error/no_active_player
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run return 0
 
