@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:inverted",
+      "term": "fossil_frights:game_state/heist_mode_active"
+    },
+    {
+      "type": "minecraft:int_value_check",
+      "value": {
+        "type": "minecraft:score",
+        "target": {
+          "type": "minecraft:fixed",
+          "name": "$loot_dry_ice"
+        },
+        "score": "ff_heist_loot_state"
+      },
+      "test": {
+        "min": 1
+      }
+    }
+  ]
+}
