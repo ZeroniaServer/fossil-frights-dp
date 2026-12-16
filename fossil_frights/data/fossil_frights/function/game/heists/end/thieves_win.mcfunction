@@ -1,3 +1,5 @@
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 1 if score $heist_loot ff_heist >= #heist_goal ff_heist run stopsound @a record fossil_frights:heists.music
+execute if predicate fossil_frights:game_state/duel_mode_active if score $heist_duel_round ff_game_state matches 1 if score $heist_loot ff_heist >= #heist_goal ff_heist as @a[predicate=fossil_frights:player/is_playing] at @s run playsound minecraft:entity.wither.spawn master @s ~ ~ ~ 1 1
 execute if predicate fossil_frights:game_state/duel_mode_active run return run function fossil_frights:game/heists/end/duel
 stopsound @a record fossil_frights:heists.music
 function fossil_frights:messages/heists/thieves_win

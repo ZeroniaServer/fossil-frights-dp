@@ -1,5 +1,6 @@
 execute unless predicate fossil_frights:game_state/duel_mode_active run return 0
 
+stopsound @a record fossil_frights:heists.music
 scoreboard players set $heist_duel_swap ff_game_state 1
 
 scoreboard players set @a ff_heist_team_memory 0

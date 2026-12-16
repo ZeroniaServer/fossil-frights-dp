@@ -1,1 +1,2 @@
+execute if predicate fossil_frights:game_state/duel_mode_active run return run scoreboard objectives modify ff_heist_sidebar displayname {translate:"ff.duel.sidebar_captured",fallback:"$%s Captured",color:"gold",with:[{score:{name:"#heist_loot_display",objective:"ff_heist"}}]}
 scoreboard objectives modify ff_heist_sidebar displayname ["",{text:"$",color:"gold",extra:[{score:{name:"#heist_loot_display",objective:"ff_heist"}}]},{text:"/",color:"dark_gray"},{text:"$",color:"#B05000",extra:[{color:"#B05000",score:{name:"#heist_goal",objective:"ff_heist"}}]}]

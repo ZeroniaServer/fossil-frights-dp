@@ -1,7 +1,6 @@
 scoreboard players set $heist_capture_disabled ff_game_state 1
 function fossil_frights:game/heists/capture_point/clear
-stopsound @a record fossil_frights:heists.music
-execute if score $heist_duel_round ff_game_state matches 1 as @a[predicate=fossil_frights:player/is_playing] at @s run playsound fossil_frights:ff_day_complete master @s ~ ~ ~ 1.5 1
+execute if score $heist_duel_round ff_game_state matches 2 run stopsound @a record fossil_frights:heists.music
 execute if score $heist_duel_round ff_game_state matches 2 as @a[predicate=fossil_frights:player/is_playing] at @s run playsound minecraft:entity.ender_dragon.death master @s ~ ~ ~ 0.9 1
 execute if score $heist_duel_round ff_game_state matches 1 run scoreboard players operation $duel_round_one ff_game_state = $heist_loot ff_heist
 function fossil_frights:game/heists/end/post_game_stats
