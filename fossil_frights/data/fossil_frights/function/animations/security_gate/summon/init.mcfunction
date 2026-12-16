@@ -16,6 +16,6 @@ data modify storage fossil_frights:security_gate gate_data.half_width set comput
 data modify storage fossil_frights:security_gate gate_data.width_minus_one set compute default integer {type:"minecraft:sub",left:{type:"minecraft:score",target:"this",score:"ff_security_gate_cache.width"},right:1}
 function fossil_frights:animations/security_gate/open_close/fill_remove with storage fossil_frights:security_gate gate_data
 
-$execute positioned ~ ~$(height) ~ run function fossil_frights:util/entity/teleport
+$execute positioned ~ ~$(height) ~ run function fossil_frights:entity/teleport
 scoreboard players operation @s ff_security_gate_cache.y = @s ff_security_gate_cache.max_y
 execute if data storage fossil_frights:security_gate gate_data{thick:true} run tag @s add ff_security_gate.thick
