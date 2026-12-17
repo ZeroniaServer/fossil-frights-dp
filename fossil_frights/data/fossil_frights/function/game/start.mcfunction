@@ -24,7 +24,6 @@ function fossil_frights:tasks/final/final_task/close_lab_door
 function fossil_frights:tasks/final/final_task/reset
 function fossil_frights:game/bossbar/setup
 function fossil_frights:animations/defeat/stop
-function fossil_frights:join/join_pads/setup
 function fossil_frights:game/frights/worldborder/reset
 function fossil_frights:game/time/reset
 function fossil_frights:game/frights/timer/reset
@@ -100,6 +99,7 @@ function fossil_frights:game/start_room/settings/apply_preferences
 function fossil_frights:game/start_room/settings/sync_message_state
 function fossil_frights:run_breakdown/start
 function fossil_frights:tasks/tracker/refresh
+function fossil_frights:join/join_pads/update
 function fossil_frights:game/start_room/day_button/refresh
 function fossil_frights:game/start_room/locked_door/show
 function fossil_frights:game/start_room/settings/board/refresh

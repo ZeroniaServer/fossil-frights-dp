@@ -15,7 +15,7 @@ scoreboard players set $heist_mode_active ff_game_state 0
 scoreboard players set $party_mode_active ff_game_state 0
 function fossil_frights:hazard/lava/map/update
 scoreboard players set $run_multiplayer ff_game_state 0
-function fossil_frights:join/join_pads/setup
+function fossil_frights:join/join_pads/update
 scoreboard players set $heist_button_lock ff_game_state 40
 scoreboard players set $party_button_lock ff_game_state 40
 execute positioned 20.0 71.0 28.0 as @e[limit=1,dx=0,dy=0,dz=0,type=minecraft:interaction,tag=ff_button] run function fossil_frights:interactions/button/enable

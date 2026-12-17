@@ -37,7 +37,7 @@ setblock 0 109 55 minecraft:lectern[facing=north,has_book=false] strict
 data modify entity @e[limit=1,type=minecraft:item_display,tag=fh_thief_info_book] view_range set value 1
 function fossil_frights:game/start_room/locked_door/show
 function fossil_frights:game/heists/capture_point/setup
-function fossil_frights:join/join_pads/heists/setup
+function fossil_frights:join/join_pads/update
 scoreboard players set $heist_wait_queue_present ff_heist 0
 scoreboard players set $heist_ready_click_at ff_button_unpress_timestamp -20
 function fossil_frights:key/lock/setup

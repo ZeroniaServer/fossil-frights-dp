@@ -1,7 +1,7 @@
 function fossil_frights:game/rejoin/cleanup/all
 scoreboard players set $heist_stopwatch_active ff_heist 0
 stopwatch remove fossil_frights:heist_round
-function fossil_frights:join/join_pads/clear
+function fossil_frights:join/join_pads/update
 scoreboard players set $join_pad_mode ff_game_state 0
 function fossil_frights:game/start_room/locked_door/clear
 function fossil_frights:game/heists/capture_point/clear
