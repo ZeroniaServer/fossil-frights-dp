@@ -22,10 +22,10 @@
 #
 # +MODE = (Optional) The mode of the game. This is used to differentiate between the base
 #        game and any other modes that may be released, such as holiday/seasonal releases.
-#        This will be a child of the main release (e.g. 1.0.9+Frightmas).
+#        This will be a child of the main release (e.g. 1.0.9+Frightmas ...).
 #
 # -MODEPATCH = (Optional) If a mode is specified, this is incremented when a hotfix is needed
-#             (e.g. 1.0.9+Frightmas-patch1).
+#             (e.g. 1.0.9+Frightmas-patch1 ...).
 #
 # -MCVERSION = The version of Minecraft the game is meant to be run on.
 
