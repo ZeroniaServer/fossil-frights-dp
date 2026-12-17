@@ -13,35 +13,29 @@
 # MAJOR = Full game release. 0.x.x = Pre-release/Beta, 1.x.x = Full release,
 #         2.x.x = Rebuild game from the ground up.
 #
-# MINOR = New content or update. Anything where players will notice a change
+# .MINOR = New content or update. Anything where players will notice a significant change
 #         in the game, such as new features, items, modes, mechanics, etc.
 #
-# PATCH = Bug fixes, minor changes, or other small updates. Players will likely
+# .PATCH = Bug fixes, minor changes, or other small updates. Players will likely
 #         not notice these changes, and may be useful only to devs when
 #         debugging.
 #
-# other = Optional, used for minor changes that are felt not significant enough to be a patch,
-#        but are still code changes. A super quick hotfix that may not appear in all releases,
-#        used to know if something was actually updated in a release you don't have access to.
-#        Denoted by a single letter, such as 1.0.6a, 1.0.6b, etc. If we get to z, we probably
-#        did something wrong and should have made a patch instead.
+# +MODE = (Optional) The mode of the game. This is used to differentiate between the base
+#        game and any other modes that may be released, such as holiday/seasonal releases.
+#        This will be a child of the main release (e.g. 1.0.9+Frightmas).
 #
-# MODE = The mode of the game. This is used to differentiate between the base game
-#       and any other modes that may be released, such as holiday/seasonal releases.
+# -MODEPATCH = (Optional) If a mode is specified, this is incremented when a hotfix is needed
+#             (e.g. 1.0.9+Frightmas-patch1).
 #
-# MCVERSION = The version of Minecraft the game is meant to be run on.
-#
-# SUFFIX = Left empty for general public release. Only used for tailored
-#         releases, such as to Realms, CubeKrowd, or anywhere else
-#         where the game is being run distinctly in a specific environment.
+# -MCVERSION = The version of Minecraft the game is meant to be run on.
 
-data modify storage fossil_frights:version version set value "1.0.9"
-data modify storage fossil_frights:version longversion set value "1.0.9+FossilFrights-26.4"
+data modify storage fossil_frights:version version set value "1.1.0"
+data modify storage fossil_frights:version longversion set value "1.1.0-26.4"
 
 # Examples:
 # 
-# 1.0.7+FossilFrights-26.3-Realms
-# 1.0.6+FossilFrights-26.2-CubeKrowd
-# 1.0.6a+FossilFrights-26.2-CubeKrowd
-# 1.0.8+Frightmas-26.3-CubeKrowd
+# 1.0.6-26.2
+# 1.0.7-26.3
 # 1.0.8+Frightmas-26.3
+# 1.0.8+Frightmas-patch1-26.3
+# 1.0.9+Frightmas-26.4
