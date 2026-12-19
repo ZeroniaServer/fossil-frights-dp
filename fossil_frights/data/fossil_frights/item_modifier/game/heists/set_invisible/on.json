@@ -21,6 +21,7 @@
         "components": {
           "minecraft:equippable": {
             "asset_id": "fossil_frights:transparent",
+            "equip_sound": "minecraft:intentionally_empty",
             "slot": "feet"
           }
         }

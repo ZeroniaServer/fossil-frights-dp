@@ -12,7 +12,8 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:equippable": {
-                  "slot": "body"
+                  "slot": "body",
+                  "equip_sound": "minecraft:intentionally_empty"
                 },
                 "minecraft:custom_data": {
                   "ff_damage_immunity_item": true

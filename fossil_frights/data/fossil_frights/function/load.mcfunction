@@ -54,6 +54,10 @@ scoreboard objectives add ff_barytender_streak dummy
 scoreboard objectives add ff_bary_chat_until dummy
 scoreboard objectives add ff_barytender_last_clicked dummy
 scoreboard objectives add ff_hazard_rng dummy
+scoreboard objectives add ff_door_angle dummy
+scoreboard objectives add ff_door_target dummy
+scoreboard objectives add ff_door_tick dummy
+scoreboard objectives add ff_door_delay dummy
 scoreboard objectives add ff_game_state dummy
 scoreboard objectives add ff_dinonog dummy
 scoreboard objectives add ff_evilnog dummy
@@ -573,11 +577,10 @@ execute in minecraft:overworld run forceload add 0 0
 execute in minecraft:overworld run forceload add -112 -96 191 100
 execute in minecraft:overworld run forceload add -112 101 191 271
 function fossil_frights:leaderboards/load
-schedule function fossil_frights:leaderboards/display/rebuild 1t
+function fossil_frights:leaderboards/display/rebuild
 function fossil_frights:animations/deep_dark_elevator/load
 function fossil_frights:game/reset/reload
 function fossil_frights:frightmas/santasaurus/reset
-function fossil_frights:game/heists/alarm_effects/reset
 schedule function fossil_frights:display/biplane/set_text 1t
 schedule function fossil_frights:util/player/extinguish/cleanup 1t
 schedule function fossil_frights:player/damage/tick 1t
@@ -585,7 +588,6 @@ schedule function fossil_frights:player/name_tag/load 1t
 schedule function fossil_frights:player/health_regeneration/tick 1t
 schedule function fossil_frights:player/sprint_ability/tick 1t
 schedule function fossil_frights:game/heists/invisibility_fx/tick 1t
-schedule function fossil_frights:animations/front_door/load 1t
 
 gamerule minecraft:fire_spread_radius_around_player 0
 gamerule minecraft:mob_griefing false

@@ -1,1 +1,0 @@
-setblock -21 81 14 minecraft:pink_stained_glass_pane[east=true] strict
