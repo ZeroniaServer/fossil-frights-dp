@@ -6,7 +6,7 @@ execute positioned 25.5 106.5 87.5 run playsound minecraft:entity.generic.eat bl
 execute positioned 25.5 106.5 87.5 run particle minecraft:poof ~ ~0.15 ~ 0.35 0.2 0.35 0.04 18 force
 function fossil_frights:tasks/messages/show_complete_macro with storage fossil_frights:tasks complete
 scoreboard players add $task_completed_total ff_task_state 1
-clear @a[predicate=fossil_frights:player/team/guard] minecraft:written_book[minecraft:custom_data~{ff_task_book:{id:"feed_the_bats"}}] 1
+function fossil_frights:tasks/task_book/clear_id {id:"feed_the_bats"}
 scoreboard players set $feed_the_bats_done ff_task_state 1
 execute as @e[limit=1,sort=nearest,type=minecraft:item,x=22,y=104,z=84,dx=6,dy=4,dz=6,predicate=fossil_frights:entity/contents/lady_bug] run kill @s
 function fossil_frights:tasks/hard/feed_the_bats/cleanup
