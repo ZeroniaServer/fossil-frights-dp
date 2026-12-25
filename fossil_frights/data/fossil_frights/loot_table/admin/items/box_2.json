@@ -32,27 +32,27 @@
                 },
                 {
                   "type": "minecraft:loot_table",
-                  "value": "fossil_frights:items/dna/sniffer"
+                  "value": "fossil_frights:items/dna_cloth/sniffer"
                 },
                 {
                   "type": "minecraft:loot_table",
-                  "value": "fossil_frights:items/dna/pterodactyl"
+                  "value": "fossil_frights:items/dna_cloth/pterodactyl"
                 },
                 {
                   "type": "minecraft:loot_table",
-                  "value": "fossil_frights:items/dna/plesiosaur"
+                  "value": "fossil_frights:items/dna_cloth/plesiosaur"
                 },
                 {
                   "type": "minecraft:loot_table",
-                  "value": "fossil_frights:items/dna/velociraptor"
+                  "value": "fossil_frights:items/dna_cloth/velociraptor"
                 },
                 {
                   "type": "minecraft:loot_table",
-                  "value": "fossil_frights:items/dna/trike"
+                  "value": "fossil_frights:items/dna_cloth/trike"
                 },
                 {
                   "type": "minecraft:loot_table",
-                  "value": "fossil_frights:items/dna/t_rex"
+                  "value": "fossil_frights:items/dna_cloth/t_rex"
                 },
                 {
                   "type": "minecraft:loot_table",
