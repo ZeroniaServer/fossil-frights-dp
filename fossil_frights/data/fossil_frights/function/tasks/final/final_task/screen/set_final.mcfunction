@@ -7,17 +7,25 @@ execute if score $final_task_dino ff_task_state matches 4 run data modify storag
 execute if score $final_task_dino ff_task_state matches 5 run data modify storage fossil_frights:final_task screen_dino_text set value {translate:"ff.final_task.clone.t-rex"}
 execute if score $final_task_dino ff_task_state matches 6 run data modify storage fossil_frights:final_task screen_dino_text set value {translate:"ff.final_task.clone.velociraptor"}
 
-execute if score $final_task_item ff_task_state matches 1 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.instant_coffee"}
-execute if score $final_task_item ff_task_state matches 2 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.fish_food"}
-execute if score $final_task_item ff_task_state matches 3 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.dry_ice"}
-execute if score $final_task_item ff_task_state matches 4 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.fire_tablet"}
-execute if score $final_task_item ff_task_state matches 5 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.soap"}
-execute if score $final_task_item ff_task_state matches 6 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.chlorine_tablet"}
-execute if score $final_task_item ff_task_state matches 7 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.fertilizer"}
-execute if score $final_task_item ff_task_state matches 8 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.pink_jelly"}
-execute if score $final_task_item ff_task_state matches 9 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.febreeze_rod"}
-execute if score $final_task_item ff_task_state matches 10 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.leather"}
-execute if score $final_task_item ff_task_state matches 11 run data modify storage fossil_frights:final_task screen_item_text set value {translate:"ff.item.cotton_candy"}
+item fill block 0 0 0 container.0 with air
+execute if score $final_task_item ff_task_state matches 1 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/instant_coffee
+execute if score $final_task_item ff_task_state matches 2 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/fish_food
+execute if score $final_task_item ff_task_state matches 3 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/dry_ice
+execute if score $final_task_item ff_task_state matches 4 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/fire_tablet
+execute if score $final_task_item ff_task_state matches 5 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/soap
+execute if score $final_task_item ff_task_state matches 6 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/chlorine_tablet
+execute if score $final_task_item ff_task_state matches 7 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/fertilizer
+execute if score $final_task_item ff_task_state matches 8 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/pink_jelly
+execute if score $final_task_item ff_task_state matches 9 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/febreeze_rod
+execute if score $final_task_item ff_task_state matches 10 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/leather
+execute if score $final_task_item ff_task_state matches 11 run loot replace block 0 0 0 container.0 1 loot fossil_frights:items/storage/cotton_candy
+
+summon minecraft:item -19.5 107.0 65.0 {Tags:["ff_final_task_item"],Item:{id:"minecraft:stone"},Age:6000}
+item override entity @e[limit=1,type=minecraft:item,tag=ff_final_task_item] contents from block 0 0 0 container.0
+item override block 0 0 0 container.1 with minecraft:stone[custom_name="???"]
+execute as @e[limit=1,type=minecraft:item,tag=ff_final_task_item] run loot replace block 0 0 0 container.1 1 loot {pools:[{rolls:1,entries:[{type:"minecraft:item",name:"minecraft:stone",modifier:{type:"minecraft:set_name",entity:"this",name:{selector:"@s",color:"white"}}}]}]}
+data modify storage fossil_frights:final_task screen_item_text set value "???"
+data modify storage fossil_frights:final_task screen_item_text set from block 0 0 0 Items[{Slot:1b}].components.minecraft:custom_name
 
 summon minecraft:text_display -19.5 108.10 63.97 {Tags:["ff_final_screen"],Rotation:[180,0],view_range:16,background:0,shadow:true,brightness:{sky:15,block:15},line_width:170,transformation:{right_rotation:[0,0,0,1],scale:[0.90,0.90,0.90],left_rotation:[0,0,0,1],translation:[0,0,0]},text:[{translate:"ff.final_task.screen.dna",color:"yellow",with:[{storage:"fossil_frights:final_task",nbt:"screen_dino_text",interpret:true}]}]}
 execute if score $final_task_item_done ff_task_state matches 1 run summon minecraft:text_display -19.5 107.90 63.97 {Tags:["ff_final_screen"],Rotation:[180,0],view_range:16,background:0,shadow:true,brightness:{sky:15,block:15},line_width:170,transformation:{right_rotation:[0,0,0,1],scale:[0.80,0.80,0.80],left_rotation:[0,0,0,1],translation:[0,0,0]},text:[{translate:"ff.final_task.screen.item",color:"gray",strikethrough:true,with:[{storage:"fossil_frights:final_task",nbt:"screen_item_text",interpret:true}]}]}
@@ -25,3 +33,6 @@ execute unless score $final_task_item_done ff_task_state matches 1 run summon mi
 
 data remove storage fossil_frights:final_task screen_dino_text
 data remove storage fossil_frights:final_task screen_item_text
+
+summon minecraft:item_display -19.5 107.45 63.99 {Tags:["ff_final_screen"],Rotation:[0,0],item_display:"gui",brightness:{block:15,sky:15},transformation:{right_rotation:[0,0,0,1],scale:[0.6,0.6,0.01],left_rotation:[0,0,0,1],translation:[0,0,0]}}
+item override entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen] contents from block 0 0 0 container.0
