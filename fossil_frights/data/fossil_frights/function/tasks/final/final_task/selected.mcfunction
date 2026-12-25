@@ -15,5 +15,5 @@ function fossil_frights:tasks/final/final_task/open_lab_door
 function fossil_frights:tasks/final/final_task/summon_purple_mobs
 execute if score $final_task_sel ff_task_state matches 0 run function fossil_frights:tasks/final/final_task/selected_book
 scoreboard players set $final_task_sel ff_task_state 1
-function fossil_frights:tasks/final/final_task/screen/setup
+function fossil_frights:tasks/final/final_task/screen/start
 function fossil_frights:tasks/tracker/refresh
