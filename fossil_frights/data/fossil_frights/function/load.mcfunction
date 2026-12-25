@@ -421,7 +421,7 @@ scoreboard players set $puffer_timer ff_game_state 0
 scoreboard players set $defeat_anim ff_game_state 0
 scoreboard players set $defeat_lock ff_game_state 0
 scoreboard players set $creeper_fright ff_game_state 0
-scoreboard players set $skeleton_fright ff_game_state 0
+scoreboard players reset #skeleton_fright_triggered ff_global
 scoreboard players set $bogged_fright ff_game_state 0
 scoreboard players set $stats_top_time ff_lb_calc 0
 scoreboard players set $stats_duo_best ff_lb_calc 0

@@ -71,7 +71,7 @@ scoreboard players set $bats_fright ff_game_state 0
 scoreboard players set $puffer_fright ff_game_state 0
 scoreboard players set $puffer_timer ff_game_state 0
 scoreboard players set $creeper_fright ff_game_state 0
-scoreboard players set $skeleton_fright ff_game_state 0
+scoreboard players reset #skeleton_fright_triggered ff_global
 scoreboard players set $bogged_fright ff_game_state 0
 scoreboard players reset @a ff_fright_timer
 scoreboard players set $day_current ff_day 0

@@ -8,7 +8,7 @@ tag @s remove ff_fright_target_falling_bone
 execute positioned 19.5 95.0 53.5 if entity @s[distance=..4] run tag @s add ff_fright_target_sniffer
 execute positioned 22.5 106.0 84.5 if entity @s[distance=..4] run tag @s add ff_fright_target_bats
 execute positioned 37.5 68.0 69.5 if entity @s[distance=..2.5] run tag @s add ff_fright_target_creeper
-execute positioned 24.5 94.0 14.5 if entity @s[distance=..3] run tag @s add ff_fright_target_skeleton
+execute positioned 23.5 93.0 13.1 if entity @s[distance=..3] run tag @s add ff_fright_target_skeleton
 execute positioned 67.5 77.0 74.5 if entity @s[distance=..2] run tag @s add ff_fright_target_bogged
 execute positioned 7.5 80.5 58.5 if entity @s[distance=..2] run tag @s add ff_fright_target_falling_bone
 execute if entity @s[tag=ff_fright_target_sniffer] run tag @s add ff_fright_target
