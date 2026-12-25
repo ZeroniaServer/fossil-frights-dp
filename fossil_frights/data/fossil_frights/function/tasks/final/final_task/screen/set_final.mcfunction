@@ -35,12 +35,12 @@ data remove storage fossil_frights:final_task screen_dino_text
 data remove storage fossil_frights:final_task screen_item_text
 
 summon minecraft:item_display -19.0 107.6 63.99 {Tags:["ff_final_screen","ff_final_screen.egg"],Rotation:[0,0],item_display:"gui",brightness:{block:15,sky:15},transformation:{right_rotation:[0,0,0,1],scale:[0.6,0.6,0.01],left_rotation:[0,0,0,1],translation:[0,0,0]}}
-execute if score $final_task_dino ff_task_state matches 1 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/pterodactyl_egg
-execute if score $final_task_dino ff_task_state matches 2 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/plesiosaur_egg
-execute if score $final_task_dino ff_task_state matches 3 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/trike_egg
-execute if score $final_task_dino ff_task_state matches 4 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/sniffer_egg
-execute if score $final_task_dino ff_task_state matches 5 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/t_rex_egg
-execute if score $final_task_dino ff_task_state matches 6 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/velociraptor_egg
+execute if score $final_task_dino ff_task_state matches 1 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/dino_egg/pterodactyl
+execute if score $final_task_dino ff_task_state matches 2 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/dino_egg/plesiosaur
+execute if score $final_task_dino ff_task_state matches 3 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/dino_egg/trike
+execute if score $final_task_dino ff_task_state matches 4 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/dino_egg/sniffer
+execute if score $final_task_dino ff_task_state matches 5 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/dino_egg/t_rex
+execute if score $final_task_dino ff_task_state matches 6 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.egg] contents loot fossil_frights:display/dino_egg/velociraptor
 
 summon minecraft:item_display -19.35 107.8 63.98 {Tags:["ff_final_screen","ff_final_screen.cloth"],Rotation:[0,0],item_display:"gui",brightness:{block:15,sky:15},transformation:{right_rotation:[0,0,0,1],scale:[0.3,0.3,0.01],left_rotation:[0,0,0,1],translation:[0,0,0]}}
 execute if score $final_task_dino ff_task_state matches 1 run loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_final_screen.cloth] contents loot fossil_frights:items/dna_cloth/pterodactyl

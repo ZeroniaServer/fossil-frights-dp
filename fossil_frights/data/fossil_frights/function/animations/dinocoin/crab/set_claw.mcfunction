@@ -1,1 +1,1 @@
-loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_crab_claw] contents loot fossil_frights:display/crab_claw
+loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_crab_claw] contents loot fossil_frights:display/crab/claw
