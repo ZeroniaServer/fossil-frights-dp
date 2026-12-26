@@ -529,14 +529,12 @@ function fossil_frights:game/time/reset
 function fossil_frights:game/frights/timer/reset
 function fossil_frights:tasks/load
 function fossil_frights:animations/anvil/load
-execute in minecraft:overworld run forceload add 0 0
-execute in minecraft:overworld run forceload add -112 -96 191 100
-execute in minecraft:overworld run forceload add -112 101 191 271
 function fossil_frights:leaderboards/load
-schedule function fossil_frights:leaderboards/display/rebuild 1t
 function fossil_frights:animations/deep_dark_elevator/load
 function fossil_frights:game/reset/reload
 function fossil_frights:game/heists/alarm_effects/reset
+function fossil_frights:animations/front_door/load
+
 schedule function fossil_frights:display/biplane/set_text 1t
 schedule function fossil_frights:player/extinguish/cleanup 1t
 schedule function fossil_frights:player/damage/tick 1t
@@ -544,7 +542,6 @@ schedule function fossil_frights:player/name_tag/load 1t
 schedule function fossil_frights:player/health_regeneration/tick 1t
 schedule function fossil_frights:player/sprint_ability/tick 1t
 schedule function fossil_frights:game/heists/invisibility_fx/tick 1t
-schedule function fossil_frights:animations/front_door/load 1t
 
 gamerule minecraft:fire_spread_radius_around_player 0
 gamerule minecraft:mob_griefing false

@@ -1,5 +1,7 @@
 {
   "values": [
-    "fossil_frights:init_tick"
+    "fossil_frights:tick/pre_tick",
+    "fossil_frights:tick/prepare/load",
+    "fossil_frights:tick/prepare/tick"
   ]
 }
