@@ -1,3 +1,5 @@
+execute if predicate {type:"minecraft:random_chance",chance:0.05} run function fossil_frights:tasks/final/final_task/screen/interference/spawn
+
 execute unless entity @a[limit=1,gamemode=!spectator,predicate=fossil_frights:player/team/guard,predicate=fossil_frights:location/room/floor_3/the_lab] run return run schedule function fossil_frights:tasks/final/final_task/screen/waiting 1t
 
 function fossil_frights:tasks/final/final_task/screen/set_final
