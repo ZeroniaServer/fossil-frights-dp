@@ -10,9 +10,9 @@ tag @a[limit=1,tag=ff_fright_target_skeleton,gamemode=!spectator] add ff_skeleto
 execute unless entity @a[limit=1,tag=ff_skeleton_fright_jump_target,gamemode=!spectator] positioned 26.1 93.5 11.5 run tag @p[gamemode=!spectator] add ff_skeleton_fright_jump_target
 
 data modify storage fossil_frights:skeleton_fright entity_data set value {Tags:["ff_skeleton_fright"],PersistenceRequired:true,Rotation:[90,0],equipment:{},Health:1,attributes:[{id:"minecraft:max_health",base:1},{id:"minecraft:movement_speed",base:0.3125},{id:"minecraft:attack_damage",base:0}]}
-execute positioned 26.1 93.5 11.5 facing entity @a[limit=1,tag=ff_skeleton_fright_jump_target] feet positioned 0.0 0.0 0.0 positioned ^ ^0.1 ^0.6 summon minecraft:marker run function fossil_frights:frights/skeleton/get_motion
+execute as @a[limit=1,tag=ff_skeleton_fright_jump_target] positioned as @s rotated as @s positioned ^ ^1 ^2 facing 26.1 93.5 11.5 facing ^ ^ ^-1 positioned 0.0 0.0 0.0 positioned ^ ^0.1 ^0.6 summon minecraft:marker run function fossil_frights:frights/skeleton/get_motion
 
-execute positioned 26.1 93.5 11.5 run function fossil_frights:frights/skeleton/spawn with storage fossil_frights:skeleton_fright {}
+execute positioned 26.1 93.5 11.5 run function fossil_frights:frights/skeleton/summon_macro with storage fossil_frights:skeleton_fright {}
 data remove storage fossil_frights:skeleton_fright entity_data
 
 tag @a[tag=ff_skeleton_fright_jump_target] remove ff_skeleton_fright_jump_target
