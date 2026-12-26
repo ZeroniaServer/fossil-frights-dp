@@ -418,7 +418,7 @@ scoreboard players set $sniffer_fright ff_game_state 0
 scoreboard players set $bats_fright ff_game_state 0
 scoreboard players set $puffer_fright ff_game_state 0
 scoreboard players set $puffer_timer ff_game_state 0
-scoreboard players set $defeat_anim ff_game_state 0
+function fossil_frights:animations/defeat/stop
 scoreboard players set $defeat_lock ff_game_state 0
 scoreboard players set $creeper_fright ff_game_state 0
 scoreboard players reset #skeleton_fright_triggered ff_global
