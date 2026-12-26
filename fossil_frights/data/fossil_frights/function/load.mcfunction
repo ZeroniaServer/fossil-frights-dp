@@ -7,6 +7,7 @@ function fossil_frights:ui/command_syntax/refresh
 
 scoreboard objectives add ff_session_state minecraft.custom:minecraft.leave_game
 function fossil_frights:player/session/force_end_all_sessions
+execute as @a unless score @s ff_session_state matches -1 at @s run function fossil_frights:player/session/start
 
 function fossil_frights:version
 
