@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:sub",
+  "left": {
+    "type": "minecraft:mul",
+    "inputs": [
+      0.1,
+      {
+        "type": "minecraft:pow",
+        "base": {
+          "type": "minecraft:cos",
+          "input": {
+            "type": "minecraft:sub",
+            "left": {
+              "type": "minecraft:mul",
+              "inputs": [
+                {
+                  "type": "minecraft:from_int",
+                  "input": {
+                    "type": "minecraft:score",
+                    "target": "this",
+                    "score": "ff_bookshelf_creature_movement"
+                  }
+                },
+                {
+                  "type": "minecraft:storage",
+                  "storage": "fossil_frights:bookshelf_creature",
+                  "path": "head_bobble_speed"
+                }
+              ]
+            },
+            "right": 0.2
+          }
+        },
+        "exponent": 2
+      }
+    ]
+  },
+  "right": 0.4
+}

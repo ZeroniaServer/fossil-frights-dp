@@ -109,7 +109,6 @@ execute as @e[type=minecraft:text_display,tag=ff_tutorial_camera] run function f
 execute as @a at @s run function fossil_frights:player/tick
 execute unless predicate fossil_frights:game_state/game_running as @a[gamemode=adventure,tag=!ff_fade_tp_active,predicate=!fossil_frights:player/team/guard,predicate=!fossil_frights:player/team/thief,predicate=fossil_frights:location/room/start_room] at @s run tp @s 0 80 0 0 0
 function fossil_frights:game/bossbar/available/refresh
-function fossil_frights:tasks/task_book_shelf/update
 function fossil_frights:join/queue/tick
 function fossil_frights:items/water_balloon/tick
 function fossil_frights:items/return_to_lobby/tick
