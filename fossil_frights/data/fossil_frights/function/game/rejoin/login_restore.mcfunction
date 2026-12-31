@@ -11,7 +11,7 @@ execute if entity @e[limit=1,type=minecraft:marker,tag=ff_rejoin_login_match,tag
 execute if entity @e[limit=1,type=minecraft:marker,tag=ff_rejoin_login_match,tag=ff_rejoin_heists_guard] run function fossil_frights:items/heists/trap/common/reconcile_owner_state
 execute if entity @e[limit=1,type=minecraft:marker,tag=ff_rejoin_login_match,tag=!ff_rejoin_heists_thief] unless entity @s[tag=ff_rejoin_camera_return] run tp @s @e[limit=1,type=minecraft:marker,tag=ff_rejoin_login_match]
 execute if entity @e[limit=1,type=minecraft:marker,tag=ff_rejoin_login_match,tag=ff_rejoin_heists_thief] run tag @s add ff_rejoin_thief_restore
-execute if entity @e[limit=1,type=minecraft:marker,tag=ff_rejoin_login_match,tag=ff_rejoin_heists_thief] run function fossil_frights:game/heists/death_thief
+execute if entity @e[limit=1,type=minecraft:marker,tag=ff_rejoin_login_match,tag=ff_rejoin_heists_thief] run function fossil_frights:game/heists/respawn_as_thief
 tag @s remove ff_rejoin_thief_restore
 effect give @s minecraft:resistance 1 10 true
 function fossil_frights:messages/rejoin/reincarnated

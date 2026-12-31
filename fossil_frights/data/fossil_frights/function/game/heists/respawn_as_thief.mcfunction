@@ -1,4 +1,3 @@
-scoreboard players add @s ff_heist_deaths_round 1
 function fossil_frights:game/heists/loot/secure_loot/clear_player
 function fossil_frights:items/heists/ice_cannon/remove_owned_display
 attribute @s minecraft:jump_strength base reset

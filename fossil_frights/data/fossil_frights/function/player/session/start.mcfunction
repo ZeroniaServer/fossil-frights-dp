@@ -10,6 +10,9 @@ execute store result score @s ff_active_uuid_1 run data get storage fossil_frigh
 execute store result score @s ff_active_uuid_2 run data get storage fossil_frights:session player_data.uuid[2]
 execute store result score @s ff_active_uuid_3 run data get storage fossil_frights:session player_data.uuid[3]
 
+scoreboard players set @a ff_dead 1
+scoreboard players reset @e[type=minecraft:player] ff_dead
+
 execute positioned 0.5 0.5 16.5 summon minecraft:area_effect_cloud run function fossil_frights:player/session/tracker/init with storage fossil_frights:session player_data
 
 function fossil_frights:player/session/start/update_leaderboards with storage fossil_frights:session player_data

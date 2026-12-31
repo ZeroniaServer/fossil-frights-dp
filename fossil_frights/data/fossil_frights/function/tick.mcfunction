@@ -4,6 +4,8 @@ execute in minecraft:overworld if loaded 0 0 0 unless entity 0-0-0-0-0 run summo
 
 function fossil_frights:player/session/tick
 
+function fossil_frights:player/respawn/check_for_respawns
+
 scoreboard players remove @a[scores={ff_tp_delay=1..}] ff_tp_delay 1
 execute as @a[predicate=fossil_frights:player/cancel_block_interactions] run attribute @s minecraft:block_interaction_range base set 0
 execute as @a[predicate=!fossil_frights:player/cancel_block_interactions] run attribute @s minecraft:block_interaction_range base reset
@@ -114,8 +116,9 @@ function fossil_frights:player/bouncy_lily_pad/tick
 item replace entity @a[tag=!ff_hoverboard_restore_pending] enderchest.0 with air
 function fossil_frights:player/equipping_sounds/tick
 
-loot replace entity @a[predicate=fossil_frights:player/team/lobby] armor.body loot fossil_frights:damage_immunity_item
-execute as @a[predicate=!fossil_frights:player/is_lobby_freeplay] if items entity @s armor.body *[custom_data~{ff_damage_immunity_item:true}] run item fill entity @s armor.body with air
+# Always have an item in the player's body slot (used for detecting respawns instantly)
+execute as @a[predicate=fossil_frights:player/team/lobby] unless items entity @s armor.body *[custom_data~{ff_damage_immunity_item:true}] run loot replace entity @s armor.body loot fossil_frights:damage_immunity_item
+execute as @a[predicate=!fossil_frights:player/team/lobby] if items entity @s armor.body *[custom_data~{ff_damage_immunity_item:true}] run item fill entity @s armor.body with minecraft:stone[equippable={slot:"body"}]
 
 bossbar set fossil_frights:resource_pack_disclaimer players
 execute in minecraft:overworld run bossbar set fossil_frights:resource_pack_disclaimer players @a[x=0]

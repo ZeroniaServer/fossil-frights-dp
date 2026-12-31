@@ -8,7 +8,7 @@
           "type": "minecraft:entity_scores",
           "entity": "this",
           "scores": {
-            "ff_immediately_detect_death": {
+            "ff_dead": {
               "min": 1
             }
           }
@@ -17,6 +17,6 @@
     }
   },
   "rewards": {
-    "function": "fossil_frights:player/death/immediately_on_death"
+    "function": "fossil_frights:player/death/on_death"
   }
 }

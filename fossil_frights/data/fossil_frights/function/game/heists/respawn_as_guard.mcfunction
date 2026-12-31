@@ -1,4 +1,3 @@
-scoreboard players add @s ff_heist_deaths_round 1
 function fossil_frights:game/heists/loot/secure_loot/clear_player
 attribute @s minecraft:movement_speed base reset
 attribute @s minecraft:air_drag_modifier base reset

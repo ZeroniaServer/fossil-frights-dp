@@ -58,9 +58,6 @@ scoreboard objectives add ff_rejoin_sec_ones dummy
 scoreboard objectives add ff_run_order dummy
 scoreboard objectives add ff_leave_game minecraft.custom:minecraft.leave_game
 scoreboard objectives add ff_leave_game_seen dummy
-scoreboard objectives add ff_deaths deathCount
-scoreboard objectives add ff_deaths_seen dummy
-scoreboard objectives add ff_heist_deaths_baseline dummy
 scoreboard objectives add ff_join_cooldown dummy
 scoreboard objectives add ff_msg_cooldown dummy
 scoreboard objectives add ff_settings_mode_cooldown dummy
@@ -211,7 +208,6 @@ scoreboard objectives add ff_tp_time dummy
 scoreboard objectives add ff_tp_anim dummy
 scoreboard objectives add ff_tp_delay dummy
 scoreboard objectives add ff_tp_action dummy
-scoreboard objectives add ff_immediately_detect_death minecraft.custom:minecraft.deaths
 scoreboard players reset @a ff_tp_time
 scoreboard players reset @a ff_tp_delay
 scoreboard players reset @a ff_tp_action
@@ -287,6 +283,8 @@ scoreboard objectives add ff_health_regeneration.natural_delay dummy
 scoreboard objectives add ff_health_regeneration.health_tracker health
 scoreboard objectives add ff_health_regeneration.blocked_time dummy
 scoreboard objectives add ff_was_wearing_leather_boots dummy
+scoreboard objectives add ff_dead minecraft.custom:minecraft.deaths
+scoreboard objectives add ff_deaths_while_playing dummy
 scoreboard players set #-1 ff_constant -1
 scoreboard players set #1 ff_constant 1
 scoreboard players set #2 ff_constant 2
@@ -588,9 +586,6 @@ data modify storage fossil_frights:session saved_scoreboard_objectives set value
     "coin_used_run",\
     "leave_game",\
     "leave_game_seen",\
-    "deaths",\
-    "deaths_seen",\
-    "heist_deaths_baseline",\
     "join_cooldown",\
     "msg_cooldown",\
     "settings_mode_cooldown",\
@@ -725,6 +720,9 @@ data modify storage fossil_frights:session saved_scoreboard_objectives set value
     "temple_run_running",\
     "temple_run_time",\
     "temple_run_best",\
+    \
+    "dead",\
+    "deaths_while_playing",\
 ]
 
 # Migrate player data

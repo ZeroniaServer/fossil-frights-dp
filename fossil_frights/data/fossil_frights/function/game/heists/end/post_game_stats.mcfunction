@@ -1,7 +1,6 @@
 scoreboard players set $heist_post_game_any ff_heist 0
 
-execute as @a[tag=ff_heist_stat_participant] run scoreboard players operation @s ff_heist_deaths_round = @s ff_deaths
-execute as @a[tag=ff_heist_stat_participant] run scoreboard players operation @s ff_heist_deaths_round -= @s ff_heist_deaths_baseline
+execute as @a[tag=ff_heist_stat_participant] run scoreboard players operation @s ff_heist_deaths_round = @s ff_deaths_while_playing
 
 scoreboard players set $heist_loot_captured_round_max ff_heist_loot_captured_round 0
 scoreboard players operation $heist_loot_captured_round_max ff_heist_loot_captured_round > @a[tag=ff_heist_stat_thief,scores={ff_heist_loot_captured_round=1..}] ff_heist_loot_captured_round

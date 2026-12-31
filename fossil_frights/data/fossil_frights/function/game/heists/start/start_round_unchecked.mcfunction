@@ -40,7 +40,7 @@ scoreboard players reset $loot ff_heist_sidebar
 scoreboard players reset @a ff_heist_loot_captured_round
 scoreboard players reset @a ff_heist_keyed_loot_captured_round
 scoreboard players reset @a ff_heist_keys_stolen_round
-scoreboard players reset @a ff_heist_deaths_round
+scoreboard players reset @a ff_deaths_while_playing
 tag @a remove ff_heist_stat_participant
 tag @a remove ff_heist_stat_thief
 tag @a remove ff_heist_stat_guard
@@ -48,8 +48,7 @@ tag @a[predicate=fossil_frights:player/team/guard] add ff_heist_stat_participant
 tag @a[predicate=fossil_frights:player/team/guard] add ff_heist_stat_guard
 tag @a[predicate=fossil_frights:player/team/thief] add ff_heist_stat_participant
 tag @a[predicate=fossil_frights:player/team/thief] add ff_heist_stat_thief
-execute as @a[predicate=fossil_frights:player/team/guard] run scoreboard players operation @s ff_heist_deaths_baseline = @s ff_deaths
-execute as @a[predicate=fossil_frights:player/team/thief] run scoreboard players operation @s ff_heist_deaths_baseline = @s ff_deaths
+scoreboard players set @a[predicate=fossil_frights:player/is_playing] ff_deaths_while_playing 0
 scoreboard players reset @a ff_heist_thieves_killed_round
 tag @a remove ff_heist_stat_winner
 tag @a remove ff_heist_capture_credit_recipient
