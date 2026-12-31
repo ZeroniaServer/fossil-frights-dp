@@ -1,0 +1,14 @@
+{
+  "parent": "fossil_frights:detection_root",
+  "criteria": {
+    "sniffer_egg": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": "fossil_frights:entity/interaction/dino_egg"
+      }
+    }
+  },
+  "rewards": {
+    "function": "fossil_frights:items/microfiber_cloth/clicked"
+  }
+}
