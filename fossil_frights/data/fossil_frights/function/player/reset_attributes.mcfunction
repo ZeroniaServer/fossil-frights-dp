@@ -4,7 +4,6 @@ attribute @s minecraft:air_drag_modifier base reset
 attribute @s minecraft:jump_strength base reset
 attribute @s minecraft:entity_interaction_range base reset
 attribute @s minecraft:scale base reset
-attribute @s minecraft:waypoint_transmit_range base reset
 attribute @s minecraft:waypoint_receive_range base reset
 attribute @s minecraft:knockback_resistance base reset
 attribute @s minecraft:safe_fall_distance base reset
