@@ -1,12 +1,6 @@
-attribute @s minecraft:movement_speed base reset
-attribute @s minecraft:friction_modifier base reset
-attribute @s minecraft:air_drag_modifier base reset
-attribute @s minecraft:jump_strength base reset
-attribute @s minecraft:entity_interaction_range base reset
-attribute @s minecraft:scale base reset
-attribute @s minecraft:waypoint_receive_range base reset
-attribute @s minecraft:knockback_resistance base reset
-attribute @s minecraft:safe_fall_distance base reset
+attribute @s minecraft:knockback_resistance modifier remove fossil_frights:temple_run_knockback_override
+attribute @s minecraft:knockback_resistance modifier remove fossil_frights:player_protection
+attribute @s minecraft:fall_damage_multiplier modifier remove fossil_frights:player_protection
 function fossil_frights:player/reset_attribute_modifiers
 function fossil_frights:items/heists/ice_cannon/remove_owned_display
 function fossil_frights:items/heists/ice_cannon/overlay_hide

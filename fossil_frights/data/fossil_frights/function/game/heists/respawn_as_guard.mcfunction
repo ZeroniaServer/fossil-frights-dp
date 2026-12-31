@@ -1,6 +1,4 @@
 function fossil_frights:game/heists/loot/secure_loot/clear_player
-attribute @s minecraft:movement_speed base reset
-attribute @s minecraft:air_drag_modifier base reset
 function fossil_frights:game/heists/jump_boost/restore
 function fossil_frights:items/heists/ice_cannon/overlay_hide
 function fossil_frights:game/heists/paint_fx/clear

@@ -7,7 +7,6 @@ execute if entity @s[tag=ff_fade_tp_active] run return 0
 function fossil_frights:cameras/clear_posteffect
 function fossil_frights:join/lobby
 clear @s
-attribute @s minecraft:scale base reset
 stopsound @s music fossil_frights:ff_night_shift
 stopsound @s master fossil_frights:ff_night_shift
 stopsound @s record fossil_frights:ff_night_shift

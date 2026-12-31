@@ -23,5 +23,3 @@ execute if predicate fossil_frights:game_state/hazard_active/lava run effect giv
 function fossil_frights:game/heists/heavy_loot/hold_check
 execute if entity @s[tag=ff_ice_frozen] run function fossil_frights:game/heists/jump_boost/reduce
 execute unless entity @s[tag=ff_ice_frozen] run function fossil_frights:game/heists/jump_boost/restore
-execute if score $holding_heavy ff_game_state matches 0 unless entity @s[tag=ff_ice_frozen] run attribute @s minecraft:jump_strength base reset
-execute unless entity @s[tag=ff_ice_frozen] unless score $holding_heavy ff_game_state matches 1 run attribute @s minecraft:air_drag_modifier base reset

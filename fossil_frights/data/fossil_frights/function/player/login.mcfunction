@@ -83,6 +83,7 @@ tag @s remove ff_forced_spectate
 tag @s remove ff_camera_remote_active
 tag @s remove ff_in_queue
 tag @s remove ff_ant_fight
+attribute @s minecraft:scale modifier remove fossil_frights:ant_fight
 tag @s remove ff_dropped_infinileaf
 tag @s remove ff_ant_lobby_blind
 tag @s remove ff_tutorial
@@ -139,7 +140,6 @@ scoreboard players set @s ff_invite_accept 0
 scoreboard players enable @s ff_invite_accept
 execute unless entity @s[tag=tutorial_complete] run tellraw @s {"translate":"ff.messages.info","color":"#F2B8FF","with":[{"translate":"ff.messages.info.watch_tutorial","with":[{"translate":"%s%s","click_event":{"action":"run_command","command":"trigger tutorial set 1"},"with":[{"translate":"ff.button.tutorial_start","font":"fossil_frights:chat_buttons","color":"white"},{"translate":"ff.button.tutorial_start.override","color":"yellow","bold":true}]}]}]}
 clear @s
-attribute @s minecraft:scale base reset
 attribute @s minecraft:waypoint_transmit_range base set 0
 attribute @s minecraft:waypoint_receive_range base set 0
 function fossil_frights:player/actionbar/clear

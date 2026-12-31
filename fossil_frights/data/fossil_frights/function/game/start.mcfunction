@@ -46,7 +46,6 @@ scoreboard players set @a[predicate=fossil_frights:player/team/guard,tag=!ff_fad
 scoreboard players set @a[scores={ff_tp_action=23},tag=!ff_fade_tp_active] ff_tp_delay 18
 tag @a[scores={ff_tp_action=23},tag=!ff_fade_tp_active] add ff_fade_tp_active
 gamemode adventure @a[predicate=fossil_frights:player/team/guard]
-execute as @a[predicate=fossil_frights:player/team/guard] run attribute @s minecraft:scale base reset
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:player/protection_disable
 clear @a[predicate=fossil_frights:player/team/guard] *
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_plushie_restore_pending

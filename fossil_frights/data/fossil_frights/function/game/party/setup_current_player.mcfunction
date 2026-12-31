@@ -15,7 +15,6 @@ function fossil_frights:cameras/clear_posteffect
 tag @s remove ff_join_spectator_zone
 tag @s remove ff_forced_spectate
 gamemode adventure @s
-attribute @s minecraft:scale base reset
 function fossil_frights:player/protection_disable
 clear @s *
 effect clear @s minecraft:absorption
