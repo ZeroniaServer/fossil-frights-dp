@@ -1,6 +1,7 @@
-# Select 1 random easy task.
 execute if score $day_current ff_day matches 1 if entity @a[predicate=fossil_frights:player/team/guard,predicate=fossil_frights:player/is_playing,scores={ff_run_count=..5}] run return run function fossil_frights:tasks/select/easy_speedrun
 execute if score $day_current ff_day matches 1 if score $settings_speedrun_show ff_game_state matches 1 run return run function fossil_frights:tasks/select/easy_speedrun
+
+# Select 1 random easy task.
 scoreboard players set #task_remaining ff_task_state 0
 execute unless score $check_security_sel ff_task_state matches 1 run scoreboard players add #task_remaining ff_task_state 1
 execute unless score $fire_pottery_sel ff_task_state matches 1 run scoreboard players add #task_remaining ff_task_state 1
@@ -29,33 +30,7 @@ execute unless score $dig_sand_sel ff_task_state matches 1 run scoreboard player
 execute unless score $fix_mars_sel ff_task_state matches 1 run scoreboard players add #task_remaining ff_task_state 1
 execute unless score $make_some_noise_sel ff_task_state matches 1 run scoreboard players add #task_remaining ff_task_state 1
 execute if score #task_remaining ff_task_state matches ..0 run return 0
-
-execute if score #task_remaining ff_task_state matches 1 store result score #task_pick ff_task_state run scoreboard players get #task_remaining ff_task_state
-execute if score #task_remaining ff_task_state matches 2 store result score #task_pick ff_task_state run random value 1..2
-execute if score #task_remaining ff_task_state matches 3 store result score #task_pick ff_task_state run random value 1..3
-execute if score #task_remaining ff_task_state matches 4 store result score #task_pick ff_task_state run random value 1..4
-execute if score #task_remaining ff_task_state matches 5 store result score #task_pick ff_task_state run random value 1..5
-execute if score #task_remaining ff_task_state matches 6 store result score #task_pick ff_task_state run random value 1..6
-execute if score #task_remaining ff_task_state matches 7 store result score #task_pick ff_task_state run random value 1..7
-execute if score #task_remaining ff_task_state matches 8 store result score #task_pick ff_task_state run random value 1..8
-execute if score #task_remaining ff_task_state matches 9 store result score #task_pick ff_task_state run random value 1..9
-execute if score #task_remaining ff_task_state matches 10 store result score #task_pick ff_task_state run random value 1..10
-execute if score #task_remaining ff_task_state matches 11 store result score #task_pick ff_task_state run random value 1..11
-execute if score #task_remaining ff_task_state matches 12 store result score #task_pick ff_task_state run random value 1..12
-execute if score #task_remaining ff_task_state matches 13 store result score #task_pick ff_task_state run random value 1..13
-execute if score #task_remaining ff_task_state matches 14 store result score #task_pick ff_task_state run random value 1..14
-execute if score #task_remaining ff_task_state matches 15 store result score #task_pick ff_task_state run random value 1..15
-execute if score #task_remaining ff_task_state matches 16 store result score #task_pick ff_task_state run random value 1..16
-execute if score #task_remaining ff_task_state matches 17 store result score #task_pick ff_task_state run random value 1..17
-execute if score #task_remaining ff_task_state matches 18 store result score #task_pick ff_task_state run random value 1..18
-execute if score #task_remaining ff_task_state matches 19 store result score #task_pick ff_task_state run random value 1..19
-execute if score #task_remaining ff_task_state matches 20 store result score #task_pick ff_task_state run random value 1..20
-execute if score #task_remaining ff_task_state matches 21 store result score #task_pick ff_task_state run random value 1..21
-execute if score #task_remaining ff_task_state matches 22 store result score #task_pick ff_task_state run random value 1..22
-execute if score #task_remaining ff_task_state matches 23 store result score #task_pick ff_task_state run random value 1..23
-execute if score #task_remaining ff_task_state matches 24 store result score #task_pick ff_task_state run random value 1..24
-execute if score #task_remaining ff_task_state matches 25 store result score #task_pick ff_task_state run random value 1..25
-execute if score #task_remaining ff_task_state matches 26 store result score #task_pick ff_task_state run random value 1..26
+execute store result score #task_pick ff_task_state run compute default integer {type:"minecraft:uniform",min:1,max:{type:"minecraft:score",target:{type:"minecraft:fixed",name:"#task_remaining"},score:"ff_task_state"}}
 
 scoreboard players set #task_cursor ff_task_state 0
 scoreboard players set #task_done ff_task_state 0
