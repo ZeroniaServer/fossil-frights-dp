@@ -24,7 +24,6 @@ execute as @e[type=minecraft:interaction,tag=ff_heist_loot_security_active,score
 execute as @e[type=minecraft:interaction,tag=ff_heist_common_loot_click,tag=!ff_heist_loot_security_active] run scoreboard players set @s ff_heist_loot_security_progress 0
 execute as @e[type=minecraft:interaction,tag=ff_heist_heavy_loot_click,tag=!ff_heist_loot_security_active] run scoreboard players set @s ff_heist_loot_security_progress 0
 function fossil_frights:game/heists/loot/clear_guard_loot
-function fossil_frights:game/heists/loot/update_pickup_delay
 function fossil_frights:game/heists/loot/update_held
 function fossil_frights:advancements/heists/check_greedy
 function fossil_frights:game/heists/loot/check_basement_only
