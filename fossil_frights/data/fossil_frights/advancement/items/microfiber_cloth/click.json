@@ -1,7 +1,7 @@
 {
   "parent": "fossil_frights:detection_root",
   "criteria": {
-    "sniffer_egg": {
+    "click_any_dino_egg": {
       "trigger": "minecraft:player_interacted_with_entity",
       "conditions": {
         "entity": "fossil_frights:entity/interaction/dino_egg"
