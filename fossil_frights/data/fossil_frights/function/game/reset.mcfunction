@@ -17,7 +17,7 @@ function fossil_frights:player/bouncy_lily_pad/reset
 function fossil_frights:items/hoverboard/cleanup
 execute as @e[type=minecraft:item_display,tag=ff_pizza_box] run function fossil_frights:interactions/pizza_box/reset
 function fossil_frights:tasks/reset
-kill @e[tag=purple_mobs]
+execute as @e[tag=ff_lab_purple_mobs] run function fossil_frights:entity/kill_discretely
 scoreboard players set $ancient_portal_timer ff_task_state 0
 execute as @e[type=#fossil_frights:display_entities,tag=ff_ancient_portal] run data modify entity @s view_range set value 0
 function fossil_frights:tasks/medium/feed_parrot/cleanup
@@ -57,7 +57,6 @@ execute unless score $victory_complete ff_game_state matches 1 run function foss
 function fossil_frights:game/reset/spectators
 scoreboard players reset @a ff_fright_timer
 gamemode adventure @a[predicate=fossil_frights:player/is_playing]
-execute as @a[predicate=fossil_frights:player/is_playing] run attribute @s minecraft:scale base reset
 execute as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:player/effects/lobby_reset
 scoreboard players reset @a[predicate=fossil_frights:player/is_playing] ff_key_cooldown
 scoreboard players set @a[predicate=fossil_frights:player/is_playing] ff_speedrun_delta 0
@@ -107,6 +106,7 @@ scoreboard players set $active ff_active_uuid_0 0
 scoreboard players set $active ff_active_uuid_1 0
 scoreboard players set $active ff_active_uuid_2 0
 scoreboard players set $active ff_active_uuid_3 0
+function fossil_frights:join/join_pads/update
 function fossil_frights:game/start_room/day_tracker/refresh
 function fossil_frights:game/start_room/day_button/refresh
 function fossil_frights:game/start_room/settings/board/refresh

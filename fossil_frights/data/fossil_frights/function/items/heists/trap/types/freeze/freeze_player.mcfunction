@@ -1,4 +1,4 @@
-function fossil_frights:util/player/extinguish
+function fossil_frights:player/extinguish
 execute if predicate fossil_frights:game_state/hazard_active/lava run damage @s 1 minecraft:freeze
 execute if predicate fossil_frights:game_state/hazard_active/lava run return 0
 execute if entity @s[tag=ff_ice_frozen] run return 0

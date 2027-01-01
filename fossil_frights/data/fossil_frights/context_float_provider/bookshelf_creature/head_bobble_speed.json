@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:number_dispatcher",
+  "cases": [
+    {
+      "condition": {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:movement": {
+            "speed": {
+              "min": 4
+            }
+          }
+        }
+      },
+      "value": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:movement": {
+            "speed": {
+              "min": 2
+            }
+          }
+        }
+      },
+      "value": 0.5
+    },
+    {
+      "condition": {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:movement": {
+            "speed": {
+              "min": 1.7
+            }
+          }
+        }
+      },
+      "value": 0.25
+    }
+  ],
+  "default": 0
+}

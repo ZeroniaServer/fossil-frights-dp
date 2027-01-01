@@ -1,7 +1,6 @@
 function fossil_frights:tasks/tracker/hide
 kill @e[type=minecraft:armor_stand,tag=ff_task_compass_target]
-kill @e[type=minecraft:text_display,tag=ff_day_1_book_marker]
-kill @e[type=minecraft:item_display,tag=ff_day_1_book_marker]
+function fossil_frights:tasks/task_book_shelf/onboarding_marker/hide
 scoreboard players set $task_selected_total ff_task_state 0
 scoreboard players set $task_completed_total ff_task_state 0
 scoreboard players set $tasks_seen_day ff_speedrun_live 0

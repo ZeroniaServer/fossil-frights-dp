@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:inverted",
+  "term": {
+    "type": "minecraft:entity_scores",
+    "entity": "this",
+    "scores": {
+      "ff_dead": {
+        "min": 1
+      }
+    }
+  }
+}

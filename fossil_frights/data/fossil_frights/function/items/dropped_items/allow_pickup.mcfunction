@@ -54,7 +54,7 @@ tag @p[distance=0..,tag=ff_item_entity_pickup.target_candidate] add ff_item_enti
 tag @a remove ff_item_entity_pickup.target_candidate
 
 execute store success score #owner_changed ff_dummy run data modify entity @s Owner set from entity @a[limit=1,tag=ff_item_entity_pickup.target] UUID
-execute if score #owner_changed ff_dummy matches 1 if predicate fossil_frights:game_state/heist_mode_active if items entity @s contents *[custom_data~{ff_heist_rules:{refresh_on_pickup:{}}}] run function fossil_frights:items/dropped_items/refresh_on_pickup/replace with entity @s Item.components.minecraft:custom_data.ff_heist_rules.refresh_on_pickup
+execute if score #owner_changed ff_dummy matches 1 if predicate fossil_frights:game_state/game_mode/heists if items entity @s contents *[custom_data~{ff_heist_rules:{refresh_on_pickup:{}}}] run function fossil_frights:items/dropped_items/refresh_on_pickup/replace with entity @s Item.components.minecraft:custom_data.ff_heist_rules.refresh_on_pickup
 
 execute store success score #owner_is_invisible ff_dummy if entity @a[limit=1,tag=ff_item_entity_pickup.target,tag=ff_invisibility_fx]
 execute if score #owner_is_invisible ff_dummy matches 0 run item modify entity @s contents fossil_frights:game/heists/set_invisible/off

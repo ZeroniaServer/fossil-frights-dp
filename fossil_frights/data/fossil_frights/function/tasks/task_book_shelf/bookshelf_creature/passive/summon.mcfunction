@@ -1,0 +1,18 @@
+execute if score #bookshelf_creature_active ff_global matches 1.. run return 0
+
+scoreboard players set #bookshelf_creature_active ff_global 2
+execute store result score #bookshelf_creature_start_timestamp ff_global run compute default integer fossil_frights:gametime
+
+summon minecraft:strider ~ ~ ~ {Tags:["ff_bookshelf_creature","ff_bookshelf_creature.body","ff_bookshelf_creature.body.new","ff_bookshelf_creature.passive"],Team:"ff_bookshelf_creature_passive",Rotation:[180,0],PersistenceRequired:true,Silent:true,home_pos:[20,70,24],home_radius:10,Health:1024,AbsorptionAmount:1024,attributes:[{id:"minecraft:max_health",base:1024},{id:"minecraft:movement_speed",base:0.3125},{id:"minecraft:fall_damage_multiplier",base:0}],active_effects:[{id:"minecraft:absorption",amplifier:255,duration:-1,show_particles:false},{id:"minecraft:resistance",amplifier:3,duration:-1,show_particles:false},{id:"minecraft:regeneration",amplifier:255,duration:-1,show_particles:false}],Passengers:[{id:"minecraft:item_display",Tags:["ff_bookshelf_creature","ff_bookshelf_creature.head","ff_bookshelf_creature.head.new","ff_task_book_shelf_display","ff_bookshelf_creature.passive"],Rotation:[180,0],teleport_duration:3,glow_color_override:5635925,Passengers:[{id:"minecraft:area_effect_cloud",Tags:["ff_bookshelf_creature","ff_bookshelf_creature.pointer","ff_bookshelf_creature.pointer.new","ff_bookshelf_creature.passive"],Rotation:[0,90],WaitTime:2147483647,Radius:0,custom_particle:{type:"minecraft:block",block_state:"minecraft:air"}},{id:"minecraft:interaction",Tags:["ff_bookshelf_creature","ff_bookshelf_creature.hitbox","ff_bookshelf_creature.passive"],width:1,height:-1.9,response:true}]}]}
+loot replace entity @e[limit=1,type=minecraft:item_display,tag=ff_bookshelf_creature.head.new] contents loot fossil_frights:display/start_room/bookshelf_creature_head
+tag @e[limit=1,type=minecraft:item_display,tag=ff_bookshelf_creature.head.new] remove ff_bookshelf_creature.head.new
+
+data modify entity @e[limit=1,type=minecraft:area_effect_cloud,tag=ff_bookshelf_creature.pointer.new] Owner set from entity @e[limit=1,type=minecraft:strider,tag=ff_bookshelf_creature.body.new] UUID
+tag @e[limit=1,type=minecraft:strider,tag=ff_bookshelf_creature.body.new] remove ff_bookshelf_creature.body.new
+tag @e[limit=1,type=minecraft:area_effect_cloud,tag=ff_bookshelf_creature.pointer.new] remove ff_bookshelf_creature.pointer.new
+
+function fossil_frights:tasks/task_book_shelf/update
+
+schedule function fossil_frights:tasks/task_book_shelf/bookshelf_creature/tick 1t append
+
+function fossil_frights:display/task_book_shelf/hide

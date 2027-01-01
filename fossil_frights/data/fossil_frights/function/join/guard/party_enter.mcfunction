@@ -5,5 +5,5 @@ execute if score $victory_complete ff_game_state matches 1 run return 0
 execute unless entity @s[predicate=fossil_frights:player/team/guard] run function fossil_frights:join/guard
 function fossil_frights:game/party/add_current_if_missing
 execute if score $party_current_member ff_game_state matches 0 run function fossil_frights:messages/duos/party_joined
-execute as @s run function fossil_frights:game/party/setup_current_player
+execute if entity @s run function fossil_frights:game/party/setup_current_player
 scoreboard players set @s ff_join_cooldown 40

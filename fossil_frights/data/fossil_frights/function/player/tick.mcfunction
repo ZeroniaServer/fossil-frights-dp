@@ -1,3 +1,4 @@
+# Login
 scoreboard players add @s ff_leave_game 0
 scoreboard players add @s ff_join_cooldown 0
 execute unless score @s ff_leave_game_seen matches -2147483648..2147483647 run tag @s add ff_login_initial
@@ -7,6 +8,8 @@ tag @s remove ff_login_initial
 execute unless score @s ff_leave_game = @s ff_leave_game_seen run function fossil_frights:player/login
 execute unless score @s ff_leave_game = @s ff_leave_game_seen run scoreboard players operation @s ff_leave_game_seen = @s ff_leave_game
 tag @s remove ff_rejoin_restored
+
+# Ensure UUID is stored
 execute unless score @s ff_active_uuid_0 matches -2147483648..2147483647 run tag @s add ff_uuid_cache_repair
 execute if entity @s[tag=ff_uuid_cache_repair] run data modify storage fossil_frights:nbt uuid set from entity @s UUID
 execute if entity @s[tag=ff_uuid_cache_repair] store result score @s ff_active_uuid_0 run data get storage fossil_frights:nbt uuid[0]
@@ -15,6 +18,8 @@ execute if entity @s[tag=ff_uuid_cache_repair] store result score @s ff_active_u
 execute if entity @s[tag=ff_uuid_cache_repair] store result score @s ff_active_uuid_3 run data get storage fossil_frights:nbt uuid[3]
 execute if entity @s[tag=ff_uuid_cache_repair] run data remove storage fossil_frights:nbt uuid
 tag @s remove ff_uuid_cache_repair
+
+# Triggers
 scoreboard players enable @s ff_queue_start
 scoreboard players enable @s start
 scoreboard players enable @s leave
@@ -54,6 +59,8 @@ execute if score @s ff_tutorial_prompt matches 1 run function fossil_frights:gam
 execute if score @s ff_tutorial_prompt matches 2 run function fossil_frights:game/frights/day/tutorial_prompt/no
 execute if score @s ff_tutorial_prompt matches 1.. run scoreboard players enable @s ff_tutorial_prompt
 execute if score @s ff_tutorial_prompt matches 1.. run scoreboard players set @s ff_tutorial_prompt 0
+
+# not triggers (?)
 scoreboard players add @s ff_msg_cooldown 0
 execute if score @s ff_heist_ui_cooldown matches 1.. run scoreboard players remove @s ff_heist_ui_cooldown 1
 execute if score @s ff_settings_mode_cooldown matches 1.. run scoreboard players remove @s ff_settings_mode_cooldown 1
@@ -75,6 +82,8 @@ execute unless predicate fossil_frights:player/is_playing if entity @s[tag=ff_pl
 tag @s[tag=ff_plushie_restore_pending] remove ff_plushie_restore_pending
 tag @s[tag=ff_plushie_restore_queued] add ff_plushie_restore_pending
 tag @s[tag=ff_plushie_restore_queued] remove ff_plushie_restore_queued
+
+# Triggers
 execute if score @s leave matches 1.. run function fossil_frights:command/leave
 execute if score @s leave matches 1.. run scoreboard players enable @s leave
 execute if score @s leave matches 1.. run scoreboard players set @s leave 0
@@ -149,48 +158,63 @@ execute if score @s version matches 1.. run scoreboard players enable @s version
 execute if score @s version matches 1.. run scoreboard players set @s version 0
 execute if entity @s[tag=ff_tutorial] run function fossil_frights:tutorial/tick
 execute if entity @s[tag=ff_tutorial_return_to_game,tag=ff_tutorial_return_started,tag=!ff_tutorial,tag=!ff_fade_tp_active] run function fossil_frights:tutorial/return_to_game
-execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if score $victory_complete ff_game_state matches 1 if predicate fossil_frights:player/is_playing run return run function fossil_frights:command/leave
-execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if predicate fossil_frights:game_state/game_running if predicate fossil_frights:player/is_playing run function fossil_frights:player/death_active
-execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] unless predicate fossil_frights:game_state/game_running run function fossil_frights:player/respawn_lobby
-execute unless score @s ff_deaths = @s ff_deaths_seen unless entity @s[nbt={Health:0.0f}] if entity @s[gamemode=!spectator] if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:player/is_playing run function fossil_frights:player/respawn_lobby
-execute unless entity @s[nbt={Health:0.0f}] unless score @s ff_deaths = @s ff_deaths_seen run scoreboard players operation @s ff_deaths_seen = @s ff_deaths
+
+#
 execute if entity @s[tag=ff_damage_guard] if predicate fossil_frights:game_state/game_running if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] run function fossil_frights:player/protection_disable
 execute if entity @s[gamemode=!spectator,tag=!ff_damage_guard] unless predicate fossil_frights:game_state/game_running run function fossil_frights:player/protection_enable
 execute if entity @s[gamemode=!spectator,tag=!ff_damage_guard] if predicate fossil_frights:game_state/game_running unless predicate fossil_frights:player/is_playing run function fossil_frights:player/protection_enable
+
+#
 function fossil_frights:player/effects/tick
-execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:items/heists/ice_cannon/player_tick
-execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:items/heists/trap/player_tick
-execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/heist_mode_active if score $heist_round_active ff_game_state matches 1 run function fossil_frights:game/heists/guard_tick
-execute if entity @s[predicate=fossil_frights:player/team/thief,gamemode=!spectator] if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:game/heists/thief_tick
+
+# Heists
+execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:items/heists/ice_cannon/player_tick
+execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:items/heists/trap/player_tick
+execute if entity @s[predicate=fossil_frights:player/team/guard,gamemode=!spectator] if predicate fossil_frights:game_state/game_mode/heists if score $heist_round_active ff_game_state matches 1 run function fossil_frights:game/heists/guard_tick
+execute if entity @s[predicate=fossil_frights:player/team/thief,gamemode=!spectator] if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:game/heists/thief_tick
+
+# Lobby games
 function fossil_frights:lobby_games/parkour/player_tick
 function fossil_frights:lobby_games/temple_run/player_tick
 function fossil_frights:lobby_games/ant_fight/player_tick
 function fossil_frights:lobby_games/sulfur_strikers/player_tick
-function fossil_frights:advancements/checks/reach_the_sun
-execute if entity @s[tag=ff_camera_remote_active,gamemode=!spectator] run function fossil_frights:items/heists/camera_remote/exit
-execute if entity @s[tag=ff_forced_spectate,gamemode=!spectator] run function fossil_frights:cameras/forced_spectate_exit
-execute if entity @s[tag=ff_camera_glitch_posteffect,tag=!ff_forced_spectate] unless entity @s[predicate=fossil_frights:player/team/spectator,gamemode=spectator] run function fossil_frights:cameras/lights_disabled/hide
-execute if entity @s[tag=ff_forced_spectate,gamemode=spectator] run function fossil_frights:cameras/camera_tick
-execute if entity @s[tag=ff_camera_remote_active,gamemode=spectator] at @s if predicate fossil_frights:player/input/sneak run function fossil_frights:items/heists/camera_remote/exit
-execute if entity @s[tag=ff_forced_spectate,gamemode=spectator] at @s if predicate fossil_frights:player/input/sneak run function fossil_frights:cameras/forced_spectate_exit
+
+# Camera
+execute if entity @s[gamemode=!spectator,tag=ff_camera_remote_active] run function fossil_frights:items/heists/camera_remote/exit
+execute if entity @s[gamemode=!spectator,tag=ff_forced_spectate] run function fossil_frights:cameras/forced_spectate_exit
+execute if entity @s[tag=ff_camera_glitch_posteffect,tag=!ff_forced_spectate] unless entity @s[gamemode=spectator,predicate=fossil_frights:player/team/spectator] run function fossil_frights:cameras/lights_disabled/hide
+execute if entity @s[gamemode=spectator,tag=ff_forced_spectate] run function fossil_frights:cameras/camera_tick
+execute if entity @s[gamemode=spectator,tag=ff_camera_remote_active] at @s if predicate fossil_frights:player/input/sneak run function fossil_frights:items/heists/camera_remote/exit
+execute if entity @s[gamemode=spectator,tag=ff_forced_spectate] at @s if predicate fossil_frights:player/input/sneak run function fossil_frights:cameras/forced_spectate_exit
+
+# Trigger frights
 execute if entity @s[predicate=fossil_frights:player/team/guard] if predicate fossil_frights:game_state/game_running run function fossil_frights:frights/check_radius
+
+# Trigger basketball dance
 execute if predicate fossil_frights:game_state/game_running run function fossil_frights:tasks/hard/basketball_dance/player_tick
-tag @s add ff_microfiber_cloth_holder
-execute unless items entity @s weapon.* *[custom_data~{itemID:"microfiber_cloth"}] run tag @s remove ff_microfiber_cloth_holder
-execute if entity @s[tag=ff_microfiber_cloth_holder] run function fossil_frights:tasks/final/dna/hover_check
+
+# Hover dino eggs (with microfiber cloth)
+execute if items entity @s weapon.* *[custom_data~{itemID:"microfiber_cloth"}] run schedule function fossil_frights:items/microfiber_cloth/tick 1t append
+
+# Hover locks (with key)
 scoreboard players set @s ff_lock_look 0
 scoreboard players set @s ff_scan 6
-execute unless score @s ff_key_cooldown matches 1.. if items entity @s weapon.* *[custom_data~{itemID:"key"}] anchored eyes positioned ^ ^ ^0.5 run function fossil_frights:key/lock/raycast_step
-attribute @s minecraft:waypoint_transmit_range base set 0
-attribute @s[predicate=fossil_frights:player/team/lobby,gamemode=!spectator] minecraft:waypoint_receive_range base set 0
-attribute @s[predicate=fossil_frights:player/is_playing] minecraft:waypoint_receive_range base set 60000000
-attribute @s[gamemode=spectator] minecraft:waypoint_receive_range base set 60000000
-execute if entity @s[predicate=fossil_frights:player/team/spectator] run effect give @s minecraft:invisibility infinite 0 true
-attribute @s[tag=ff_forced_spectate,gamemode=spectator] minecraft:waypoint_receive_range base set 0
-attribute @s[tag=ff_camera_remote_active,gamemode=spectator] minecraft:waypoint_receive_range base set 0
+execute unless score @s ff_key_cooldown matches 1.. if items entity @s weapon.* *[custom_data~{ff_key:{}}] anchored eyes positioned ^ ^ ^0.5 run function fossil_frights:key/lock/raycast_step
+
+# Only show waypoints to players in the museum and to spectators
+attribute @s[gamemode=!spectator,predicate=fossil_frights:player/is_lobby_freeplay] minecraft:waypoint_receive_range base set 0
+attribute @s[gamemode=!spectator,predicate=fossil_frights:player/is_playing] minecraft:waypoint_receive_range base set 60000000
+
+attribute @s[gamemode=spectator,tag=!ff_forced_spectate,tag=!ff_camera_remote_active] minecraft:waypoint_receive_range base set 60000000
+attribute @s[gamemode=spectator,tag=ff_forced_spectate] minecraft:waypoint_receive_range base set 0
+attribute @s[gamemode=spectator,tag=ff_camera_remote_active] minecraft:waypoint_receive_range base set 0
+
+# Increased water movement efficiency with the water breathing effect
 execute if predicate fossil_frights:entity/effects/water_breathing run attribute @s minecraft:water_movement_efficiency modifier add fossil_frights:fossil_fizz 0.9 add_value
 execute unless predicate fossil_frights:entity/effects/water_breathing run attribute @s minecraft:water_movement_efficiency modifier remove fossil_frights:fossil_fizz
-execute if entity @s[predicate=fossil_frights:player/team/spectator,gamemode=spectator] run item override entity @s fossil_frights:player/spectator_inventory_mirroring_slots from entity @p[distance=..1,predicate=fossil_frights:player/is_playing] fossil_frights:player/spectator_inventory_mirroring_slots
-execute if entity @s[predicate=fossil_frights:player/team/spectator,gamemode=spectator] unless entity @a[distance=..1,predicate=fossil_frights:player/is_playing] run item fill entity @s fossil_frights:player/spectator_inventory_mirroring_slots with air
-execute if entity @s[predicate=fossil_frights:player/team/spectator,gamemode=spectator] run attribute @s minecraft:scale modifier add fossil_frights:hide_spectator_head -1 add_multiplied_total
-execute unless entity @s[predicate=fossil_frights:player/team/spectator,gamemode=spectator] run attribute @s minecraft:scale modifier remove fossil_frights:hide_spectator_head
+
+execute if entity @s[gamemode=spectator] if predicate fossil_frights:player/team/spectator run effect give @s minecraft:invisibility infinite 0 true
+execute if entity @s[gamemode=spectator] if predicate fossil_frights:player/team/spectator run item override entity @s fossil_frights:player/spectator_inventory_mirroring_slots from entity @p[distance=..1,predicate=fossil_frights:player/is_playing] fossil_frights:player/spectator_inventory_mirroring_slots
+execute if entity @s[gamemode=spectator] if predicate fossil_frights:player/team/spectator unless entity @a[distance=..1,predicate=fossil_frights:player/is_playing] run item fill entity @s fossil_frights:player/spectator_inventory_mirroring_slots with air
+execute if entity @s[gamemode=spectator] if predicate fossil_frights:player/team/spectator run attribute @s minecraft:scale modifier add fossil_frights:hide_spectator_head -1 add_multiplied_total
+execute unless entity @s[gamemode=spectator,predicate=fossil_frights:player/team/spectator] run attribute @s minecraft:scale modifier remove fossil_frights:hide_spectator_head

@@ -1,6 +1,6 @@
 {
   "type": "minecraft:sequence",
-  "condition": "fossil_frights:game_state/heist_mode_active",
+  "condition": "fossil_frights:game_state/game_mode/heists",
   "functions": [
     {
       "type": "minecraft:set_components",

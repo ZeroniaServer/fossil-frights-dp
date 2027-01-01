@@ -1,5 +1,5 @@
-execute if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:admin/menu/heists/progress
-execute if predicate fossil_frights:game_state/heist_mode_active run return 0
+execute if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:admin/menu/heists/progress
+execute if predicate fossil_frights:game_state/game_mode/heists run return 0
 execute unless predicate fossil_frights:game_state/game_running unless entity @a[limit=1,predicate=fossil_frights:player/is_playing] run function fossil_frights:messages/error/no_active_player
 execute unless predicate fossil_frights:game_state/game_running unless entity @a[limit=1,predicate=fossil_frights:player/is_playing] run return 0
 execute unless predicate fossil_frights:game_state/game_running run function fossil_frights:game/start

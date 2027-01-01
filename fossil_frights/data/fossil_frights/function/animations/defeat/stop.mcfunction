@@ -1,6 +1,8 @@
-kill @e[tag=game_over_animation]
+execute as @e[type=minecraft:mannequin,tag=ff_game_over_animation] run function fossil_frights:entity/kill_discretely
+kill @e[tag=ff_game_over_animation]
 scoreboard players set $defeat_anim ff_game_state 0
-schedule clear fossil_frights:animations/defeat/everytick
+execute positioned -32.5 81.0 72.5 run tag @e[limit=1,sort=nearest,type=minecraft:item_display,tag=ff_door] remove ff_door.one_way.front
+schedule clear fossil_frights:animations/defeat/tick
 schedule clear fossil_frights:animations/defeat/say_hey
 schedule clear fossil_frights:animations/defeat/desaturate
 schedule clear fossil_frights:animations/defeat/title_fired

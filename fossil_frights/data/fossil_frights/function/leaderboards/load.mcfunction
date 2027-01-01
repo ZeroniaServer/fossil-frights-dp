@@ -28,3 +28,4 @@ data modify storage fossil_frights:leaderboards slot_8 set value {slot:"8",label
 data modify storage fossil_frights:leaderboards slot_9 set value {slot:"9",label:"9.",index:-1,kind:0,color:"white"}
 data modify storage fossil_frights:leaderboards slot_10 set value {slot:"10",label:"10.",index:-1,kind:0,color:"white"}
 data modify storage fossil_frights:leaderboards discard set value {slot:"discard",index:-1,kind:0,color:"white"}
+function fossil_frights:leaderboards/display/rebuild

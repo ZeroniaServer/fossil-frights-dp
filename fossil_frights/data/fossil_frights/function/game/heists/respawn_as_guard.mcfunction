@@ -1,0 +1,17 @@
+function fossil_frights:game/heists/loot/secure_loot/clear_player
+function fossil_frights:game/heists/jump_boost/restore
+function fossil_frights:items/heists/ice_cannon/overlay_hide
+function fossil_frights:game/heists/paint_fx/clear
+function fossil_frights:items/heists/camera_remote/exit
+function fossil_frights:items/heists/trap/save_state
+tp @s 20 70 20 0 0
+spawnpoint @s 20 70 20
+function fossil_frights:player/protection_disable
+clear @s
+effect clear @s minecraft:absorption
+effect clear @s minecraft:health_boost
+effect clear @s minecraft:slowness
+effect clear @s minecraft:blindness
+scoreboard players reset @s ff_key_cooldown
+function fossil_frights:game/heists/loadout/guard
+function fossil_frights:items/heists/trap/load_state

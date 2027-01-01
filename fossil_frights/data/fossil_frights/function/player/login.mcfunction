@@ -72,7 +72,6 @@ function fossil_frights:leaderboards/check_login_resets
 execute unless entity @s[tag=ff_login_initial] if score $active_set ff_game_state matches 1 if predicate fossil_frights:game_state/game_running run function fossil_frights:game/party/handle_member_login
 function fossil_frights:game/bossbar/available/refresh
 function fossil_frights:game/bossbar/available/sync_players
-scoreboard players operation @s ff_deaths_seen = @s ff_deaths
 execute if score @s ff_active_uuid_0 = $lb_pending ff_active_uuid_0 if score @s ff_active_uuid_1 = $lb_pending ff_active_uuid_1 if score @s ff_active_uuid_2 = $lb_pending ff_active_uuid_2 if score @s ff_active_uuid_3 = $lb_pending ff_active_uuid_3 run function fossil_frights:leaderboards/claim_pending_disconnect
 function fossil_frights:player/set_team/none
 posteffect clear @s
@@ -84,6 +83,7 @@ tag @s remove ff_forced_spectate
 tag @s remove ff_camera_remote_active
 tag @s remove ff_in_queue
 tag @s remove ff_ant_fight
+attribute @s minecraft:scale modifier remove fossil_frights:ant_fight
 tag @s remove ff_dropped_infinileaf
 tag @s remove ff_ant_lobby_blind
 tag @s remove ff_tutorial
@@ -140,7 +140,6 @@ scoreboard players set @s ff_invite_accept 0
 scoreboard players enable @s ff_invite_accept
 execute unless entity @s[tag=tutorial_complete] run tellraw @s {"translate":"ff.messages.info","color":"#F2B8FF","with":[{"translate":"ff.messages.info.watch_tutorial","with":[{"translate":"%s%s","click_event":{"action":"run_command","command":"trigger tutorial set 1"},"with":[{"translate":"ff.button.tutorial_start","font":"fossil_frights:chat_buttons","color":"white"},{"translate":"ff.button.tutorial_start.override","color":"yellow","bold":true}]}]}]}
 clear @s
-attribute @s minecraft:scale base reset
 attribute @s minecraft:waypoint_transmit_range base set 0
 attribute @s minecraft:waypoint_receive_range base set 0
 function fossil_frights:player/actionbar/clear

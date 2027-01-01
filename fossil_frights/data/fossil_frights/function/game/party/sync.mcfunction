@@ -1,4 +1,4 @@
-execute if predicate fossil_frights:game_state/heist_mode_active run return 0
+execute if predicate fossil_frights:game_state/game_mode/heists run return 0
 execute if score $active_set ff_game_state matches 0 run return 0
 execute if score $party_sync_grace ff_game_state matches 1.. run return run function fossil_frights:game/party/sync_grace
 # Sync online party members

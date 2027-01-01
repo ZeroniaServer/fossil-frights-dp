@@ -1,7 +1,7 @@
 function fossil_frights:game/rejoin/cleanup/all
 scoreboard players set $heist_stopwatch_active ff_heist 0
 stopwatch remove fossil_frights:heist_round
-function fossil_frights:join/join_pads/clear
+function fossil_frights:join/join_pads/update
 scoreboard players set $join_pad_mode ff_game_state 0
 function fossil_frights:game/start_room/locked_door/clear
 function fossil_frights:game/heists/capture_point/clear
@@ -41,8 +41,7 @@ scoreboard players set @a ff_heist_stolen_keys 0
 scoreboard players reset @a ff_heist_loot_captured_round
 scoreboard players reset @a ff_heist_keyed_loot_captured_round
 scoreboard players reset @a ff_heist_keys_stolen_round
-scoreboard players reset @a ff_heist_deaths_round
-scoreboard players set @a ff_heist_deaths_baseline 0
+scoreboard players reset @a ff_deaths_while_playing
 scoreboard players reset @a ff_heist_thieves_killed_round
 scoreboard players reset @a ff_heist_thaw_fx
 scoreboard players reset @a ff_heist_paint_fx

@@ -39,12 +39,12 @@ execute if score #max_horizontal_distance ff_dummy matches ..16 as @e[type=minec
 execute if score #max_horizontal_distance ff_dummy matches 17.. as @e[type=minecraft:marker,tag=ff_chorus_cola_teleport_location] if predicate {type:"minecraft:entity_properties",entity:"this",predicate:{"minecraft:distance":{horizontal:{min:32}}}} run kill @s
 
 # Ignore a_c_vents in heists mode
-execute if predicate fossil_frights:game_state/heist_mode_active run kill @e[type=minecraft:marker,tag=ff_chorus_cola_teleport_location,predicate=fossil_frights:location/room/floor_2/a_c_vents]
+execute if predicate fossil_frights:game_state/game_mode/heists run kill @e[type=minecraft:marker,tag=ff_chorus_cola_teleport_location,predicate=fossil_frights:location/room/floor_2/a_c_vents]
 
 # Teleport player
-execute unless predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:items/chorus_cola/teleport/choose_marker/frights
-execute if predicate fossil_frights:game_state/heist_mode_active if entity @s[predicate=fossil_frights:player/team/thief] run function fossil_frights:items/chorus_cola/teleport/choose_marker/heists_thief
-execute if predicate fossil_frights:game_state/heist_mode_active if entity @s[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/chorus_cola/teleport/choose_marker/heists_guard
+execute if predicate fossil_frights:game_state/game_mode/frights run function fossil_frights:items/chorus_cola/teleport/choose_marker/frights
+execute if predicate fossil_frights:game_state/game_mode/heists if entity @s[predicate=fossil_frights:player/team/thief] run function fossil_frights:items/chorus_cola/teleport/choose_marker/heists_thief
+execute if predicate fossil_frights:game_state/game_mode/heists if entity @s[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/chorus_cola/teleport/choose_marker/heists_guard
 
 # Unload markers
 tp @e[type=minecraft:marker,tag=ff_chorus_cola_teleport_location] 0 0 0

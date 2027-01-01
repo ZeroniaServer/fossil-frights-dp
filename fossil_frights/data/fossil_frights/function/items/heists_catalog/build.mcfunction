@@ -39,4 +39,4 @@ function fossil_frights:items/heists_catalog/from_loot {loot:"items/heists/invis
 function fossil_frights:items/heists_catalog/from_loot {loot:"items/heists/hazard_cookie",page:"page_2",slot:10}
 function fossil_frights:items/heists_catalog/from_loot {loot:"items/dinocoin",page:"page_2",slot:11}
 item modify entity @e[type=minecraft:chest_minecart,tag=ff_admin_loot_page_2,distance=..2,limit=1] container.11 fossil_frights:admin/dinocoin_stack
-function fossil_frights:items/heists_catalog/from_loot {loot:"items/heists/one_time_key",page:"page_2",slot:12}
+function fossil_frights:items/heists_catalog/from_loot {loot:"items/key/heists_thief_key",page:"page_2",slot:12}

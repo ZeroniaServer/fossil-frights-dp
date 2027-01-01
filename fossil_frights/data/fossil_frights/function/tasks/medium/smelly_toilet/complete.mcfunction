@@ -7,7 +7,7 @@ execute if score $smelly_toilet_sel ff_task_state matches 1 if score $smelly_toi
 execute if score $smelly_toilet_sel ff_task_state matches 1 if score $smelly_toilet_done ff_task_state matches 0 positioned 26.5 80.5 9.5 run particle minecraft:dust{color:[0.75,0.95,1.0],scale:1.1} ~ ~0.25 ~ 0.35 0.2 0.35 0.01 18 force
 execute if score $smelly_toilet_sel ff_task_state matches 1 if score $smelly_toilet_done ff_task_state matches 0 run function fossil_frights:tasks/messages/show_complete_macro with storage fossil_frights:tasks complete
 execute if score $smelly_toilet_sel ff_task_state matches 1 if score $smelly_toilet_done ff_task_state matches 0 run scoreboard players add $task_completed_total ff_task_state 1
-execute if score $smelly_toilet_sel ff_task_state matches 1 if score $smelly_toilet_done ff_task_state matches 0 run clear @a[predicate=fossil_frights:player/team/guard] minecraft:written_book[minecraft:custom_data~{ff_task_book:{id:"smelly_toilet"}}] 1
+execute if score $smelly_toilet_sel ff_task_state matches 1 if score $smelly_toilet_done ff_task_state matches 0 run function fossil_frights:tasks/task_book/clear_id {id:"smelly_toilet"}
 execute if score $smelly_toilet_sel ff_task_state matches 1 run scoreboard players set $smelly_toilet_done ff_task_state 1
 function fossil_frights:tasks/tracker/refresh
 function fossil_frights:tasks/check_day_complete

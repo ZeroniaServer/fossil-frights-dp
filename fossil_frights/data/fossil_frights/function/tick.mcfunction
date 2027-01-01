@@ -4,12 +4,14 @@ execute in minecraft:overworld if loaded 0 0 0 unless entity 0-0-0-0-0 run summo
 
 function fossil_frights:player/session/tick
 
+function fossil_frights:player/respawn/check_for_respawns
+
 scoreboard players remove @a[scores={ff_tp_delay=1..}] ff_tp_delay 1
 execute as @a[predicate=fossil_frights:player/cancel_block_interactions] run attribute @s minecraft:block_interaction_range base set 0
 execute as @a[predicate=!fossil_frights:player/cancel_block_interactions] run attribute @s minecraft:block_interaction_range base reset
 tag @a[scores={ff_tp_delay=12,ff_tp_action=1..}] add ff_tp_dispatch
 execute as @a[tag=ff_tp_dispatch] run function #fossil_frights:tp_callbacks
-execute as @a[tag=ff_tp_dispatch] run function fossil_frights:util/player/extinguish
+execute as @a[tag=ff_tp_dispatch] run function fossil_frights:player/extinguish
 execute as @a[tag=ff_tp_dispatch] run posteffect clear @s
 execute as @a[tag=ff_tp_dispatch] run function fossil_frights:cameras/clear_posteffect
 execute as @a[tag=ff_tp_dispatch] run function fossil_frights:items/febreeze_rod/fx/stop
@@ -42,8 +44,6 @@ execute if score #freeze_trap_item_tick ff_global matches 1 run function fossil_
 execute as @e[type=minecraft:marker,tag=ff_trap] at @s run function fossil_frights:items/heists/trap/tick
 execute as @a[tag=ff_ice_frozen] run function fossil_frights:items/heists/ice_cannon/cleanup_orphan
 kill @e[type=minecraft:interaction,tag=ff_lock_click,scores={ff_lock_click_ttl=..0}]
-execute unless entity @a[tag=ff_microfiber_cloth_holder] as @e[type=minecraft:item_display,tag=ff_dna_hover] run function fossil_frights:tasks/final/dna/clear_hover
-execute unless entity @a[tag=ff_microfiber_cloth_holder] run tag @e[type=minecraft:item_display,tag=ff_dna_hover] remove ff_dna_hover
 execute as @e[type=minecraft:item_display,tag=ff_lock_hovered] run item modify entity @s contents {type:"minecraft:set_components",components:{"minecraft:item_model":"fossil_frights:display/general/lock"}}
 tag @e[type=minecraft:item_display,tag=ff_lock_hovered] remove ff_lock_hovered
 execute as @e[type=minecraft:item_display,tag=ff_key_anim] at @s run function fossil_frights:key/anim_tick
@@ -56,14 +56,14 @@ execute if predicate fossil_frights:game_state/game_running if score $crane_wait
 execute if predicate fossil_frights:game_state/game_running run function fossil_frights:animations/deep_dark_elevator/tick
 execute if predicate fossil_frights:game_state/game_running run function fossil_frights:animations/lady_bug_revolutionary/check
 execute if predicate fossil_frights:game_state/game_running run function fossil_frights:animations/dinocoin/sarcophagus/tick
-execute if predicate fossil_frights:game_state/heist_mode_active run scoreboard players reset @a ff_crab_timer
-execute if predicate fossil_frights:game_state/game_running if score $day_active ff_day matches 1 unless predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:animations/dinocoin/crab/message/check
-execute unless predicate fossil_frights:game_state/heist_mode_active as @a[scores={ff_crab_timer=1..}] run function fossil_frights:animations/dinocoin/crab/tick
+execute if predicate fossil_frights:game_state/game_mode/heists run scoreboard players reset @a ff_crab_timer
+execute if predicate fossil_frights:game_state/game_running if score $day_active ff_day matches 1 unless predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:animations/dinocoin/crab/message/check
+execute unless predicate fossil_frights:game_state/game_mode/heists as @a[scores={ff_crab_timer=1..}] run function fossil_frights:animations/dinocoin/crab/tick
 execute if predicate fossil_frights:game_state/game_running run function fossil_frights:frights/puffer/tick
 execute if predicate fossil_frights:game_state/game_running run function fossil_frights:frights/spider/tick
-execute if predicate fossil_frights:game_state/game_running if score $day_active ff_day matches 1 if score $day_current ff_day matches 4 if score $day_timer ff_day matches 1200..1239 unless predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:frights/herobrine/check
-execute if predicate fossil_frights:game_state/game_running if score $day_active ff_day matches 1 if score $day_current ff_day matches 4 if score $day_timer ff_day matches 2400..2439 unless predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:frights/herobrine/check
-execute if predicate fossil_frights:game_state/game_running if score $day_active ff_day matches 1 if score $day_current ff_day matches 4 if score $day_timer ff_day matches 3600..3639 unless predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:frights/herobrine/check
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/game_mode/frights if score $day_active ff_day matches 1 if score $day_current ff_day matches 4 if score $day_timer ff_day matches 1200..1239 run function fossil_frights:frights/herobrine/check
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/game_mode/frights if score $day_active ff_day matches 1 if score $day_current ff_day matches 4 if score $day_timer ff_day matches 2400..2439 run function fossil_frights:frights/herobrine/check
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:game_state/game_mode/frights if score $day_active ff_day matches 1 if score $day_current ff_day matches 4 if score $day_timer ff_day matches 3600..3639 run function fossil_frights:frights/herobrine/check
 execute if entity @e[type=minecraft:mannequin,tag=ff_herobrine,limit=1] run function fossil_frights:frights/herobrine/tick
 execute if predicate fossil_frights:game_state/game_running run function fossil_frights:animations/velociraptor_skull/tick
 execute if predicate fossil_frights:game_state/game_running run function fossil_frights:animations/anvil/tick
@@ -74,7 +74,6 @@ function fossil_frights:tasks/medium/tick
 function fossil_frights:tasks/hard/tick
 function fossil_frights:tasks/final/final_task/tick
 execute if score $ancient_portal_timer ff_task_state matches 1.. run function fossil_frights:tasks/medium/ancient_portal/portal_tick
-execute as @a[scores={ff_key_cooldown=1..}] run function fossil_frights:key/cooldown_tick
 execute if score #floods_valve_cooldown ff_hazard_rng matches 1.. run scoreboard players remove #floods_valve_cooldown ff_hazard_rng 1
 execute if predicate fossil_frights:game_state/hazard_active/floods run function fossil_frights:hazard/floods/tick
 function fossil_frights:hazard/lights/tick
@@ -110,7 +109,6 @@ execute as @e[type=minecraft:text_display,tag=ff_tutorial_camera] run function f
 execute as @a at @s run function fossil_frights:player/tick
 execute unless predicate fossil_frights:game_state/game_running as @a[gamemode=adventure,tag=!ff_fade_tp_active,predicate=!fossil_frights:player/team/guard,predicate=!fossil_frights:player/team/thief,predicate=fossil_frights:location/room/start_room] at @s run tp @s 0 80 0 0 0
 function fossil_frights:game/bossbar/available/refresh
-function fossil_frights:tasks/task_book_shelf/update
 function fossil_frights:join/queue/tick
 function fossil_frights:items/water_balloon/tick
 function fossil_frights:items/return_to_lobby/tick
@@ -118,8 +116,9 @@ function fossil_frights:player/bouncy_lily_pad/tick
 item replace entity @a[tag=!ff_hoverboard_restore_pending] enderchest.0 with air
 function fossil_frights:player/equipping_sounds/tick
 
-loot replace entity @a[predicate=fossil_frights:player/team/lobby] armor.body loot fossil_frights:damage_immunity_item
-execute as @a[predicate=!fossil_frights:player/is_lobby_freeplay] if items entity @s armor.body *[custom_data~{ff_damage_immunity_item:true}] run item fill entity @s armor.body with air
+# Always have an item in the player's body slot (used for detecting respawns instantly)
+execute as @a[predicate=fossil_frights:player/team/lobby] unless items entity @s armor.body *[custom_data~{ff_damage_immunity_item:true}] run loot replace entity @s armor.body loot fossil_frights:damage_immunity_item
+execute as @a[predicate=!fossil_frights:player/team/lobby] if items entity @s armor.body *[custom_data~{ff_damage_immunity_item:true}] run item fill entity @s armor.body with minecraft:stone[equippable={slot:"body"}]
 
 bossbar set fossil_frights:resource_pack_disclaimer players
 execute in minecraft:overworld run bossbar set fossil_frights:resource_pack_disclaimer players @a[x=0]

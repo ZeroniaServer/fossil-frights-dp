@@ -7,7 +7,7 @@
         "player": {
           "type": "minecraft:all_of",
           "terms": [
-            "fossil_frights:game_state/heist_mode_active",
+            "fossil_frights:game_state/game_mode/heists",
             "fossil_frights:game_state/game_running",
             "fossil_frights:player/team/guard"
           ]

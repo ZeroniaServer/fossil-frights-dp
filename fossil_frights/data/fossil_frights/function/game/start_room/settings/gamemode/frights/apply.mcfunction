@@ -5,8 +5,8 @@ scoreboard players operation $settings_saved_day_active ff_day = $day_active ff_
 scoreboard players operation $settings_saved_day_current ff_day = $day_current ff_day
 function fossil_frights:game/start_room/settings/gamemode/remove_other_players
 function fossil_frights:game/start_room/settings/gamemode/reset_frights_loadout
-execute if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:game/heists/day_tracker/restore
-execute if predicate fossil_frights:game_state/heist_mode_active run function fossil_frights:game/heists/reset/main
+execute if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:game/heists/day_tracker/restore
+execute if predicate fossil_frights:game_state/game_mode/heists run function fossil_frights:game/heists/reset/main
 execute if predicate fossil_frights:game_state/party_mode_active run function fossil_frights:animations/front_door/close
 function fossil_frights:game/party/reset
 function fossil_frights:game/start_room/locked_door/show
@@ -15,7 +15,7 @@ scoreboard players set $heist_mode_active ff_game_state 0
 scoreboard players set $party_mode_active ff_game_state 0
 function fossil_frights:hazard/lava/map/update
 scoreboard players set $run_multiplayer ff_game_state 0
-function fossil_frights:join/join_pads/setup
+function fossil_frights:join/join_pads/update
 scoreboard players set $heist_button_lock ff_game_state 40
 scoreboard players set $party_button_lock ff_game_state 40
 execute positioned 20.0 71.0 28.0 as @e[limit=1,dx=0,dy=0,dz=0,type=minecraft:interaction,tag=ff_button] run function fossil_frights:interactions/button/enable

@@ -7,6 +7,7 @@ function fossil_frights:ui/command_syntax/refresh
 
 scoreboard objectives add ff_session_state minecraft.custom:minecraft.leave_game
 function fossil_frights:player/session/force_end_all_sessions
+execute as @a unless score @s ff_session_state matches -1 at @s run function fossil_frights:player/session/start
 
 function fossil_frights:version
 
@@ -57,15 +58,13 @@ scoreboard objectives add ff_rejoin_sec_ones dummy
 scoreboard objectives add ff_run_order dummy
 scoreboard objectives add ff_leave_game minecraft.custom:minecraft.leave_game
 scoreboard objectives add ff_leave_game_seen dummy
-scoreboard objectives add ff_deaths deathCount
-scoreboard objectives add ff_deaths_seen dummy
-scoreboard objectives add ff_heist_deaths_baseline dummy
 scoreboard objectives add ff_join_cooldown dummy
 scoreboard objectives add ff_msg_cooldown dummy
 scoreboard objectives add ff_settings_mode_cooldown dummy
 scoreboard objectives add ff_heist_ui_cooldown dummy
 scoreboard objectives add ff_settings_confirm trigger
 scoreboard objectives add ff_tutorial_prompt trigger
+scoreboard objectives add ff_join_pads dummy
 scoreboard objectives add ff_queue_order dummy
 scoreboard objectives add ff_queue_order_display dummy
 scoreboard objectives add ff_queue_start trigger
@@ -209,7 +208,6 @@ scoreboard objectives add ff_tp_time dummy
 scoreboard objectives add ff_tp_anim dummy
 scoreboard objectives add ff_tp_delay dummy
 scoreboard objectives add ff_tp_action dummy
-scoreboard objectives add ff_immediately_detect_death minecraft.custom:minecraft.deaths
 scoreboard players reset @a ff_tp_time
 scoreboard players reset @a ff_tp_delay
 scoreboard players reset @a ff_tp_action
@@ -285,6 +283,8 @@ scoreboard objectives add ff_health_regeneration.natural_delay dummy
 scoreboard objectives add ff_health_regeneration.health_tracker health
 scoreboard objectives add ff_health_regeneration.blocked_time dummy
 scoreboard objectives add ff_was_wearing_leather_boots dummy
+scoreboard objectives add ff_dead minecraft.custom:minecraft.deaths
+scoreboard objectives add ff_deaths_while_playing dummy
 scoreboard players set #-1 ff_constant -1
 scoreboard players set #1 ff_constant 1
 scoreboard players set #2 ff_constant 2
@@ -417,10 +417,10 @@ scoreboard players set $sniffer_fright ff_game_state 0
 scoreboard players set $bats_fright ff_game_state 0
 scoreboard players set $puffer_fright ff_game_state 0
 scoreboard players set $puffer_timer ff_game_state 0
-scoreboard players set $defeat_anim ff_game_state 0
+function fossil_frights:animations/defeat/stop
 scoreboard players set $defeat_lock ff_game_state 0
 scoreboard players set $creeper_fright ff_game_state 0
-scoreboard players set $skeleton_fright ff_game_state 0
+scoreboard players reset #skeleton_fright_triggered ff_global
 scoreboard players set $bogged_fright ff_game_state 0
 scoreboard players set $stats_top_time ff_lb_calc 0
 scoreboard players set $stats_duo_best ff_lb_calc 0
@@ -497,9 +497,11 @@ team add ff_queue_mannequin
 team modify ff_queue_mannequin collisionRule never
 team add ff_evolution_mannequin
 team modify ff_evolution_mannequin collisionRule never
-team add ff_bookshelf_creature
-team modify ff_bookshelf_creature collisionRule never
-team modify ff_bookshelf_creature color green
+team add ff_bookshelf_creature_chasing
+team modify ff_bookshelf_creature_chasing color green
+team modify ff_bookshelf_creature_chasing collisionRule never
+team add ff_bookshelf_creature_passive
+team modify ff_bookshelf_creature_passive color green
 team add ff_security_camera
 team modify ff_security_camera collisionRule never
 advancement revoke @a from fossil_frights:detection_root
@@ -527,22 +529,19 @@ function fossil_frights:game/time/reset
 function fossil_frights:game/frights/timer/reset
 function fossil_frights:tasks/load
 function fossil_frights:animations/anvil/load
-execute in minecraft:overworld run forceload add 0 0
-execute in minecraft:overworld run forceload add -112 -96 191 100
-execute in minecraft:overworld run forceload add -112 101 191 271
 function fossil_frights:leaderboards/load
-schedule function fossil_frights:leaderboards/display/rebuild 1t
 function fossil_frights:animations/deep_dark_elevator/load
 function fossil_frights:game/reset/reload
 function fossil_frights:game/heists/alarm_effects/reset
+function fossil_frights:animations/front_door/load
+
 schedule function fossil_frights:display/biplane/set_text 1t
-schedule function fossil_frights:util/player/extinguish/cleanup 1t
+schedule function fossil_frights:player/extinguish/cleanup 1t
 schedule function fossil_frights:player/damage/tick 1t
 schedule function fossil_frights:player/name_tag/load 1t
 schedule function fossil_frights:player/health_regeneration/tick 1t
 schedule function fossil_frights:player/sprint_ability/tick 1t
 schedule function fossil_frights:game/heists/invisibility_fx/tick 1t
-schedule function fossil_frights:animations/front_door/load 1t
 
 gamerule minecraft:fire_spread_radius_around_player 0
 gamerule minecraft:mob_griefing false
@@ -587,9 +586,6 @@ data modify storage fossil_frights:session saved_scoreboard_objectives set value
     "coin_used_run",\
     "leave_game",\
     "leave_game_seen",\
-    "deaths",\
-    "deaths_seen",\
-    "heist_deaths_baseline",\
     "join_cooldown",\
     "msg_cooldown",\
     "settings_mode_cooldown",\
@@ -724,6 +720,9 @@ data modify storage fossil_frights:session saved_scoreboard_objectives set value
     "temple_run_running",\
     "temple_run_time",\
     "temple_run_best",\
+    \
+    "dead",\
+    "deaths_while_playing",\
 ]
 
 # Migrate player data

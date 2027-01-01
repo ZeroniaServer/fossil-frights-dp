@@ -1,0 +1,79 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:item_model": "fossil_frights:items/key",
+        "minecraft:custom_model_data": {
+          "floats": [
+            -1
+          ],
+          "flags": [
+            true
+          ]
+        },
+        "minecraft:lore": [
+          {
+            "translate": "ff.item.storage_key.description.1",
+            "color": "white",
+            "italic": false,
+            "with": [
+              {
+                "keybind": "key.use",
+                "color": "yellow"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "fossil_frights:items/key/update_visuals",
+    {
+      "type": "minecraft:filtered",
+      "item_filter": {
+        "predicates": {
+          "minecraft:custom_data": {
+            "ff_key": {
+              "post_use": "cooldown"
+            }
+          }
+        }
+      },
+      "on_pass": {
+        "type": "minecraft:set_lore",
+        "lore": [
+          {
+            "translate": "ff.item.storage_key.cooldown",
+            "color": "red",
+            "italic": false
+          }
+        ],
+        "mode": "append"
+      }
+    },
+    {
+      "type": "minecraft:filtered",
+      "item_filter": {
+        "predicates": {
+          "minecraft:custom_data": {
+            "ff_key": {
+              "post_use": "deplete"
+            }
+          }
+        }
+      },
+      "on_pass": {
+        "type": "minecraft:set_lore",
+        "lore": [
+          {
+            "translate": "ff.tooltip.one_time_use",
+            "color": "red",
+            "italic": false
+          }
+        ],
+        "mode": "append"
+      }
+    }
+  ]
+}

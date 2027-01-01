@@ -10,6 +10,9 @@ execute store result score @s ff_active_uuid_1 run data get storage fossil_frigh
 execute store result score @s ff_active_uuid_2 run data get storage fossil_frights:session player_data.uuid[2]
 execute store result score @s ff_active_uuid_3 run data get storage fossil_frights:session player_data.uuid[3]
 
+scoreboard players set @a ff_dead 1
+scoreboard players reset @e[type=minecraft:player] ff_dead
+
 execute positioned 0.5 0.5 16.5 summon minecraft:area_effect_cloud run function fossil_frights:player/session/tracker/init with storage fossil_frights:session player_data
 
 function fossil_frights:player/session/start/update_leaderboards with storage fossil_frights:session player_data
@@ -47,4 +50,7 @@ attribute @s minecraft:below_name_distance modifier remove fossil_frights:ant_fi
 
 advancement revoke @s from fossil_frights:detection_root
 
+# Trigger items
 function fossil_frights:items/carrot_cake/trigger_model_change_check
+execute if score @s ff_key_cooldown matches 1.. run function fossil_frights:items/key/cooldown/trigger
+clear @s *[custom_data~{itemID:"lady_bug"}]

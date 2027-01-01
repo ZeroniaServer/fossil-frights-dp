@@ -1,0 +1,3 @@
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:player/is_playing if predicate fossil_frights:game_state/game_mode/frights run return run function fossil_frights:player/respawn/respawn_while_playing_frights_mode
+execute if predicate fossil_frights:game_state/game_running if predicate fossil_frights:player/is_playing if predicate fossil_frights:game_state/game_mode/heists run return run function fossil_frights:player/respawn/respawn_while_playing_heists_mode
+return run function fossil_frights:player/respawn/respawn_while_in_lobby

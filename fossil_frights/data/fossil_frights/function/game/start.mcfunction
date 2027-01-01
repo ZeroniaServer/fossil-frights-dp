@@ -8,7 +8,7 @@ execute if entity @s[tag=ff_tp_dispatch] run return 0
 
 execute as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:player/reset_attributes
 execute as @a[predicate=fossil_frights:player/is_playing] run function fossil_frights:player/reset_effects
-execute if predicate fossil_frights:game_state/heist_mode_active run return run function fossil_frights:game/heists/start/start_round
+execute if predicate fossil_frights:game_state/game_mode/heists run return run function fossil_frights:game/heists/start/start_round
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run function fossil_frights:messages/error/no_active_player
 execute unless entity @a[limit=1,predicate=fossil_frights:player/team/guard] run return 0
 
@@ -24,7 +24,6 @@ function fossil_frights:tasks/final/final_task/close_lab_door
 function fossil_frights:tasks/final/final_task/reset
 function fossil_frights:game/bossbar/setup
 function fossil_frights:animations/defeat/stop
-function fossil_frights:join/join_pads/setup
 function fossil_frights:game/frights/worldborder/reset
 function fossil_frights:game/time/reset
 function fossil_frights:game/frights/timer/reset
@@ -47,9 +46,8 @@ scoreboard players set @a[predicate=fossil_frights:player/team/guard,tag=!ff_fad
 scoreboard players set @a[scores={ff_tp_action=23},tag=!ff_fade_tp_active] ff_tp_delay 18
 tag @a[scores={ff_tp_action=23},tag=!ff_fade_tp_active] add ff_fade_tp_active
 gamemode adventure @a[predicate=fossil_frights:player/team/guard]
-execute as @a[predicate=fossil_frights:player/team/guard] run attribute @s minecraft:scale base reset
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:player/protection_disable
-clear @a[predicate=fossil_frights:player/team/guard]
+clear @a[predicate=fossil_frights:player/team/guard] *
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_plushie_restore_pending
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_plushie_restore_queued
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/plushies/clear_items
@@ -64,7 +62,7 @@ execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_fr
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_map_auto_given
 tag @a[predicate=fossil_frights:player/team/guard] remove ff_map_claimed
 execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:player/equip_security_hat
-execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:key/give_waiting
+execute as @a[predicate=fossil_frights:player/team/guard] run loot replace entity @s hotbar.0 loot fossil_frights:items/key/frights_key
 execute as @a[predicate=fossil_frights:player/team/guard,scores={ff_run_count=..9,ff_top_day=..9}] run function fossil_frights:map/give_start_room
 execute as @a[predicate=fossil_frights:player/team/guard] at @s run spawnpoint @s 20 70 20
 scoreboard players set $sniffer_fright ff_game_state 0
@@ -72,7 +70,7 @@ scoreboard players set $bats_fright ff_game_state 0
 scoreboard players set $puffer_fright ff_game_state 0
 scoreboard players set $puffer_timer ff_game_state 0
 scoreboard players set $creeper_fright ff_game_state 0
-scoreboard players set $skeleton_fright ff_game_state 0
+scoreboard players reset #skeleton_fright_triggered ff_global
 scoreboard players set $bogged_fright ff_game_state 0
 scoreboard players reset @a ff_fright_timer
 scoreboard players set $day_current ff_day 0
@@ -91,7 +89,7 @@ scoreboard players set $run_admin_modified ff_game_state 0
 scoreboard players set $victory_complete ff_game_state 0
 scoreboard players set $speedrun_victory_blink ff_speedrun_blink 0
 scoreboard players set $defeat_lock ff_game_state 0
-execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:key/refresh
+execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/key/refresh_inventory
 scoreboard players set $idle_ticks ff_game_state 0
 scoreboard players set $idle_queue_present ff_game_state 0
 scoreboard players set $forklift_watch ff_game_state 1
@@ -100,6 +98,7 @@ function fossil_frights:game/start_room/settings/apply_preferences
 function fossil_frights:game/start_room/settings/sync_message_state
 function fossil_frights:run_breakdown/start
 function fossil_frights:tasks/tracker/refresh
+function fossil_frights:join/join_pads/update
 function fossil_frights:game/start_room/day_button/refresh
 function fossil_frights:game/start_room/locked_door/show
 function fossil_frights:game/start_room/settings/board/refresh

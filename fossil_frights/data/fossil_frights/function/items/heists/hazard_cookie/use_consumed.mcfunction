@@ -1,5 +1,5 @@
 advancement revoke @s only fossil_frights:items/hazard_cookie/consume
-execute unless predicate fossil_frights:game_state/heist_mode_active run return 0
+execute unless predicate fossil_frights:game_state/game_mode/heists run return 0
 execute unless entity @s[predicate=fossil_frights:player/team/thief,gamemode=!spectator] run return 0
 advancement grant @s only fossil_frights:02_achievements/heists_intentionally_hazardous
 

@@ -1,6 +1,6 @@
 execute unless predicate fossil_frights:game_state/game_running run function fossil_frights:messages/error/no_game_running
 execute unless predicate fossil_frights:game_state/game_running run return 0
-execute if predicate fossil_frights:game_state/heist_mode_active run return run function fossil_frights:game/heists/start/start_round
+execute if predicate fossil_frights:game_state/game_mode/heists run return run function fossil_frights:game/heists/start/start_round
 execute if score $day_active ff_day matches 1 run function fossil_frights:messages/error/day_already_active
 execute if score $day_active ff_day matches 1 run return 0
 execute if score $day_current ff_day matches 10.. run function fossil_frights:messages/error/final_day_reached
@@ -23,10 +23,8 @@ scoreboard players set $day_active ff_day 1
 execute if score $day_current ff_day matches 1 run scoreboard players set $speedrunner_restart_window ff_game_state 100
 scoreboard players set $day_flash ff_day 0
 scoreboard players set $idle_ticks ff_game_state 0
-execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:key/refresh
-clear @a[predicate=fossil_frights:player/team/guard] minecraft:written_book
-kill @e[type=minecraft:item,predicate=fossil_frights:entity/contents/vanilla/written_book]
-function fossil_frights:tasks/task_book_shelf/clear
+execute as @a[predicate=fossil_frights:player/team/guard] run function fossil_frights:items/key/refresh_inventory
+function fossil_frights:tasks/task_book/clear_all
 function fossil_frights:tasks/encoder/start_day
 function fossil_frights:run_breakdown/task/reset_day
 function fossil_frights:game/start_room/settings/speedrun/runtime/task_delta/prepare_day

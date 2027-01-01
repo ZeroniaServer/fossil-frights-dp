@@ -34,13 +34,13 @@ function fossil_frights:items/catalog/from_loot {loot:"items/anvil/leather_boots
 # Admin Items 2/2
 function fossil_frights:items/catalog/from_loot {loot:"items/storage/sponge",page:"page_2",slot:0}
 function fossil_frights:items/catalog/from_loot {loot:"items/anvil/microfiber_cloth",page:"page_2",slot:1}
-function fossil_frights:items/catalog/from_loot {loot:"items/dna/sniffer",page:"page_2",slot:2}
-function fossil_frights:items/catalog/from_loot {loot:"items/dna/pterodactyl",page:"page_2",slot:3}
-function fossil_frights:items/catalog/from_loot {loot:"items/dna/plesiosaur",page:"page_2",slot:4}
-function fossil_frights:items/catalog/from_loot {loot:"items/dna/velociraptor",page:"page_2",slot:5}
-function fossil_frights:items/catalog/from_loot {loot:"items/dna/trike",page:"page_2",slot:6}
-function fossil_frights:items/catalog/from_loot {loot:"items/dna/t_rex",page:"page_2",slot:7}
-function fossil_frights:items/catalog/from_loot {loot:"items/key/storage_key",page:"page_2",slot:8}
+function fossil_frights:items/catalog/from_loot {loot:"items/dna_cloth/sniffer",page:"page_2",slot:2}
+function fossil_frights:items/catalog/from_loot {loot:"items/dna_cloth/pterodactyl",page:"page_2",slot:3}
+function fossil_frights:items/catalog/from_loot {loot:"items/dna_cloth/plesiosaur",page:"page_2",slot:4}
+function fossil_frights:items/catalog/from_loot {loot:"items/dna_cloth/velociraptor",page:"page_2",slot:5}
+function fossil_frights:items/catalog/from_loot {loot:"items/dna_cloth/trike",page:"page_2",slot:6}
+function fossil_frights:items/catalog/from_loot {loot:"items/dna_cloth/t_rex",page:"page_2",slot:7}
+function fossil_frights:items/catalog/from_loot {loot:"items/key/frights_key",page:"page_2",slot:8}
 function fossil_frights:items/catalog/from_loot {loot:"items/confetti_cannon_remote",page:"page_2",slot:9}
 function fossil_frights:items/catalog/from_loot {loot:"items/plushies/golden_t_rex",page:"page_2",slot:10}
 function fossil_frights:items/catalog/from_loot {loot:"items/plushies/sniffer",page:"page_2",slot:11}

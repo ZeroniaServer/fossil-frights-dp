@@ -1,4 +1,4 @@
-execute if predicate fossil_frights:game_state/heist_mode_active run return 0
+execute if predicate fossil_frights:game_state/game_mode/heists run return 0
 execute if score $day_current ff_day matches 1.. if entity @a[predicate=fossil_frights:player/team/guard,limit=1] if data storage fossil_frights:run_breakdown current{active:1b,finalized:1b} run function fossil_frights:messages/game/exit_day_reached_run_breakdown_macro with storage fossil_frights:run_breakdown current
 execute if data storage fossil_frights:run_breakdown current{active:1b,finalized:1b} run return 0
 execute if score $day_current ff_day matches 1.. if entity @a[predicate=fossil_frights:player/team/guard,limit=1] run function fossil_frights:util/text/list_players {selector:"@a[predicate=fossil_frights:player/team/guard]"}
